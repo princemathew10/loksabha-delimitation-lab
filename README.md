@@ -16,6 +16,10 @@
 | **Non-Assembly UTs** | **5 UTs (`6 → 11` seats)** kept separate (`NO_SUB_PC_VOTE_UNITS`) |
 | **Census 2011 Exact Basis** | **`1,210,854,977`** pop (`SC 201,378,372`, `ST 104,545,716`); Goa exact village+town PCA **`1,458,545`** |
 
+## Live Interactive Dashboard (GitHub Pages)
+
+- **4-Page Mobile-Responsive Dashboard:** https://princemathew10.github.io/loksabha-delimitation-lab/ (National View, State Drill-Down, Party Scenario Explorer with tolerance/compactness sliders & outlier flagging, Method & Data Quality). Deployed automatically from `web/` + `data/processed/dashboard/` via [`.github/workflows/pages.yml`](.github/workflows/pages.yml).
+
 ## Key Visuals
 
 - **All-India Overview & 813-Seat Ensemble**: [`web/assets/india_delimitation_overview.png`](web/assets/india_delimitation_overview.png)
