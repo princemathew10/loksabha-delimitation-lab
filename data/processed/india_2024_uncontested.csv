@@ -1,0 +1,2 @@
+slug,state_ut,pc_no,pc_name,pc_name_norm,category,contested,contestants_count,winner_party_uncontested,evm_votes,postal_votes,total_votes,status,source_file,source_header,notes
+gujarat,Gujarat,24,Surat,surat,GEN,False,1,BJP,,,,UNCONTESTED_NO_VOTE_DATA,2A-Constituency-Data-Summery-Report-For-pc-Surat.xls,State/UT & Code | Gujarat-S06 | Constituency Name & Code | Surat-GEN | Const. No. | 24.0,"No polling occurred (candidate elected unopposed). Treated as missing/no vote data, never zero votes."

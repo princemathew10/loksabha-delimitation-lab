@@ -1,0 +1,2566 @@
+[
+  {
+    "slug": "arunachal-pradesh",
+    "state_ut": "Arunachal Pradesh",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 2,
+    "target_seats": 3,
+    "n_units": 60,
+    "total_pop_2011": 1383727,
+    "ideal_pop_2011": 461242.3,
+    "effective_epsilon": 0.1,
+    "n_plans": 401,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.2259,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 2.0,
+    "party_summary": {
+      "BJP": {
+        "best_found_seats": 3,
+        "best_found_plan_id": 351,
+        "median_seats": 3.0,
+        "mean_seats": 3.0,
+        "min_seats": 3,
+        "max_seats": 3,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 3,
+        "best_found_plan_id": 351,
+        "median_seats": 3.0,
+        "mean_seats": 3.0,
+        "min_seats": 3,
+        "max_seats": 3,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 351,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 351,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 6.81,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "andhra-pradesh",
+    "state_ut": "Andhra Pradesh",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 25,
+    "target_seats": 38,
+    "n_units": 175,
+    "total_pop_2011": 49386799,
+    "ideal_pop_2011": 1299652.6,
+    "effective_epsilon": 0.18,
+    "n_plans": 151,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1825,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 48.0,
+    "party_summary": {
+      "BJP": {
+        "best_found_seats": 5,
+        "best_found_plan_id": 12,
+        "median_seats": 3.0,
+        "mean_seats": 3.26,
+        "min_seats": 2,
+        "max_seats": 5,
+        "label": "best found (not maximum possible)"
+      },
+      "JnP": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 121,
+        "median_seats": 1.0,
+        "mean_seats": 1.21,
+        "min_seats": 1,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      },
+      "TDP": {
+        "best_found_seats": 23,
+        "best_found_plan_id": 121,
+        "median_seats": 20.0,
+        "mean_seats": 20.48,
+        "min_seats": 19,
+        "max_seats": 23,
+        "label": "best found (not maximum possible)"
+      },
+      "YSRCP": {
+        "best_found_seats": 16,
+        "best_found_plan_id": 45,
+        "median_seats": 14.0,
+        "mean_seats": 13.05,
+        "min_seats": 9,
+        "max_seats": 16,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 34,
+        "best_found_plan_id": 144,
+        "median_seats": 33.0,
+        "mean_seats": 33.07,
+        "min_seats": 32,
+        "max_seats": 34,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 113,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 6,
+        "best_found_plan_id": 45,
+        "median_seats": 5.0,
+        "mean_seats": 4.93,
+        "min_seats": 4,
+        "max_seats": 6,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 7.79,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "assam",
+    "state_ut": "Assam",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 14,
+    "target_seats": 21,
+    "n_units": 126,
+    "total_pop_2011": 31205576,
+    "ideal_pop_2011": 1485979.8,
+    "effective_epsilon": 0.11,
+    "n_plans": 105,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1236,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 28.0,
+    "party_summary": {
+      "AGP": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 46,
+        "median_seats": 1.0,
+        "mean_seats": 0.7,
+        "min_seats": 0,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      },
+      "BJP": {
+        "best_found_seats": 13,
+        "best_found_plan_id": 8,
+        "median_seats": 11.0,
+        "mean_seats": 11.28,
+        "min_seats": 11,
+        "max_seats": 13,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 9,
+        "best_found_plan_id": 27,
+        "median_seats": 8.0,
+        "mean_seats": 8.16,
+        "min_seats": 7,
+        "max_seats": 9,
+        "label": "best found (not maximum possible)"
+      },
+      "UPPL": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 27,
+        "median_seats": 1.0,
+        "mean_seats": 0.86,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 15,
+        "best_found_plan_id": 8,
+        "median_seats": 13.0,
+        "mean_seats": 13.07,
+        "min_seats": 12,
+        "max_seats": 15,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 9,
+        "best_found_plan_id": 43,
+        "median_seats": 8.0,
+        "mean_seats": 7.93,
+        "min_seats": 6,
+        "max_seats": 9,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 27,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 9.22,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "chhattisgarh",
+    "state_ut": "Chhattisgarh",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 11,
+    "target_seats": 17,
+    "n_units": 90,
+    "total_pop_2011": 25545198,
+    "ideal_pop_2011": 1502658.7,
+    "effective_epsilon": 0.11,
+    "n_plans": 151,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1848,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 21.0,
+    "party_summary": {
+      "BJP": {
+        "best_found_seats": 16,
+        "best_found_plan_id": 17,
+        "median_seats": 15.0,
+        "mean_seats": 15.44,
+        "min_seats": 15,
+        "max_seats": 16,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 93,
+        "median_seats": 2.0,
+        "mean_seats": 1.56,
+        "min_seats": 1,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 16,
+        "best_found_plan_id": 17,
+        "median_seats": 15.0,
+        "mean_seats": 15.44,
+        "min_seats": 15,
+        "max_seats": 16,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 93,
+        "median_seats": 2.0,
+        "mean_seats": 1.56,
+        "min_seats": 1,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 93,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 3.9,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "goa",
+    "state_ut": "Goa",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 2,
+    "target_seats": 3,
+    "n_units": 40,
+    "total_pop_2011": 1458545,
+    "ideal_pop_2011": 486181.7,
+    "effective_epsilon": 0.1,
+    "n_plans": 694,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.2439,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 3.0,
+    "party_summary": {
+      "BJP": {
+        "best_found_seats": 3,
+        "best_found_plan_id": 312,
+        "median_seats": 2.0,
+        "mean_seats": 2.01,
+        "min_seats": 1,
+        "max_seats": 3,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 557,
+        "median_seats": 1.0,
+        "mean_seats": 0.99,
+        "min_seats": 0,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 3,
+        "best_found_plan_id": 312,
+        "median_seats": 2.0,
+        "mean_seats": 2.01,
+        "min_seats": 1,
+        "max_seats": 3,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 557,
+        "median_seats": 1.0,
+        "mean_seats": 0.99,
+        "min_seats": 0,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 212,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 5.71,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "bihar",
+    "state_ut": "Bihar",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 40,
+    "target_seats": 60,
+    "n_units": 243,
+    "total_pop_2011": 104099452,
+    "ideal_pop_2011": 1734990.9,
+    "effective_epsilon": 0.22,
+    "n_plans": 34,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1451,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 82.0,
+    "party_summary": {
+      "BJP": {
+        "best_found_seats": 22,
+        "best_found_plan_id": 27,
+        "median_seats": 22.0,
+        "mean_seats": 21.79,
+        "min_seats": 21,
+        "max_seats": 22,
+        "label": "best found (not maximum possible)"
+      },
+      "CPI(ML)(L)": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 27,
+        "median_seats": 2.0,
+        "mean_seats": 1.82,
+        "min_seats": 1,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      },
+      "HAMS": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 0,
+        "median_seats": 0.0,
+        "mean_seats": 0.03,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 4,
+        "best_found_plan_id": 28,
+        "median_seats": 2.0,
+        "mean_seats": 2.62,
+        "min_seats": 2,
+        "max_seats": 4,
+        "label": "best found (not maximum possible)"
+      },
+      "IND": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 27,
+        "median_seats": 1.0,
+        "mean_seats": 0.79,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "JD(U)": {
+        "best_found_seats": 19,
+        "best_found_plan_id": 28,
+        "median_seats": 17.0,
+        "mean_seats": 17.09,
+        "min_seats": 16,
+        "max_seats": 19,
+        "label": "best found (not maximum possible)"
+      },
+      "LJPRV": {
+        "best_found_seats": 6,
+        "best_found_plan_id": 0,
+        "median_seats": 4.0,
+        "mean_seats": 4.24,
+        "min_seats": 4,
+        "max_seats": 6,
+        "label": "best found (not maximum possible)"
+      },
+      "RJD": {
+        "best_found_seats": 12,
+        "best_found_plan_id": 27,
+        "median_seats": 12.0,
+        "mean_seats": 11.62,
+        "min_seats": 10,
+        "max_seats": 12,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 48,
+        "best_found_plan_id": 28,
+        "median_seats": 46.0,
+        "mean_seats": 46.09,
+        "min_seats": 45,
+        "max_seats": 48,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 14,
+        "best_found_plan_id": 0,
+        "median_seats": 10.0,
+        "mean_seats": 10.38,
+        "min_seats": 9,
+        "max_seats": 14,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 4,
+        "best_found_plan_id": 27,
+        "median_seats": 4.0,
+        "mean_seats": 3.53,
+        "min_seats": 1,
+        "max_seats": 4,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 13.57,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "haryana",
+    "state_ut": "Haryana",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 10,
+    "target_seats": 15,
+    "n_units": 90,
+    "total_pop_2011": 25351462,
+    "ideal_pop_2011": 1690097.5,
+    "effective_epsilon": 0.11,
+    "n_plans": 401,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1878,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 17.0,
+    "party_summary": {
+      "BJP": {
+        "best_found_seats": 10,
+        "best_found_plan_id": 131,
+        "median_seats": 8.0,
+        "mean_seats": 8.36,
+        "min_seats": 6,
+        "max_seats": 10,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 9,
+        "best_found_plan_id": 166,
+        "median_seats": 7.0,
+        "mean_seats": 6.64,
+        "min_seats": 5,
+        "max_seats": 9,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 9,
+        "best_found_plan_id": 144,
+        "median_seats": 7.0,
+        "mean_seats": 6.72,
+        "min_seats": 4,
+        "max_seats": 9,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 11,
+        "best_found_plan_id": 118,
+        "median_seats": 8.0,
+        "mean_seats": 8.28,
+        "min_seats": 6,
+        "max_seats": 11,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 204,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 5.0,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "jharkhand",
+    "state_ut": "Jharkhand",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 14,
+    "target_seats": 21,
+    "n_units": 81,
+    "total_pop_2011": 32988134,
+    "ideal_pop_2011": 1570863.5,
+    "effective_epsilon": 0.12,
+    "n_plans": 151,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.2058,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 22.0,
+    "party_summary": {
+      "AJSUP": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 149,
+        "median_seats": 0.0,
+        "mean_seats": 0.02,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "BJP": {
+        "best_found_seats": 17,
+        "best_found_plan_id": 107,
+        "median_seats": 15.0,
+        "mean_seats": 15.4,
+        "min_seats": 14,
+        "max_seats": 17,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 3,
+        "best_found_plan_id": 82,
+        "median_seats": 2.0,
+        "mean_seats": 2.25,
+        "min_seats": 2,
+        "max_seats": 3,
+        "label": "best found (not maximum possible)"
+      },
+      "IND": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 46,
+        "median_seats": 1.0,
+        "mean_seats": 1.0,
+        "min_seats": 1,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "JMM": {
+        "best_found_seats": 3,
+        "best_found_plan_id": 46,
+        "median_seats": 2.0,
+        "mean_seats": 2.33,
+        "min_seats": 1,
+        "max_seats": 3,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 17,
+        "best_found_plan_id": 23,
+        "median_seats": 16.0,
+        "mean_seats": 15.44,
+        "min_seats": 14,
+        "max_seats": 17,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 7,
+        "best_found_plan_id": 125,
+        "median_seats": 5.0,
+        "mean_seats": 5.56,
+        "min_seats": 4,
+        "max_seats": 7,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 46,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 3.54,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "himachal-pradesh",
+    "state_ut": "Himachal Pradesh",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 4,
+    "target_seats": 6,
+    "n_units": 68,
+    "total_pop_2011": 6864602,
+    "ideal_pop_2011": 1144100.3,
+    "effective_epsilon": 0.1,
+    "n_plans": 401,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1528,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 10.0,
+    "party_summary": {
+      "BJP": {
+        "best_found_seats": 6,
+        "best_found_plan_id": 56,
+        "median_seats": 6.0,
+        "mean_seats": 5.63,
+        "min_seats": 5,
+        "max_seats": 6,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 234,
+        "median_seats": 0.0,
+        "mean_seats": 0.37,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 6,
+        "best_found_plan_id": 56,
+        "median_seats": 6.0,
+        "mean_seats": 5.63,
+        "min_seats": 5,
+        "max_seats": 6,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 234,
+        "median_seats": 0.0,
+        "mean_seats": 0.37,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 56,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 4.39,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "kerala",
+    "state_ut": "Kerala",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 20,
+    "target_seats": 30,
+    "n_units": 140,
+    "total_pop_2011": 33406061,
+    "ideal_pop_2011": 1113535.4,
+    "effective_epsilon": 0.3,
+    "n_plans": 151,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1944,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 38.0,
+    "party_summary": {
+      "BJP": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 108,
+        "median_seats": 1.0,
+        "mean_seats": 1.47,
+        "min_seats": 0,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      },
+      "CPI(M)": {
+        "best_found_seats": 5,
+        "best_found_plan_id": 141,
+        "median_seats": 3.0,
+        "mean_seats": 2.83,
+        "min_seats": 1,
+        "max_seats": 5,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 25,
+        "best_found_plan_id": 55,
+        "median_seats": 21.0,
+        "mean_seats": 21.55,
+        "min_seats": 19,
+        "max_seats": 25,
+        "label": "best found (not maximum possible)"
+      },
+      "IUML": {
+        "best_found_seats": 4,
+        "best_found_plan_id": 12,
+        "median_seats": 3.0,
+        "mean_seats": 2.82,
+        "min_seats": 2,
+        "max_seats": 4,
+        "label": "best found (not maximum possible)"
+      },
+      "KEC": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 144,
+        "median_seats": 0.0,
+        "mean_seats": 0.32,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "RSP": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 144,
+        "median_seats": 1.0,
+        "mean_seats": 1.0,
+        "min_seats": 1,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 144,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 30,
+        "best_found_plan_id": 144,
+        "median_seats": 30.0,
+        "mean_seats": 30.0,
+        "min_seats": 30,
+        "max_seats": 30,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 144,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 4.65,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "karnataka",
+    "state_ut": "Karnataka",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 28,
+    "target_seats": 42,
+    "n_units": 224,
+    "total_pop_2011": 61095297,
+    "ideal_pop_2011": 1454649.9,
+    "effective_epsilon": 0.14,
+    "n_plans": 151,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1563,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 61.0,
+    "party_summary": {
+      "BJP": {
+        "best_found_seats": 25,
+        "best_found_plan_id": 0,
+        "median_seats": 22.0,
+        "mean_seats": 22.13,
+        "min_seats": 20,
+        "max_seats": 25,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 21,
+        "best_found_plan_id": 144,
+        "median_seats": 18.0,
+        "mean_seats": 18.19,
+        "min_seats": 16,
+        "max_seats": 21,
+        "label": "best found (not maximum possible)"
+      },
+      "JD(S)": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 60,
+        "median_seats": 2.0,
+        "mean_seats": 1.68,
+        "min_seats": 1,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 31,
+        "best_found_plan_id": 88,
+        "median_seats": 29.0,
+        "mean_seats": 28.64,
+        "min_seats": 27,
+        "max_seats": 31,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 15,
+        "best_found_plan_id": 144,
+        "median_seats": 13.0,
+        "mean_seats": 13.36,
+        "min_seats": 11,
+        "max_seats": 15,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 125,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 8.87,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "madhya-pradesh",
+    "state_ut": "Madhya Pradesh",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 29,
+    "target_seats": 44,
+    "n_units": 230,
+    "total_pop_2011": 72626809,
+    "ideal_pop_2011": 1650609.3,
+    "effective_epsilon": 0.11,
+    "n_plans": 128,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.164,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 57.0,
+    "party_summary": {
+      "BJP": {
+        "best_found_seats": 44,
+        "best_found_plan_id": 71,
+        "median_seats": 44.0,
+        "mean_seats": 44.0,
+        "min_seats": 44,
+        "max_seats": 44,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 44,
+        "best_found_plan_id": 71,
+        "median_seats": 44.0,
+        "mean_seats": 44.0,
+        "min_seats": 44,
+        "max_seats": 44,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 71,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 71,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 9.2,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "maharashtra",
+    "state_ut": "Maharashtra",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 48,
+    "target_seats": 72,
+    "n_units": 288,
+    "total_pop_2011": 112374333,
+    "ideal_pop_2011": 1560754.6,
+    "effective_epsilon": 0.17,
+    "n_plans": 141,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1951,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 97.0,
+    "party_summary": {
+      "AIMIM": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 1,
+        "median_seats": 1.0,
+        "mean_seats": 1.0,
+        "min_seats": 1,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "BJP": {
+        "best_found_seats": 23,
+        "best_found_plan_id": 1,
+        "median_seats": 22.0,
+        "mean_seats": 21.87,
+        "min_seats": 20,
+        "max_seats": 23,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 17,
+        "best_found_plan_id": 97,
+        "median_seats": 16.0,
+        "mean_seats": 16.31,
+        "min_seats": 16,
+        "max_seats": 17,
+        "label": "best found (not maximum possible)"
+      },
+      "IND": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 1,
+        "median_seats": 1.0,
+        "mean_seats": 1.0,
+        "min_seats": 1,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "NCP": {
+        "best_found_seats": 3,
+        "best_found_plan_id": 0,
+        "median_seats": 1.0,
+        "mean_seats": 1.01,
+        "min_seats": 1,
+        "max_seats": 3,
+        "label": "best found (not maximum possible)"
+      },
+      "NCPSP": {
+        "best_found_seats": 11,
+        "best_found_plan_id": 97,
+        "median_seats": 11.0,
+        "mean_seats": 10.11,
+        "min_seats": 6,
+        "max_seats": 11,
+        "label": "best found (not maximum possible)"
+      },
+      "SHS": {
+        "best_found_seats": 9,
+        "best_found_plan_id": 1,
+        "median_seats": 8.0,
+        "mean_seats": 8.0,
+        "min_seats": 7,
+        "max_seats": 9,
+        "label": "best found (not maximum possible)"
+      },
+      "SHSUBT": {
+        "best_found_seats": 15,
+        "best_found_plan_id": 0,
+        "median_seats": 13.0,
+        "mean_seats": 12.69,
+        "min_seats": 12,
+        "max_seats": 15,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 32,
+        "best_found_plan_id": 31,
+        "median_seats": 30.0,
+        "mean_seats": 29.19,
+        "min_seats": 26,
+        "max_seats": 32,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 44,
+        "best_found_plan_id": 101,
+        "median_seats": 41.0,
+        "mean_seats": 41.5,
+        "min_seats": 39,
+        "max_seats": 44,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 1,
+        "median_seats": 1.0,
+        "mean_seats": 1.3,
+        "min_seats": 1,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 7.77,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "manipur",
+    "state_ut": "Manipur",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 2,
+    "target_seats": 3,
+    "n_units": 60,
+    "total_pop_2011": 2855794,
+    "ideal_pop_2011": 951931.3,
+    "effective_epsilon": 0.1,
+    "n_plans": 401,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1673,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 6.0,
+    "party_summary": {
+      "INC": {
+        "best_found_seats": 3,
+        "best_found_plan_id": 375,
+        "median_seats": 3.0,
+        "mean_seats": 2.7,
+        "min_seats": 2,
+        "max_seats": 3,
+        "label": "best found (not maximum possible)"
+      },
+      "NPF": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 335,
+        "median_seats": 0.0,
+        "mean_seats": 0.3,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 375,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 3,
+        "best_found_plan_id": 374,
+        "median_seats": 2.0,
+        "mean_seats": 2.07,
+        "min_seats": 2,
+        "max_seats": 3,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 375,
+        "median_seats": 1.0,
+        "mean_seats": 0.93,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 5.62,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "meghalaya",
+    "state_ut": "Meghalaya",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 2,
+    "target_seats": 3,
+    "n_units": 60,
+    "total_pop_2011": 2966889,
+    "ideal_pop_2011": 988963.0,
+    "effective_epsilon": 0.11,
+    "n_plans": 401,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.2317,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 4.0,
+    "party_summary": {
+      "INC": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 306,
+        "median_seats": 1.0,
+        "mean_seats": 1.02,
+        "min_seats": 1,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      },
+      "VOTPP": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 394,
+        "median_seats": 2.0,
+        "mean_seats": 1.98,
+        "min_seats": 1,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 394,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 306,
+        "median_seats": 1.0,
+        "mean_seats": 1.02,
+        "min_seats": 1,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 394,
+        "median_seats": 2.0,
+        "mean_seats": 1.98,
+        "min_seats": 1,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 3.63,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "mizoram",
+    "state_ut": "Mizoram",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 1,
+    "target_seats": 2,
+    "n_units": 40,
+    "total_pop_2011": 1097206,
+    "ideal_pop_2011": 548603.0,
+    "effective_epsilon": 0.1,
+    "n_plans": 401,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1767,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 1.0,
+    "party_summary": {
+      "ZPM": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 3,
+        "median_seats": 2.0,
+        "mean_seats": 2.0,
+        "min_seats": 2,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 276,
+        "median_seats": 0.0,
+        "mean_seats": 0.05,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 3,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 3,
+        "median_seats": 2.0,
+        "mean_seats": 1.95,
+        "min_seats": 1,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 4.64,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "nagaland",
+    "state_ut": "Nagaland",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 1,
+    "target_seats": 2,
+    "n_units": 60,
+    "total_pop_2011": 1978502,
+    "ideal_pop_2011": 989251.0,
+    "effective_epsilon": 0.1,
+    "n_plans": 401,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1788,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 3.0,
+    "party_summary": {
+      "INC": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 58,
+        "median_seats": 1.0,
+        "mean_seats": 1.26,
+        "min_seats": 1,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      },
+      "NDPP": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 29,
+        "median_seats": 1.0,
+        "mean_seats": 0.74,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 29,
+        "median_seats": 1.0,
+        "mean_seats": 0.74,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 58,
+        "median_seats": 1.0,
+        "mean_seats": 1.26,
+        "min_seats": 1,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 58,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 5.03,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "odisha",
+    "state_ut": "Odisha",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 21,
+    "target_seats": 32,
+    "n_units": 147,
+    "total_pop_2011": 41974218,
+    "ideal_pop_2011": 1311694.3,
+    "effective_epsilon": 0.15,
+    "n_plans": 151,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1478,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 44.0,
+    "party_summary": {
+      "BJD": {
+        "best_found_seats": 3,
+        "best_found_plan_id": 6,
+        "median_seats": 1.0,
+        "mean_seats": 1.04,
+        "min_seats": 0,
+        "max_seats": 3,
+        "label": "best found (not maximum possible)"
+      },
+      "BJP": {
+        "best_found_seats": 31,
+        "best_found_plan_id": 46,
+        "median_seats": 30.0,
+        "mean_seats": 29.96,
+        "min_seats": 28,
+        "max_seats": 31,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 46,
+        "median_seats": 1.0,
+        "mean_seats": 1.0,
+        "min_seats": 1,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 27,
+        "best_found_plan_id": 125,
+        "median_seats": 25.0,
+        "mean_seats": 25.28,
+        "min_seats": 23,
+        "max_seats": 27,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 46,
+        "median_seats": 1.0,
+        "mean_seats": 1.0,
+        "min_seats": 1,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 8,
+        "best_found_plan_id": 98,
+        "median_seats": 6.0,
+        "mean_seats": 5.72,
+        "min_seats": 4,
+        "max_seats": 8,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 7.06,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "punjab",
+    "state_ut": "Punjab",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 13,
+    "target_seats": 20,
+    "n_units": 117,
+    "total_pop_2011": 27743338,
+    "ideal_pop_2011": 1387166.9,
+    "effective_epsilon": 0.1,
+    "n_plans": 151,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.143,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 31.0,
+    "party_summary": {
+      "AAAP": {
+        "best_found_seats": 9,
+        "best_found_plan_id": 89,
+        "median_seats": 6.0,
+        "mean_seats": 5.97,
+        "min_seats": 4,
+        "max_seats": 9,
+        "label": "best found (not maximum possible)"
+      },
+      "BJP": {
+        "best_found_seats": 4,
+        "best_found_plan_id": 59,
+        "median_seats": 4.0,
+        "mean_seats": 3.54,
+        "min_seats": 3,
+        "max_seats": 4,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 9,
+        "best_found_plan_id": 0,
+        "median_seats": 7.0,
+        "mean_seats": 6.64,
+        "min_seats": 5,
+        "max_seats": 9,
+        "label": "best found (not maximum possible)"
+      },
+      "IND": {
+        "best_found_seats": 3,
+        "best_found_plan_id": 59,
+        "median_seats": 3.0,
+        "mean_seats": 2.72,
+        "min_seats": 1,
+        "max_seats": 3,
+        "label": "best found (not maximum possible)"
+      },
+      "SAD": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 59,
+        "median_seats": 1.0,
+        "mean_seats": 1.14,
+        "min_seats": 0,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 59,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 19,
+        "best_found_plan_id": 68,
+        "median_seats": 18.0,
+        "mean_seats": 17.48,
+        "min_seats": 16,
+        "max_seats": 19,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 4,
+        "best_found_plan_id": 21,
+        "median_seats": 2.0,
+        "mean_seats": 2.52,
+        "min_seats": 1,
+        "max_seats": 4,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 4.57,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "gujarat",
+    "state_ut": "Gujarat",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 26,
+    "target_seats": 39,
+    "n_units": 169,
+    "total_pop_2011": 60439692,
+    "ideal_pop_2011": 1549735.7,
+    "effective_epsilon": 0.24,
+    "n_plans": 27,
+    "n_bridges": 1,
+    "bridges": [
+      {
+        "slug": "gujarat",
+        "node_u": "61",
+        "ac_u": "Rapar",
+        "node_v": "60",
+        "ac_v": "Radhanpur",
+        "gap_meters": 2346.0,
+        "reason": "island_or_estuary_contiguity_bridge"
+      }
+    ],
+    "mean_polsby_popper": 0.1524,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 47.0,
+    "party_summary": {
+      "BJP": {
+        "best_found_seats": 37,
+        "best_found_plan_id": 0,
+        "median_seats": 37.0,
+        "mean_seats": 36.59,
+        "min_seats": 36,
+        "max_seats": 37,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 21,
+        "median_seats": 1.0,
+        "mean_seats": 1.41,
+        "min_seats": 1,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      },
+      "UNCONTESTED": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 0,
+        "median_seats": 1.0,
+        "mean_seats": 1.0,
+        "min_seats": 1,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 37,
+        "best_found_plan_id": 10,
+        "median_seats": 37.0,
+        "mean_seats": 36.33,
+        "min_seats": 35,
+        "max_seats": 37,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 3,
+        "best_found_plan_id": 21,
+        "median_seats": 1.0,
+        "mean_seats": 1.67,
+        "min_seats": 1,
+        "max_seats": 3,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 0,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      },
+      "UNCONTESTED": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 0,
+        "median_seats": 1.0,
+        "mean_seats": 1.0,
+        "min_seats": 1,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 29.67,
+    "uncontested_seats_max_impacted": 3
+  },
+  {
+    "slug": "sikkim",
+    "state_ut": "Sikkim",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 1,
+    "target_seats": 2,
+    "n_units": 31,
+    "total_pop_2011": 610577,
+    "ideal_pop_2011": 305288.5,
+    "effective_epsilon": 0.1,
+    "n_plans": 401,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1141,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 1.0,
+    "party_summary": {
+      "SKM": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 97,
+        "median_seats": 2.0,
+        "mean_seats": 2.0,
+        "min_seats": 2,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 313,
+        "median_seats": 0.0,
+        "mean_seats": 0.01,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 97,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 97,
+        "median_seats": 2.0,
+        "mean_seats": 1.99,
+        "min_seats": 1,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 3.12,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "rajasthan",
+    "state_ut": "Rajasthan",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 25,
+    "target_seats": 38,
+    "n_units": 200,
+    "total_pop_2011": 68548437,
+    "ideal_pop_2011": 1803906.2,
+    "effective_epsilon": 0.11,
+    "n_plans": 151,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1601,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 55.0,
+    "party_summary": {
+      "BHRTADVSIP": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 111,
+        "median_seats": 2.0,
+        "mean_seats": 2.0,
+        "min_seats": 2,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      },
+      "BJP": {
+        "best_found_seats": 26,
+        "best_found_plan_id": 0,
+        "median_seats": 23.0,
+        "mean_seats": 23.42,
+        "min_seats": 22,
+        "max_seats": 26,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 14,
+        "best_found_plan_id": 81,
+        "median_seats": 13.0,
+        "mean_seats": 12.58,
+        "min_seats": 10,
+        "max_seats": 14,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 23,
+        "best_found_plan_id": 144,
+        "median_seats": 21.0,
+        "mean_seats": 21.35,
+        "min_seats": 20,
+        "max_seats": 23,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 16,
+        "best_found_plan_id": 81,
+        "median_seats": 15.0,
+        "mean_seats": 14.65,
+        "min_seats": 13,
+        "max_seats": 16,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 111,
+        "median_seats": 2.0,
+        "mean_seats": 2.0,
+        "min_seats": 2,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 5.99,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "telangana",
+    "state_ut": "Telangana",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 17,
+    "target_seats": 26,
+    "n_units": 119,
+    "total_pop_2011": 35193978,
+    "ideal_pop_2011": 1353614.5,
+    "effective_epsilon": 0.11,
+    "n_plans": 151,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.2193,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 35.0,
+    "party_summary": {
+      "AIMIM": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 46,
+        "median_seats": 1.0,
+        "mean_seats": 0.93,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "BHRS": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 46,
+        "median_seats": 0.0,
+        "mean_seats": 0.42,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "BJP": {
+        "best_found_seats": 13,
+        "best_found_plan_id": 3,
+        "median_seats": 11.0,
+        "mean_seats": 11.35,
+        "min_seats": 10,
+        "max_seats": 13,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 15,
+        "best_found_plan_id": 103,
+        "median_seats": 13.0,
+        "mean_seats": 13.3,
+        "min_seats": 12,
+        "max_seats": 15,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 13,
+        "best_found_plan_id": 3,
+        "median_seats": 11.0,
+        "mean_seats": 11.15,
+        "min_seats": 9,
+        "max_seats": 13,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 15,
+        "best_found_plan_id": 103,
+        "median_seats": 13.0,
+        "mean_seats": 13.23,
+        "min_seats": 12,
+        "max_seats": 15,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 46,
+        "median_seats": 2.0,
+        "mean_seats": 1.63,
+        "min_seats": 1,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 3.74,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "tripura",
+    "state_ut": "Tripura",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 2,
+    "target_seats": 3,
+    "n_units": 60,
+    "total_pop_2011": 3673917,
+    "ideal_pop_2011": 1224639.0,
+    "effective_epsilon": 0.1,
+    "n_plans": 401,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1948,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 4.0,
+    "party_summary": {
+      "BJP": {
+        "best_found_seats": 3,
+        "best_found_plan_id": 229,
+        "median_seats": 3.0,
+        "mean_seats": 3.0,
+        "min_seats": 3,
+        "max_seats": 3,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 3,
+        "best_found_plan_id": 229,
+        "median_seats": 3.0,
+        "mean_seats": 3.0,
+        "min_seats": 3,
+        "max_seats": 3,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 229,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 229,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 3.48,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "tamil-nadu",
+    "state_ut": "Tamil Nadu",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 39,
+    "target_seats": 59,
+    "n_units": 234,
+    "total_pop_2011": 72147030,
+    "ideal_pop_2011": 1222831.0,
+    "effective_epsilon": 0.19,
+    "n_plans": 71,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1756,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 82.0,
+    "party_summary": {
+      "ADMK": {
+        "best_found_seats": 9,
+        "best_found_plan_id": 23,
+        "median_seats": 9.0,
+        "mean_seats": 8.76,
+        "min_seats": 8,
+        "max_seats": 9,
+        "label": "best found (not maximum possible)"
+      },
+      "CPI": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 17,
+        "median_seats": 2.0,
+        "mean_seats": 2.0,
+        "min_seats": 2,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      },
+      "CPI(M)": {
+        "best_found_seats": 3,
+        "best_found_plan_id": 17,
+        "median_seats": 3.0,
+        "mean_seats": 2.9,
+        "min_seats": 2,
+        "max_seats": 3,
+        "label": "best found (not maximum possible)"
+      },
+      "DMDK": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 17,
+        "median_seats": 1.0,
+        "mean_seats": 1.0,
+        "min_seats": 1,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "DMK": {
+        "best_found_seats": 31,
+        "best_found_plan_id": 17,
+        "median_seats": 30.0,
+        "mean_seats": 30.45,
+        "min_seats": 30,
+        "max_seats": 31,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 11,
+        "best_found_plan_id": 23,
+        "median_seats": 11.0,
+        "mean_seats": 10.7,
+        "min_seats": 10,
+        "max_seats": 11,
+        "label": "best found (not maximum possible)"
+      },
+      "IUML": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 17,
+        "median_seats": 2.0,
+        "mean_seats": 2.0,
+        "min_seats": 2,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      },
+      "MDMK": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 17,
+        "median_seats": 1.0,
+        "mean_seats": 1.0,
+        "min_seats": 1,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "PMK": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 0,
+        "median_seats": 0.0,
+        "mean_seats": 0.01,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "VCK": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 17,
+        "median_seats": 0.0,
+        "mean_seats": 0.17,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 0,
+        "median_seats": 0.0,
+        "mean_seats": 0.01,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 51,
+        "best_found_plan_id": 17,
+        "median_seats": 51.0,
+        "mean_seats": 50.65,
+        "min_seats": 50,
+        "max_seats": 51,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 9,
+        "best_found_plan_id": 47,
+        "median_seats": 8.0,
+        "mean_seats": 8.34,
+        "min_seats": 8,
+        "max_seats": 9,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 7.93,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "uttarakhand",
+    "state_ut": "Uttarakhand",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 5,
+    "target_seats": 8,
+    "n_units": 70,
+    "total_pop_2011": 10086292,
+    "ideal_pop_2011": 1260786.5,
+    "effective_epsilon": 0.11,
+    "n_plans": 401,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.188,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 13.0,
+    "party_summary": {
+      "BJP": {
+        "best_found_seats": 8,
+        "best_found_plan_id": 316,
+        "median_seats": 7.0,
+        "mean_seats": 7.1,
+        "min_seats": 7,
+        "max_seats": 8,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 350,
+        "median_seats": 1.0,
+        "mean_seats": 0.9,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 8,
+        "best_found_plan_id": 316,
+        "median_seats": 7.0,
+        "mean_seats": 7.1,
+        "min_seats": 7,
+        "max_seats": 8,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 350,
+        "median_seats": 1.0,
+        "mean_seats": 0.9,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 350,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 5.18,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "west-bengal",
+    "state_ut": "West Bengal",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 42,
+    "target_seats": 63,
+    "n_units": 294,
+    "total_pop_2011": 91276115,
+    "ideal_pop_2011": 1448827.2,
+    "effective_epsilon": 0.13,
+    "n_plans": 100,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1595,
+    "compactness_filter_relaxed": true,
+    "median_district_splits": 91.0,
+    "party_summary": {
+      "AITC": {
+        "best_found_seats": 48,
+        "best_found_plan_id": 1,
+        "median_seats": 47.0,
+        "mean_seats": 46.67,
+        "min_seats": 44,
+        "max_seats": 48,
+        "label": "best found (not maximum possible)"
+      },
+      "BJP": {
+        "best_found_seats": 18,
+        "best_found_plan_id": 36,
+        "median_seats": 15.0,
+        "mean_seats": 15.33,
+        "min_seats": 14,
+        "max_seats": 18,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 1,
+        "median_seats": 1.0,
+        "mean_seats": 1.0,
+        "min_seats": 1,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 8,
+        "best_found_plan_id": 1,
+        "median_seats": 8.0,
+        "mean_seats": 7.89,
+        "min_seats": 7,
+        "max_seats": 8,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 56,
+        "best_found_plan_id": 26,
+        "median_seats": 55.0,
+        "mean_seats": 55.11,
+        "min_seats": 55,
+        "max_seats": 56,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 1,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 6.44,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "delhi",
+    "state_ut": "NCT of Delhi",
+    "entity_type": "ut",
+    "status": "OK",
+    "existing_seats": 7,
+    "target_seats": 11,
+    "n_units": 70,
+    "total_pop_2011": 16787941,
+    "ideal_pop_2011": 1526176.5,
+    "effective_epsilon": 0.11,
+    "n_plans": 401,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.2628,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 19.0,
+    "party_summary": {
+      "AAAP": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 321,
+        "median_seats": 1.0,
+        "mean_seats": 0.9,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "BJP": {
+        "best_found_seats": 11,
+        "best_found_plan_id": 318,
+        "median_seats": 10.0,
+        "mean_seats": 9.91,
+        "min_seats": 9,
+        "max_seats": 11,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 36,
+        "median_seats": 0.0,
+        "mean_seats": 0.2,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 11,
+        "best_found_plan_id": 318,
+        "median_seats": 9.0,
+        "mean_seats": 9.3,
+        "min_seats": 8,
+        "max_seats": 11,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 3,
+        "best_found_plan_id": 89,
+        "median_seats": 2.0,
+        "mean_seats": 1.7,
+        "min_seats": 0,
+        "max_seats": 3,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 321,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 4.39,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "uttar-pradesh",
+    "state_ut": "Uttar Pradesh",
+    "entity_type": "state",
+    "status": "OK",
+    "existing_seats": 80,
+    "target_seats": 120,
+    "n_units": 403,
+    "total_pop_2011": 199812341,
+    "ideal_pop_2011": 1665102.8,
+    "effective_epsilon": 0.39,
+    "n_plans": 141,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1828,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 154.0,
+    "party_summary": {
+      "ADAL": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 0,
+        "median_seats": 0.0,
+        "mean_seats": 0.01,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "BJP": {
+        "best_found_seats": 67,
+        "best_found_plan_id": 33,
+        "median_seats": 65.0,
+        "mean_seats": 64.65,
+        "min_seats": 60,
+        "max_seats": 67,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 8,
+        "best_found_plan_id": 0,
+        "median_seats": 4.0,
+        "mean_seats": 4.28,
+        "min_seats": 4,
+        "max_seats": 8,
+        "label": "best found (not maximum possible)"
+      },
+      "RLD": {
+        "best_found_seats": 3,
+        "best_found_plan_id": 84,
+        "median_seats": 2.0,
+        "mean_seats": 1.93,
+        "min_seats": 1,
+        "max_seats": 3,
+        "label": "best found (not maximum possible)"
+      },
+      "SP": {
+        "best_found_seats": 53,
+        "best_found_plan_id": 131,
+        "median_seats": 49.0,
+        "mean_seats": 49.13,
+        "min_seats": 47,
+        "max_seats": 53,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 57,
+        "best_found_plan_id": 33,
+        "median_seats": 54.0,
+        "mean_seats": 54.13,
+        "min_seats": 50,
+        "max_seats": 57,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 70,
+        "best_found_plan_id": 131,
+        "median_seats": 66.0,
+        "mean_seats": 65.87,
+        "min_seats": 63,
+        "max_seats": 70,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 98,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 11.33,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "jammu-and-kashmir",
+    "state_ut": "Jammu and Kashmir",
+    "entity_type": "ut",
+    "status": "OK",
+    "existing_seats": 5,
+    "target_seats": 8,
+    "n_units": 90,
+    "total_pop_2011": 12267013,
+    "ideal_pop_2011": 1533376.6,
+    "effective_epsilon": 0.11,
+    "n_plans": 399,
+    "n_bridges": 0,
+    "bridges": [],
+    "mean_polsby_popper": 0.1565,
+    "compactness_filter_relaxed": false,
+    "median_district_splits": 15.0,
+    "party_summary": {
+      "BJP": {
+        "best_found_seats": 4,
+        "best_found_plan_id": 281,
+        "median_seats": 3.0,
+        "mean_seats": 2.66,
+        "min_seats": 2,
+        "max_seats": 4,
+        "label": "best found (not maximum possible)"
+      },
+      "INC": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 170,
+        "median_seats": 0.0,
+        "mean_seats": 0.37,
+        "min_seats": 0,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      },
+      "IND": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 152,
+        "median_seats": 1.0,
+        "mean_seats": 1.4,
+        "min_seats": 1,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      },
+      "JKN": {
+        "best_found_seats": 5,
+        "best_found_plan_id": 356,
+        "median_seats": 4.0,
+        "mean_seats": 3.57,
+        "min_seats": 2,
+        "max_seats": 5,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 3,
+        "best_found_plan_id": 343,
+        "median_seats": 2.0,
+        "mean_seats": 2.38,
+        "min_seats": 2,
+        "max_seats": 3,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 1,
+        "best_found_plan_id": 340,
+        "median_seats": 0.0,
+        "mean_seats": 0.35,
+        "min_seats": 0,
+        "max_seats": 1,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 6,
+        "best_found_plan_id": 37,
+        "median_seats": 5.0,
+        "mean_seats": 5.26,
+        "min_seats": 4,
+        "max_seats": 6,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 5.46,
+    "uncontested_seats_max_impacted": 0
+  },
+  {
+    "slug": "puducherry",
+    "state_ut": "Puducherry",
+    "entity_type": "ut",
+    "status": "OK",
+    "existing_seats": 1,
+    "target_seats": 2,
+    "n_units": 30,
+    "total_pop_2011": 1247953,
+    "ideal_pop_2011": 623976.5,
+    "effective_epsilon": 0.1,
+    "n_plans": 100,
+    "n_bridges": 4,
+    "bridges": [
+      {
+        "slug": "puducherry",
+        "node_u": "4",
+        "ac_u": "Nedungadu (SC)",
+        "node_v": "8",
+        "ac_v": "Bahour",
+        "gap_meters": 85668.5,
+        "reason": "island_or_estuary_contiguity_bridge"
+      },
+      {
+        "slug": "puducherry",
+        "node_u": "7",
+        "ac_u": "Nettapakkam (SC)",
+        "node_v": "8",
+        "ac_v": "Bahour",
+        "gap_meters": 472.4,
+        "reason": "island_or_estuary_contiguity_bridge"
+      },
+      {
+        "slug": "puducherry",
+        "node_u": "28",
+        "ac_u": "Mahe",
+        "node_v": "7",
+        "ac_v": "Nettapakkam (SC)",
+        "gap_meters": 442012.9,
+        "reason": "island_or_estuary_contiguity_bridge"
+      },
+      {
+        "slug": "puducherry",
+        "node_u": "29",
+        "ac_u": "Yanam",
+        "node_v": "27",
+        "ac_v": "Kalapet",
+        "gap_meters": 571656.5,
+        "reason": "island_or_estuary_contiguity_bridge"
+      }
+    ],
+    "mean_polsby_popper": 0.0374,
+    "compactness_filter_relaxed": true,
+    "median_district_splits": 1.0,
+    "party_summary": {
+      "INC": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 0,
+        "median_seats": 2.0,
+        "mean_seats": 2.0,
+        "min_seats": 2,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "alliance_summary": {
+      "NDA": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 0,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      },
+      "INDIA": {
+        "best_found_seats": 2,
+        "best_found_plan_id": 0,
+        "median_seats": 2.0,
+        "mean_seats": 2.0,
+        "min_seats": 2,
+        "max_seats": 2,
+        "label": "best found (not maximum possible)"
+      },
+      "OTHER": {
+        "best_found_seats": 0,
+        "best_found_plan_id": 0,
+        "median_seats": 0.0,
+        "mean_seats": 0.0,
+        "min_seats": 0,
+        "max_seats": 0,
+        "label": "best found (not maximum possible)"
+      }
+    },
+    "elapsed_sec": 2.93,
+    "uncontested_seats_max_impacted": 0
+  }
+]

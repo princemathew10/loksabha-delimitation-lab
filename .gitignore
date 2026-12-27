@@ -1,0 +1,29 @@
+# Large raw downloads (keep manifest.csv and processed outputs)
+data/raw/*
+!data/raw/manifest.csv
+!data/raw/README.md
+data/geo/raw_*
+*.parquet
+*.7z
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+*.sbn
+*.sbx
+
+# Keep compact Goa simulation dataset only; exclude large all-India generated blobs
+data/geo/india_ac_simulation_units.parquet
+data/geo/india_states_soi.gpkg
+data/processed/india_2024_ac_segment_votes.csv
+!data/geo/goa_simulation_units.gpkg
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+.DS_Store

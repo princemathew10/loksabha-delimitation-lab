@@ -1,0 +1,6 @@
+level,name,best_found_seats,best_found_plan_id,median_seats,mean_seats,min_seats,max_seats,label
+alliance,NDA,3,312,2.0,2.01,1,3,best found (not maximum possible)
+alliance,INDIA,2,557,1.0,0.99,0,2,best found (not maximum possible)
+alliance,OTHER,0,212,0.0,0.0,0,0,best found (not maximum possible)
+party,BJP,3,312,2.0,2.01,1,3,best found (not maximum possible)
+party,INC,2,557,1.0,0.99,0,2,best found (not maximum possible)

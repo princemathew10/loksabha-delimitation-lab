@@ -1,0 +1,6 @@
+slug,node_u,ac_u,node_v,ac_v,gap_meters,reason
+gujarat,61,Rapar,60,Radhanpur,2346.0,island_or_estuary_contiguity_bridge
+puducherry,4,Nedungadu (SC),8,Bahour,85668.5,island_or_estuary_contiguity_bridge
+puducherry,7,Nettapakkam (SC),8,Bahour,472.4,island_or_estuary_contiguity_bridge
+puducherry,28,Mahe,7,Nettapakkam (SC),442012.9,island_or_estuary_contiguity_bridge
+puducherry,29,Yanam,27,Kalapet,571656.5,island_or_estuary_contiguity_bridge

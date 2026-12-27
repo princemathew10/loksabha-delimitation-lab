@@ -1,0 +1,544 @@
+slug,state_ut,pc_no,pc_name,n_candidates_incl_nota,n_ac_segments,eci_evm_votes,eci_postal_votes,eci_total_votes,max_abs_diff_evm,max_abs_diff_total,booth_form20_status,ac_segment_status,pc_status,simulator_eligible,active_unit_level
+andaman-and-nicobar-islands,Andaman and Nicobar Islands,1,Andaman & Nicobar Islands,13,1,201992.0,522.0,202514.0,,,MISSING,MISSING,NO_ASSEMBLY_SEGMENTS,False,PC_ONLY_NO_SUBUNITS
+andhra-pradesh,Andhra Pradesh,1,Araku,14,7,1143013.0,21432.0,1164445.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,2,Srikakulam,14,7,1208912.0,26774.0,1235686.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,3,Vizianagaram,16,7,1278710.0,20532.0,1299242.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,4,Visakhapatnam,34,7,1366795.0,20330.0,1387125.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,5,Anakapalle,16,7,1306348.0,18984.0,1325332.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,6,Kakinada,16,7,1312770.0,17033.0,1329803.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,7,Amalapuram,16,7,1284957.0,16149.0,1301106.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,8,Rajahmundry,13,7,1311751.0,13546.0,1325297.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,9,Narsapuram,22,7,1217351.0,13925.0,1231276.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,10,Eluru,14,7,1366884.0,15165.0,1382049.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,11,Machilipatnam,16,7,1292057.0,19947.0,1312004.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,12,Vijayawada,18,7,1347527.0,16878.0,1364405.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,13,Guntur,31,7,1404061.0,21310.0,1425371.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,14,Narsaraopet,16,7,1482913.0,16656.0,1499569.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,15,Bapatla,16,7,1282422.0,18323.0,1300745.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,16,Ongole,26,7,1401174.0,21040.0,1422214.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,17,Nandyal,32,7,1385007.0,19411.0,1404418.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,18,Kurnoolu,20,7,1316682.0,14098.0,1330780.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,19,Ananthapur,22,7,1420357.0,20071.0,1440428.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,20,Hindupur,14,7,1396687.0,19652.0,1416339.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,21,Kadapa,15,7,1300147.0,21828.0,1321975.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,22,Nellore,15,7,1352418.0,23231.0,1375649.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,23,Thirupathi,24,7,1365358.0,17212.0,1382570.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,24,Rajampet,19,7,1314182.0,18757.0,1332939.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+andhra-pradesh,Andhra Pradesh,25,Chittoor,20,7,1400022.0,18835.0,1418857.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+arunachal-pradesh,Arunachal Pradesh,1,Arunachal West,9,33,379611.0,20193.0,399804.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+arunachal-pradesh,Arunachal Pradesh,2,Arunachal East,7,27,310213.0,13230.0,323443.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+assam,Assam,1,Kokrajhar,13,9,1229546.0,11950.0,1241496.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+assam,Assam,2,Dhubri,14,11,2445683.0,7925.0,2453608.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+assam,Assam,3,Barpeta,15,10,1675229.0,10714.0,1685943.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+assam,Assam,4,Darrang-Udalguri,12,11,1804194.0,7006.0,1811200.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+assam,Assam,5,Guwahati,9,10,1594699.0,4690.0,1599389.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+assam,Assam,6,Diphu,6,6,678288.0,4539.0,682827.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+assam,Assam,7,Karimganj,25,6,1140349.0,6533.0,1146882.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+assam,Assam,8,Silchar,9,7,1082612.0,6814.0,1089426.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+assam,Assam,9,Nagaon,14,8,1544126.0,5872.0,1549998.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+assam,Assam,10,Kaziranga,12,10,1623167.0,6770.0,1629937.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+assam,Assam,11,Sonitpur,9,9,1281074.0,7394.0,1288468.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+assam,Assam,12,Lakhimpur,10,9,1203562.0,7652.0,1211214.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+assam,Assam,13,Dibrugarh,4,10,1273727.0,4595.0,1278322.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+assam,Assam,14,Jorhat,5,10,1377003.0,14157.0,1391160.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,1,Valmiki Nagar,11,6,1098897.0,2933.0,1101830.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,2,Paschim Champaran,9,6,1082170.0,4086.0,1086256.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,3,Purvi Champaran,13,6,1069091.0,4597.0,1073688.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,4,Sheohar,13,6,1052505.0,3097.0,1055602.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,5,Sitamarhi,15,6,1091836.0,2156.0,1093992.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,6,Madhubani,13,6,1026338.0,1390.0,1027728.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,7,Jhanjharpur,11,6,1091394.0,2347.0,1093741.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,8,Supaul,16,6,1225026.0,6088.0,1231114.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,9,Araria,10,6,1250207.0,2353.0,1252560.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,10,Kishanganj,13,6,1150070.0,1029.0,1151099.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,11,Katihar,10,6,1168194.0,3352.0,1171546.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,12,Purnia,8,6,1194607.0,1237.0,1195844.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,13,Madhepura,9,6,1207499.0,2196.0,1209695.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,14,Darbhanga,9,6,1022134.0,2050.0,1024184.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,15,Muzaffarpur,27,6,1110095.0,2365.0,1112460.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,16,Vaishali,16,6,1169861.0,2199.0,1172060.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,17,Gopalganj,12,6,1059393.0,3634.0,1063027.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,18,Siwan,14,6,995506.0,2512.0,998018.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,19,Maharajganj,6,6,1011462.0,2647.0,1014109.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,20,Saran,15,6,1018494.0,3014.0,1021508.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,21,Hajipur,15,6,1149394.0,5930.0,1155324.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,22,Ujiarpur,14,6,1040183.0,1885.0,1042068.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,23,Samastipur,13,6,1092821.0,1771.0,1094592.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,24,Begusarai,11,7,1288395.0,6278.0,1294673.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,25,Khagaria,13,6,1058612.0,3282.0,1061894.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,26,Bhagalpur,13,6,1061614.0,2467.0,1064081.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,27,Banka,11,6,1011616.0,2539.0,1014155.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,28,Munger,13,6,1134550.0,4531.0,1139081.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,29,Nalanda,30,7,1139336.0,5047.0,1144383.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,30,Patna Sahib,18,6,1073762.0,1734.0,1075496.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,31,Patliputra,23,6,1227339.0,2760.0,1230099.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,32,Arrah,15,7,1088409.0,8152.0,1096561.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,33,Buxar,15,6,1066300.0,7459.0,1073759.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,34,Sasaram,11,6,1092158.0,4917.0,1097075.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,35,Karakat,14,6,1027665.0,3953.0,1031618.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,36,Jahanabad,16,6,920112.0,5258.0,925370.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,37,Aurangabad,10,6,942301.0,3579.0,945880.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,38,Gaya,15,6,958387.0,5289.0,963676.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,39,Nawada,9,6,864900.0,4970.0,869870.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+bihar,Bihar,40,Jamui,8,6,977338.0,1895.0,979233.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+chandigarh,Chandigarh,1,Chandigarh,20,1,448548.0,727.0,449275.0,,,MISSING,MISSING,NO_ASSEMBLY_SEGMENTS,False,PC_ONLY_NO_SUBUNITS
+chhattisgarh,Chhattisgarh,1,SURGUJA,11,8,1453064.0,2205.0,1455269.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+chhattisgarh,Chhattisgarh,2,RAIGARH,14,8,1449708.0,3257.0,1452965.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+chhattisgarh,Chhattisgarh,3,JANJGIR-CHAMPA,19,8,1387196.0,5044.0,1392240.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+chhattisgarh,Chhattisgarh,4,KORBA,28,8,1222833.0,2480.0,1225313.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+chhattisgarh,Chhattisgarh,5,BILASPUR,38,8,1358037.0,3313.0,1361350.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+chhattisgarh,Chhattisgarh,6,RAJNANDGAON,16,8,1444139.0,1240.0,1445379.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+chhattisgarh,Chhattisgarh,7,DURG,26,9,1539539.0,3248.0,1542787.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+chhattisgarh,Chhattisgarh,8,RAIPUR,39,9,1582240.0,4515.0,1586755.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+chhattisgarh,Chhattisgarh,9,MAHASAMUND,18,8,1322134.0,3946.0,1326080.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+chhattisgarh,Chhattisgarh,10,BASTAR,12,8,1004596.0,2799.0,1007395.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+chhattisgarh,Chhattisgarh,11,KANKER,10,8,1260153.0,5276.0,1265429.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+dadra-and-nagar-haveli-and-daman-and-diu,Dadra and Nagar Haveli and Daman and Diu,1,Daman & Diu,8,2,92279.0,131.0,92410.0,,,MISSING,MISSING,NO_ASSEMBLY_SEGMENTS,False,PC_ONLY_NO_SUBUNITS
+dadra-and-nagar-haveli-and-daman-and-diu,Dadra and Nagar Haveli and Daman and Diu,2,Dadar & Nagar Haveli,6,1,205257.0,331.0,205588.0,,,MISSING,MISSING,NO_ASSEMBLY_SEGMENTS,False,PC_ONLY_NO_SUBUNITS
+delhi,NCT of Delhi,1,Chandni Chowk,26,10,963895.0,2207.0,966102.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+delhi,NCT of Delhi,2,North-East Delhi,29,10,1548476.0,4255.0,1552731.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+delhi,NCT of Delhi,3,East Delhi,21,10,1261887.0,2162.0,1264049.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+delhi,NCT of Delhi,4,New Delhi,18,10,844889.0,2579.0,847468.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+delhi,NCT of Delhi,5,North-West Delhi,27,10,1482638.0,4569.0,1487207.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+delhi,NCT of Delhi,6,West Delhi,25,10,1518075.0,6419.0,1524494.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+delhi,NCT of Delhi,7,South Delhi,23,10,1293476.0,2522.0,1295998.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+goa,Goa,1,North Goa,9,20,451054.0,5716.0,456770.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+goa,Goa,2,South Goa,9,20,445924.0,4596.0,450520.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,1,Kachchh,12,7,1090881.0,4276.0,1095157.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,2,Banaskantha,13,7,1365141.0,10762.0,1375903.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,3,Patan,11,7,1181373.0,11752.0,1193125.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,4,Mahesana,7,7,1059316.0,17511.0,1076827.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,5,Sabarkantha,15,7,1256286.0,13072.0,1269358.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,6,Gandhinagar,15,7,1304840.0,16962.0,1321802.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,7,Ahmedabad East,19,7,1114791.0,13548.0,1128339.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,8,Ahmedabad West,7,7,957571.0,9075.0,966646.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,9,Surendranagar,15,7,1120179.0,11198.0,1131377.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,10,Rajkot,10,7,1260778.0,12764.0,1273542.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,11,Porbandar,13,7,916558.0,13032.0,929590.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,12,Jamnagar,15,7,1047992.0,3243.0,1051235.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,13,Junagadh,12,7,1057454.0,10799.0,1068253.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,14,Amreli,9,7,871373.0,5053.0,876426.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,15,Bhavnagar,14,7,1031533.0,15699.0,1047232.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,16,Anand,8,7,1156426.0,11543.0,1167969.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,17,Kheda,13,7,1164397.0,11451.0,1175848.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,18,Panchmahal,9,7,1116210.0,15287.0,1131497.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,19,Dahod,10,7,1112249.0,6045.0,1118294.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,20,Vadodara,15,7,1200380.0,11769.0,1212149.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,21,Chhota Udaipur,7,7,1258990.0,8729.0,1267719.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,22,Bharuch,14,7,1192000.0,6964.0,1198964.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,23,Bardoli,4,7,1324475.0,14858.0,1339333.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,24,Surat,1,0,,,,,,MISSING,MISSING,UNCONTESTED_NO_VOTE_DATA,False,UNCONTESTED_NO_VOTE_DATA
+gujarat,Gujarat,25,Navsari,15,7,1326543.0,11673.0,1338216.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+gujarat,Gujarat,26,Valsad,8,7,1351637.0,9774.0,1361411.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+haryana,Haryana,1,AMBALA,15,9,1344533.0,2189.0,1346722.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+haryana,Haryana,2,KURUKSHETRA,32,9,1202413.0,3459.0,1205872.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+haryana,Haryana,3,SIRSA,20,9,1351949.0,2683.0,1354632.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+haryana,Haryana,4,HISAR,29,9,1168313.0,5802.0,1174115.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+haryana,Haryana,5,KARNAL,20,9,1341197.0,4695.0,1345892.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+haryana,Haryana,6,SONIPAT,23,9,1119190.0,4754.0,1123944.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+haryana,Haryana,7,ROHTAK,27,9,1239652.0,8794.0,1248446.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+haryana,Haryana,8,BHIWANI-MAHENDRAGARH,18,9,1171667.0,11728.0,1183395.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+haryana,Haryana,9,GURGAON,24,9,1596251.0,4981.0,1601232.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+haryana,Haryana,10,FARIDABAD,25,9,1469170.0,2152.0,1471322.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+himachal-pradesh,Himachal Pradesh,1,KANGRA,11,17,1019345.0,17523.0,1036868.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+himachal-pradesh,Himachal Pradesh,2,MANDI,11,17,997478.0,18332.0,1015810.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+himachal-pradesh,Himachal Pradesh,3,HAMIRPUR,13,17,1022970.0,24293.0,1047263.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+himachal-pradesh,Himachal Pradesh,4,SHIMLA,6,17,958978.0,10987.0,969965.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jammu-and-kashmir,Jammu and Kashmir,1,BARAMULLA,23,21,1026457.0,7443.0,1033900.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jammu-and-kashmir,Jammu and Kashmir,2,SRINAGAR,25,21,671933.0,3309.0,675242.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jammu-and-kashmir,Jammu and Kashmir,3,ANANTNAG-RAJOURI,21,21,1017520.0,8628.0,1026148.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jammu-and-kashmir,Jammu and Kashmir,4,UDHAMPUR,13,18,1106472.0,7255.0,1113727.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jammu-and-kashmir,Jammu and Kashmir,5,JAMMU,23,18,1285944.0,16232.0,1302176.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jharkhand,Jharkhand,1,Rajmahal,15,6,1206675.0,11574.0,1218249.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jharkhand,Jharkhand,2,Dumka,20,6,1174681.0,9451.0,1184132.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jharkhand,Jharkhand,3,Godda,20,6,1388559.0,9645.0,1398204.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jharkhand,Jharkhand,4,Chatra,23,5,1074456.0,11925.0,1086381.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jharkhand,Jharkhand,5,Kodarma,16,6,1360792.0,9172.0,1369964.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jharkhand,Jharkhand,6,Giridih,17,6,1253005.0,11828.0,1264833.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jharkhand,Jharkhand,7,Dhanbad,26,6,1414710.0,13297.0,1428007.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jharkhand,Jharkhand,8,Ranchi,28,6,1432859.0,14922.0,1447781.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jharkhand,Jharkhand,9,Jamshedpur,26,6,1264240.0,13389.0,1277629.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jharkhand,Jharkhand,10,Singhbhum,15,6,999884.0,7713.0,1007597.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jharkhand,Jharkhand,11,Khunti,8,6,924725.0,11957.0,936682.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jharkhand,Jharkhand,12,Lohardaga,16,5,954698.0,12427.0,967125.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jharkhand,Jharkhand,13,Palamu,10,6,1373737.0,17001.0,1390738.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+jharkhand,Jharkhand,14,Hazaribagh,18,5,1249093.0,15574.0,1264667.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,1,Chikkodi,19,8,1385725.0,7368.0,1393093.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,2,Belgaum,14,8,1375285.0,8604.0,1383889.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,3,Bagalkot,23,8,1311893.0,5668.0,1317561.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,4,Bijapur,9,8,1289986.0,6128.0,1296114.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,5,Gulbarga,15,8,1306167.0,4310.0,1310477.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,6,Raichur,9,8,1295636.0,3983.0,1299619.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,7,Bidar,19,8,1239406.0,2916.0,1242322.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,8,Koppal,20,8,1324940.0,3996.0,1328936.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,9,Bellary,11,8,1386559.0,3355.0,1389914.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,10,Haveri,15,8,1390513.0,5299.0,1395812.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,11,Dharwad,18,8,1362521.0,3970.0,1366491.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,12,Uttara Kannada,14,8,1256012.0,6749.0,1262761.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,13,Davanagere,31,8,1315951.0,4417.0,1320368.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,14,Shimoga,24,8,1372668.0,4556.0,1377224.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,15,Udupi Chikmagalur,11,8,1222939.0,6479.0,1229418.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,16,Hassan,16,8,1348013.0,6994.0,1355007.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,17,Dakshina Kannada,10,8,1408738.0,7032.0,1415770.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,18,Chitradurga,21,8,1360301.0,6608.0,1366909.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,19,Tumkur,19,8,1296730.0,6721.0,1303451.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,20,Mandya,15,8,1453087.0,7180.0,1460267.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,21,Mysore,19,8,1476661.0,7812.0,1484473.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,22,Chamarajanagar,15,8,1365929.0,3868.0,1369797.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,23,Bangalore Rural,16,8,1914024.0,5516.0,1919540.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,24,Bangalore North,22,8,1747729.0,4775.0,1752504.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,25,Bangalore central,25,8,1313862.0,2648.0,1316510.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,26,Bangalore South,23,8,1245188.0,4154.0,1249342.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,27,Chikkballapur,30,8,1525885.0,4935.0,1530820.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+karnataka,Karnataka,28,Kolar,19,8,1351321.0,3907.0,1355228.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,1,Kasaragod,10,7,1103719.0,8827.0,1112546.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,2,Kannur,13,7,1048785.0,15070.0,1063855.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,3,Vadakara,11,7,1110765.0,12182.0,1122947.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,4,Wayanad,10,7,1075706.0,8947.0,1084653.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,5,Kozhikode,14,7,1078637.0,11413.0,1090050.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,6,Malappuram,9,7,1078038.0,7144.0,1085182.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,7,Ponnani,9,7,1019932.0,6364.0,1026296.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,8,Palakkad,11,7,1027240.0,8596.0,1035836.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,9,Alathur,6,7,981566.0,10702.0,992268.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,10,Thrissur,10,7,1081181.0,9695.0,1090876.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,11,Chalakudy,12,7,942792.0,8495.0,951287.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,12,Ernakulam,11,7,904102.0,6400.0,910502.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,13,Idukki,8,7,831914.0,8743.0,840657.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,14,Kottayam,15,7,822566.0,13657.0,836223.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,15,Alappuzha,12,7,1042798.0,15905.0,1058703.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,16,Mavelikkara,10,7,878986.0,15985.0,894971.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,17,Pathanamthitta,9,7,905748.0,13821.0,919569.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,18,Kollam,13,7,902539.0,13152.0,915691.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,19,Attingal,8,7,970517.0,14824.0,985341.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+kerala,Kerala,20,Thiruvananthapuram,13,7,950874.0,12109.0,962983.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+ladakh,Ladakh,1,Ladakh,4,2,132614.0,2910.0,135524.0,,,MISSING,MISSING,NO_ASSEMBLY_SEGMENTS,False,PC_ONLY_NO_SUBUNITS
+lakshadweep,Lakshadweep,1,Lakshadweep,5,1,48630.0,570.0,49200.0,,,MISSING,MISSING,NO_ASSEMBLY_SEGMENTS,False,PC_ONLY_NO_SUBUNITS
+madhya-pradesh,Madhya Pradesh,1,MORENA,16,8,1183586.0,3745.0,1187331.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,2,BHIND,8,8,1043084.0,5923.0,1049007.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,3,GWALIOR,20,8,1337928.0,5301.0,1343229.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,4,GUNA,16,8,1368520.0,5246.0,1373766.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,5,SAGAR,14,8,1147932.0,2617.0,1150549.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,6,TIKAMGARH,8,8,1096402.0,1988.0,1098390.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,7,DAMOH,15,8,1087123.0,1821.0,1088944.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,8,KHAJURAHO,15,8,1138109.0,2461.0,1140570.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,9,SATNA,20,7,1056421.0,2551.0,1058972.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,10,REWA,15,8,914978.0,3151.0,918129.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,11,SIDHI,18,8,1145388.0,1876.0,1147264.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,12,SHAHDOL,11,8,1149082.0,2931.0,1152013.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,13,JABALPUR,20,8,1156434.0,2111.0,1158545.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,14,MANDLA,15,8,1531950.0,3682.0,1535632.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,15,BALAGHAT,14,8,1377188.0,5092.0,1382280.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,16,CHHINDWARA,16,7,1302172.0,2655.0,1304827.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,17,HOSHANGABAD,13,8,1247358.0,2334.0,1249692.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,18,VIDISHA,14,8,1449038.0,6620.0,1455658.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,19,BHOPAL,23,8,1494415.0,3870.0,1498285.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,20,RAJGARH,16,8,1424176.0,4821.0,1428997.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,21,DEWAS,9,8,1464796.0,4308.0,1469104.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,22,UJJAIN,10,8,1326071.0,2509.0,1328580.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,23,MANDSOUR,9,8,1428345.0,5147.0,1433492.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,24,RATLAM,13,8,1528176.0,4467.0,1532643.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,25,DHAR,8,8,1422029.0,3015.0,1425044.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,26,INDORE,15,8,1558311.0,3657.0,1561968.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,27,KHARGONE,6,8,1555958.0,2820.0,1558778.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,28,KHANDWA,12,8,1509810.0,2732.0,1512542.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+madhya-pradesh,Madhya Pradesh,29,BETUL,9,8,1393686.0,2334.0,1396020.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,1,Nandurbar,12,6,1391396.0,2273.0,1393669.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,2,Dhule,19,6,1215525.0,3770.0,1219295.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,3,Jalgaon,15,6,1165216.0,4337.0,1169553.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,4,Raver,25,6,1169365.0,2301.0,1171666.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,5,Buldhana,22,6,1105267.0,4229.0,1109496.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,6,Akola,16,6,1167768.0,5304.0,1173072.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,7,Amravati,38,6,1169205.0,4374.0,1173579.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,8,Wardha,25,6,1090347.0,4665.0,1095012.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,9,Ramtek,29,6,1249961.0,2551.0,1252512.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,10,Nagpur,27,6,1207455.0,3866.0,1211321.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,11,Bhandara Gondiya,19,6,1224251.0,10822.0,1235073.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,12,Gadchiroli - Chimur,11,6,1161041.0,5319.0,1166360.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,13,Chandrapur,16,6,1238291.0,3013.0,1241304.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,14,Yavatmal- Washim,18,6,1220250.0,5280.0,1225530.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,15,Hingoli,34,6,1154968.0,4330.0,1159298.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,16,Nanded,24,6,1123660.0,4594.0,1128254.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,17,Parbhani,35,6,1321999.0,9177.0,1331176.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,18,Jalna,27,6,1357971.0,5438.0,1363409.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,19,Aurangabad,38,6,1297724.0,4473.0,1302197.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,20,Dindori,11,6,1236675.0,4235.0,1240910.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,21,Nashik,32,6,1233252.0,3952.0,1237204.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,22,Palghar,11,6,1373159.0,2915.0,1376074.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,23,Bhiwandi,28,6,1249338.0,4061.0,1253399.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,24,Kalyan,29,6,1042476.0,3260.0,1045736.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,25,Thane,25,6,1304427.0,4641.0,1309068.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,26,Mumbai North,20,6,1032503.0,2990.0,1035493.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,27,Mumbai North West,22,6,951582.0,3357.0,954939.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,28,Mumbai North East,21,6,922256.0,4213.0,926469.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,29,Mumbai North Central,28,6,907229.0,3333.0,910562.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,30,Mumbai South Central,16,6,790338.0,4186.0,794524.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,31,Mumbai South,15,6,769223.0,3890.0,773113.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,32,Raigad,14,6,1008505.0,4767.0,1013272.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,33,Maval,34,6,1417866.0,1535.0,1419401.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,34,Pune,36,6,1103671.0,901.0,1104572.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,35,Baramati,39,6,1410674.0,1675.0,1412349.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,36,Shirur,33,6,1372797.0,1667.0,1374464.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,37,Ahmednagar,26,6,1320318.0,5159.0,1325477.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,38,Shirdi,21,6,1057328.0,2536.0,1059864.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,39,Beed,42,6,1518614.0,3681.0,1522295.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,40,Osmanabad,32,6,1273099.0,7953.0,1281052.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,41,Latur,29,6,1234853.0,4226.0,1239079.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,42,Solapur,22,6,1201261.0,3224.0,1204485.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,43,Madha,33,6,1267125.0,6293.0,1273418.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,44,Sangli,21,6,1163363.0,5381.0,1168744.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,45,Satara,17,6,1193487.0,4517.0,1198004.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,46,Ratnagiri- Sindhudurg,10,6,906206.0,7832.0,914038.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,47,Kolhapur,24,6,1386232.0,7094.0,1393326.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+maharashtra,Maharashtra,48,Hatkanangale,28,6,1290191.0,5833.0,1296024.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+manipur,Manipur,1,Inner Manipur,7,33,789912.0,6985.0,796897.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+manipur,Manipur,2,Outer Manipur,5,29,791243.0,5492.0,796735.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+meghalaya,Meghalaya,1,Shillong,7,36,1033451.0,4460.0,1037911.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+meghalaya,Meghalaya,2,Tura,5,24,670441.0,3615.0,674056.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+mizoram,Mizoram,1,MIZORAM,7,40,486889.0,4447.0,491336.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+nagaland,Nagaland,1,Nagaland,4,60,757154.0,3642.0,760796.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,1,Bargarh,8,7,1300266.0,9598.0,1309864.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,2,Sundargarh,9,7,1148968.0,6809.0,1155777.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,3,Sambalpur,15,7,1190616.0,6131.0,1196747.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,4,Keonjhar,12,7,1252761.0,3854.0,1256615.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,5,Mayurbhanj,14,7,1165669.0,8381.0,1174050.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,6,Balasore,12,7,1234647.0,4035.0,1238682.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,7,Bhadrak,9,7,1291183.0,6194.0,1297377.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,8,Jajpur,14,7,1151847.0,9361.0,1161208.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,9,Dhenkanal,11,7,1184033.0,7640.0,1191673.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,10,Bolangir,11,7,1394081.0,6167.0,1400248.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,11,Kalahandi,12,7,1322799.0,11445.0,1334244.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,12,Nabarangpur,5,7,1236661.0,5814.0,1242475.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,13,Kandhamal,9,7,990520.0,5571.0,996091.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,14,Cuttack,11,7,1116941.0,3854.0,1120795.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,15,Kendrapara,11,7,1272561.0,4547.0,1277108.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,16,Jagatsinghpur,12,7,1280103.0,6184.0,1286287.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,17,Puri,8,7,1191034.0,5904.0,1196938.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,18,Bhubaneswar,13,7,1077476.0,4739.0,1082215.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,19,Aska,8,7,1016047.0,1867.0,1017914.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,20,Berhampur,12,7,1038806.0,4117.0,1042923.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+odisha,Odisha,21,Koraput,12,7,1142796.0,4819.0,1147615.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+puducherry,Puducherry,1,PUDUCHERRY,27,30,804489.0,3451.0,807940.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+punjab,Punjab,1,Gurdaspur,27,9,1070254.0,7572.0,1077826.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+punjab,Punjab,2,Amritsar,31,9,903326.0,2330.0,905656.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+punjab,Punjab,3,Khadoor Sahib,28,9,1042796.0,4369.0,1047165.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+punjab,Punjab,4,Jalandhar,21,9,987602.0,1505.0,989107.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+punjab,Punjab,5,Hoshiarpur,17,9,942810.0,5675.0,948485.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+punjab,Punjab,6,Anandpur Sahib,29,9,1073709.0,3414.0,1077123.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+punjab,Punjab,7,Ludhiana,44,9,1057219.0,1938.0,1059157.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+punjab,Punjab,8,Fatehgarh Sahib,15,9,971031.0,3225.0,974256.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+punjab,Punjab,9,Faridkot,29,9,1009711.0,4744.0,1014455.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+punjab,Punjab,10,Firozpur,30,9,1117934.0,7181.0,1125115.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+punjab,Punjab,11,Bathinda,19,9,1145264.0,5906.0,1151170.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+punjab,Punjab,12,Sangrur,24,9,1005403.0,4262.0,1009665.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+punjab,Punjab,13,Patiala,27,9,1149065.0,2678.0,1151743.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,1,GANGANAGAR,10,8,1399702.0,13792.0,1413494.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,2,BIKANER,10,8,1108423.0,9859.0,1118282.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,3,CHURU,14,8,1407789.0,16856.0,1424645.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,4,JHUNJHUNU,9,8,1094908.0,24019.0,1118927.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,5,SIKAR,15,8,1274311.0,26545.0,1300856.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,6,JAIPUR RURAL,16,8,1237966.0,24088.0,1262054.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,7,JAIPUR,14,8,1449110.0,14148.0,1463258.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,8,ALWAR,10,8,1237473.0,15965.0,1253438.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,9,BHARATPUR,7,8,1116850.0,16150.0,1133000.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,10,KARAULI-DHOLPUR,5,8,979010.0,9112.0,988122.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,11,DAUSA,6,8,1058583.0,14151.0,1072734.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,12,TONK-SAWAI MADHOPUR,12,8,1214246.0,12338.0,1226584.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,13,AJMER,15,8,1190576.0,10603.0,1201179.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,14,NAGAUR,10,8,1227911.0,10562.0,1238473.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,15,PALI,14,8,1340018.0,13824.0,1353842.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,16,JODHPUR,16,8,1370371.0,13467.0,1383838.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,17,BARMER,12,8,1675314.0,12737.0,1688051.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,18,JALORE,13,8,1444896.0,6230.0,1451126.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,19,UDAIPUR,9,8,1487355.0,11021.0,1498376.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,20,BANSWARA,9,8,1625747.0,11105.0,1636852.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,21,CHITTORGARH,19,8,1488902.0,9831.0,1498733.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,22,RAJSAMAND,11,8,1203306.0,9824.0,1213130.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,23,BHILWARA,11,8,1296244.0,8151.0,1304395.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,24,KOTA,16,8,1487901.0,12256.0,1500157.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+rajasthan,Rajasthan,25,JHALAWAR-BARAN,8,8,1415552.0,5779.0,1421331.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+sikkim,Sikkim,1,Sikkim,15,31,368869.0,16024.0,384893.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,1,TIRUVALLUR,15,6,1413947.0,3865.0,1417812.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,2,CHENNAI NORTH,36,6,899330.0,3159.0,902489.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,3,CHENNAI SOUTH,42,6,1095926.0,3395.0,1099321.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,4,CHENNAI CENTRAL,32,6,727305.0,3244.0,730549.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,5,SRIPERUMBUDUR,32,6,1435381.0,5554.0,1440935.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,6,KANCHEEPURAM,12,6,1253129.0,6449.0,1259578.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,7,ARAKKONAM,27,6,1156724.0,7098.0,1163822.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,8,VELLORE,32,6,1123625.0,5833.0,1129458.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,9,KRISHNAGIRI,28,6,1160887.0,5269.0,1166156.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,10,DHARMAPURI,25,6,1238428.0,9404.0,1247832.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,11,TIRUVANNAMALAI,32,6,1137264.0,9009.0,1146273.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,12,ARANI,30,6,1132317.0,7944.0,1140261.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,13,VILUPPURAM,18,6,1145468.0,7199.0,1152667.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,14,KALLAKURICHI,22,6,1242562.0,7006.0,1249568.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,15,SALEM,26,6,1295702.0,9142.0,1304844.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,16,NAMAKKAL,41,6,1136116.0,10187.0,1146303.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,17,ERODE,32,6,1086406.0,7017.0,1093423.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,18,TIRUPPUR,14,6,1136443.0,6106.0,1142549.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,19,NILGIRIS,17,6,1013616.0,5290.0,1018906.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,20,COIMBATORE,38,6,1366177.0,6656.0,1372833.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,21,POLLACHI,16,6,1120439.0,5606.0,1126045.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,22,DINDIGUL,16,6,1143174.0,6447.0,1149621.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,23,KARUR,55,6,1125359.0,6686.0,1132045.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,24,TIRUCHIRAPPALLI,36,6,1048165.0,7799.0,1055964.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,25,PERAMBALUR,24,6,1119859.0,9367.0,1129226.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,26,CUDDALORE,20,6,1021640.0,9923.0,1031563.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,27,CHIDAMBARAM,15,6,1158718.0,8353.0,1167071.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,28,MAYILADUTHURAI,18,6,1083416.0,4292.0,1087708.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,29,NAGAPATTINAM,10,6,968049.0,4962.0,973011.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,30,THANJAVUR,13,6,1022796.0,5910.0,1028706.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,31,SIVAGANGA,21,6,1048358.0,5061.0,1053419.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,32,MADURAI,22,6,981623.0,5346.0,986969.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,33,THENI,26,6,1133569.0,7650.0,1141219.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,34,VIRUDHUNAGAR,28,6,1053507.0,8394.0,1061901.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,35,RAMANATHAPURAM,26,6,1102130.0,7723.0,1109853.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,36,THOOTHUKKUDI,29,6,973066.0,5460.0,978526.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,37,TENKASI,16,6,1031307.0,7812.0,1039119.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,38,TIRUNELVELI,24,6,1060656.0,6792.0,1067448.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tamil-nadu,Tamil Nadu,39,KANNIYAKUMARI,23,6,1016841.0,12214.0,1029055.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+telangana,Telangana,1,Adilabad,13,7,1219982.0,15615.0,1235597.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+telangana,Telangana,2,Peddapalle,43,7,1082815.0,12480.0,1095295.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+telangana,Telangana,3,Karimnagar,29,7,1302447.0,10405.0,1312852.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+telangana,Telangana,4,Nizamabad,30,7,1226215.0,7366.0,1233581.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+telangana,Telangana,5,Zahirabad,20,7,1225027.0,11566.0,1236593.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+telangana,Telangana,6,Medak,45,7,1372896.0,13343.0,1386239.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+telangana,Telangana,7,Malkajgiri,23,7,1915185.0,18658.0,1933843.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+telangana,Telangana,8,Secunderabad,46,7,1039041.0,8618.0,1047659.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+telangana,Telangana,9,Hyderabad,31,7,1073544.0,6780.0,1080324.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+telangana,Telangana,10,Chevella,44,7,1656178.0,19176.0,1675354.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+telangana,Telangana,11,Mahbubnagar,32,7,1218323.0,7755.0,1226078.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+telangana,Telangana,12,Nagarkurnool,20,7,1205275.0,13948.0,1219223.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+telangana,Telangana,13,Nalgonda,23,7,1277136.0,19188.0,1296324.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+telangana,Telangana,14,Bhongir,40,7,1388579.0,12817.0,1401396.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+telangana,Telangana,15,Warangal,43,7,1255435.0,12511.0,1267946.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+telangana,Telangana,16,Mahabubabad,24,7,1100480.0,8306.0,1108786.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+telangana,Telangana,17,Khammam,36,7,1240582.0,10701.0,1251283.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tripura,Tripura,1,Tripura West,10,30,1192487.0,17322.0,1209809.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+tripura,Tripura,2,Tripura East,10,30,1121664.0,12681.0,1134345.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,1,Saharanpur,11,5,1227175.0,2280.0,1229455.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,2,Kairana,15,5,1075537.0,4269.0,1079806.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,3,Muzaffarnagar,12,5,1075007.0,3662.0,1078669.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,4,Bijnor,12,5,1020877.0,3555.0,1024432.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,5,Nagina,7,5,998870.0,2433.0,1001303.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,6,Moradabad,13,5,1280819.0,2366.0,1283185.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,7,Rampur,7,5,966744.0,1335.0,968079.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,8,Sambhal,13,5,1193721.0,1262.0,1194983.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,9,Amroha,13,5,1108635.0,2055.0,1110690.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,10,Meerut,9,5,1179112.0,3367.0,1182479.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,11,Baghpat,8,5,928628.0,5145.0,933773.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,12,Ghaziabad,15,5,1468608.0,1822.0,1470430.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,13,Gautam Buddha Nagar,16,5,1433370.0,3874.0,1437244.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,14,Bulandshahr,7,5,1049325.0,5074.0,1054399.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,15,Aligarh,15,5,1131155.0,2211.0,1133366.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,16,Hathras,11,5,1079010.0,3710.0,1082720.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,17,Mathura,16,5,953522.0,3524.0,957046.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,18,Agra,12,5,1119183.0,4596.0,1123779.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,19,Fatehpur Sikri,10,5,1028909.0,5246.0,1034155.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,20,Firozabad,8,5,1105210.0,2086.0,1107296.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,21,Mainpuri,9,5,1051023.0,2988.0,1054011.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,22,Etah,11,5,1007609.0,2772.0,1010381.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,23,Badaun,12,5,1090662.0,1102.0,1091764.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,24,Aonla,10,5,1086120.0,2776.0,1088896.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,25,Bareilly,14,5,1116465.0,3093.0,1119558.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,26,Pilibhit,11,5,1155967.0,4980.0,1160947.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,27,Shahjahanpur,11,6,1243585.0,4317.0,1247902.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,28,Kheri,12,5,1209810.0,3549.0,1213359.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,29,Dhaurahra,13,5,1109492.0,2355.0,1111847.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,30,Sitapur,9,5,1100826.0,1189.0,1102015.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,31,Hardoi,13,5,1097322.0,2794.0,1100116.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,32,Misrikh,10,5,1049151.0,2832.0,1051983.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,33,Unnao,9,6,1298002.0,4269.0,1302271.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,34,Mohanlalganj,12,5,1374478.0,2974.0,1377452.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,35,Lucknow,11,5,1133259.0,3633.0,1136892.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,36,Rae Bareli,9,5,1036644.0,2575.0,1039219.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,37,Amethi,14,5,976679.0,3992.0,980671.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,38,Sultanpur,10,5,1030179.0,3208.0,1033387.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,39,Pratapgarh,27,5,943304.0,3984.0,947288.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,40,Farrukhabad,9,5,1031784.0,2010.0,1033794.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,41,Etawah,8,5,1030621.0,3163.0,1033784.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,42,Kannauj,16,5,1214285.0,3548.0,1217833.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,43,Kanpur,12,5,882042.0,5354.0,887396.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,44,Akbarpur,10,5,1079818.0,7135.0,1086953.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,45,Jalaun,7,5,1126966.0,1983.0,1128949.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,46,Jhansi,11,5,1378807.0,1699.0,1380506.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,47,Hamirpur,12,5,1113768.0,1531.0,1115299.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,48,Banda,13,5,1042931.0,1201.0,1044132.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,49,Fatehpur,16,6,1105472.0,1472.0,1106944.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,50,Kaushambi,11,5,1007927.0,1402.0,1009329.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,51,Phulpur,16,5,1011627.0,3197.0,1014824.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,52,Allahabad,15,5,945146.0,1854.0,947000.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,53,Barabanki,14,5,1288381.0,2253.0,1290634.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,54,Faizabad,14,5,1139094.0,1567.0,1140661.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,55,Ambedkar Nagar,9,5,1174672.0,2390.0,1177062.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,56,Baharaich,11,5,1056179.0,387.0,1056566.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,57,Kaiserganj,5,5,1060767.0,1332.0,1062099.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,58,Shrawasti,13,5,1046002.0,526.0,1046528.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,59,Gonda,9,5,951592.0,1292.0,952884.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,60,Domariyaganj,7,5,1016183.0,2782.0,1018965.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,61,Basti,10,5,1077422.0,5448.0,1082870.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,62,Sant Kabir Nagar,12,5,1088750.0,2452.0,1091202.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,63,Maharajganj,9,5,1208722.0,1729.0,1210451.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,64,Gorakhpur,14,5,1151384.0,3029.0,1154413.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,65,Kushi Nagar,10,5,1079710.0,773.0,1080483.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,66,Deoria,8,5,1040381.0,2927.0,1043308.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,67,Bansgaon,9,5,941708.0,3055.0,944763.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,68,Lalganj,8,5,999434.0,4004.0,1003438.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,69,Azamgarh,10,5,1048948.0,5572.0,1054520.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,70,Ghosi,29,5,1147461.0,3129.0,1150590.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,71,Salempur,10,5,913701.0,3661.0,917362.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,72,Ballia,14,5,1001968.0,5354.0,1007322.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,73,Jaunpur,15,5,1096957.0,4831.0,1101788.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,74,Machhlishahr,13,5,1056972.0,3091.0,1060063.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,75,Ghazipur,11,5,1148952.0,4142.0,1153094.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,76,Chandauli,11,5,1113469.0,3030.0,1116499.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,77,Varanasi,8,5,1127081.0,3062.0,1130143.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,78,Bhadohi,11,5,1081697.0,3296.0,1084993.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,79,Mirzapur,11,5,1103900.0,1505.0,1105405.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttar-pradesh,Uttar Pradesh,80,Robertsganj,13,5,1008459.0,1086.0,1009545.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttarakhand,Uttarakhand,1,Tehri Garhwal,12,14,846803.0,15238.0,862041.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttarakhand,Uttarakhand,2,Garhwal,14,14,716561.0,20870.0,737431.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttarakhand,Uttarakhand,3,Almora,8,14,652412.0,16085.0,668497.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttarakhand,Uttarakhand,4,Nainital-Udhamsingh Nagar,11,14,1255964.0,10052.0,1266016.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+uttarakhand,Uttarakhand,5,Haridwar,15,14,1293233.0,9390.0,1302623.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,1,Coochbehar,15,7,1615848.0,7200.0,1623048.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,2,Alipurduars,12,7,1414597.0,6792.0,1421389.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,3,Jalpaiguri,13,7,1571995.0,6394.0,1578389.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,4,Darjeeling,15,7,1319731.0,7681.0,1327412.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,5,Raiganj,21,7,1363996.0,4475.0,1368471.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,6,Balurghat,14,7,1233664.0,3644.0,1237308.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,7,Maldaha Uttar,16,7,1413820.0,3769.0,1417589.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,8,Maldaha Dakshin,18,7,1364552.0,5237.0,1369789.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,9,Jangipur,15,7,1366962.0,2671.0,1369633.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,10,Baharampur,16,7,1380981.0,3789.0,1384770.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,11,Murshidabad,12,7,1539216.0,2343.0,1541559.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,12,Krishnanagar,12,7,1415842.0,9870.0,1425712.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,13,Ranaghat,8,7,1531996.0,8636.0,1540632.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,14,Bangaon,16,7,1487892.0,5216.0,1493108.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,15,Barrackpur,15,7,1137819.0,4041.0,1141860.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,16,Dum dum,15,7,1254461.0,5585.0,1260046.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,17,Barasat,13,7,1527533.0,5068.0,1532601.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,18,Basirhat,16,7,1519128.0,4273.0,1523401.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,19,Jaynagar,12,7,1477368.0,5263.0,1482631.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,20,Mathurapur,13,7,1490330.0,5694.0,1496024.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,21,Diamond harbour,13,7,1524223.0,6594.0,1530817.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,22,Jadavpur,17,7,1558207.0,8302.0,1566509.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,23,Kolkata Dakshin,18,7,1238425.0,5052.0,1243477.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,24,Kolkata Uttar,16,7,955466.0,2967.0,958433.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,25,Howrah,15,7,1268854.0,2942.0,1271796.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,26,Uluberia,13,7,1387012.0,3782.0,1390794.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,27,Sreerampur,12,7,1471838.0,4694.0,1476532.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,28,Hooghly,13,7,1511948.0,5563.0,1517511.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,29,Arambag,11,7,1554300.0,4779.0,1559079.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,30,Tamluk,10,7,1568214.0,9105.0,1577319.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,31,Kanthi,10,7,1519392.0,11605.0,1530997.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,32,Ghatal,8,7,1593450.0,7106.0,1600556.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,33,Jhargram,14,7,1483802.0,7041.0,1490843.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,34,Medinipur,10,7,1474654.0,6909.0,1481563.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,35,Purulia,13,7,1428596.0,5422.0,1434018.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,36,Bankura,14,7,1437806.0,9868.0,1447674.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,37,Bishnupur,8,7,1506951.0,6921.0,1513872.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,38,Bardhaman Purba,8,7,1492448.0,4862.0,1497310.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,39,Bardhaman-Durgapur,9,7,1493984.0,7789.0,1501773.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,40,Asansol,8,7,1296332.0,5208.0,1301540.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,41,Bolpur,9,7,1520408.0,8062.0,1528470.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment
+west-bengal,West Bengal,42,Birbhum,13,7,1521048.0,6384.0,1527432.0,0.0,0.0,MISSING,PASS,PASS,True,assembly_segment

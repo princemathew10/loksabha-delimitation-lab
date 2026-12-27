@@ -1,0 +1,237 @@
+{
+  "disclaimer": "PROVISIONAL SIMULATION \u2014 NOT OFFICIAL DELIMITATION COMMISSION BOUNDARIES OR ALLOCATION",
+  "slug": "sikkim",
+  "state_ut": "Sikkim",
+  "existing_seats": 1,
+  "target_seats": 2,
+  "ideal_pop_2011": 305288.5,
+  "effective_epsilon": 0.1,
+  "n_plans": 401,
+  "samples": {
+    "sample_1_compact_median": {
+      "plan_id": 0,
+      "pop_dev_max_pct": 8.83,
+      "mean_polsby_popper": 0.1214,
+      "min_polsby_popper": 0.0988,
+      "district_splits": 0,
+      "subdistrict_splits": 0,
+      "party_seats": {
+        "BJP": 0,
+        "CAPS": 0,
+        "INC": 0,
+        "IND": 0,
+        "SDF": 0,
+        "SKM": 2,
+        "SRPP": 0
+      },
+      "alliance_seats": {
+        "NDA": 0,
+        "INDIA": 0,
+        "OTHER": 2
+      },
+      "ac_to_seat": {
+        "17": 1,
+        "16": 1,
+        "28": 1,
+        "22": 1,
+        "19": 1,
+        "27": 1,
+        "18": 1,
+        "24": 1,
+        "23": 1,
+        "30": 1,
+        "21": 1,
+        "29": 1,
+        "26": 1,
+        "31": 1,
+        "20": 1,
+        "25": 1,
+        "1": 2,
+        "13": 2,
+        "4": 2,
+        "8": 2,
+        "7": 2,
+        "5": 2,
+        "2": 2,
+        "6": 2,
+        "12": 2,
+        "11": 2,
+        "15": 2,
+        "10": 2,
+        "3": 2,
+        "9": 2,
+        "14": 2
+      },
+      "seats": {
+        "1": {
+          "pop_2011": 332253,
+          "pop_dev_pct": 8.83,
+          "winner_party": "SKM",
+          "winner_alliance": "OTHER",
+          "margin_votes_evm": 28661,
+          "total_evm_votes": 178419,
+          "contains_uncontested_ac": false
+        },
+        "2": {
+          "pop_2011": 278324,
+          "pop_dev_pct": -8.83,
+          "winner_party": "SKM",
+          "winner_alliance": "OTHER",
+          "margin_votes_evm": 47803,
+          "total_evm_votes": 188017,
+          "contains_uncontested_ac": false
+        }
+      }
+    },
+    "sample_2_best_found_other": {
+      "plan_id": 97,
+      "pop_dev_max_pct": 7.84,
+      "mean_polsby_popper": 0.1388,
+      "min_polsby_popper": 0.0541,
+      "district_splits": 2,
+      "subdistrict_splits": 2,
+      "party_seats": {
+        "BJP": 0,
+        "CAPS": 0,
+        "INC": 0,
+        "IND": 0,
+        "SDF": 0,
+        "SKM": 2,
+        "SRPP": 0
+      },
+      "alliance_seats": {
+        "NDA": 0,
+        "INDIA": 0,
+        "OTHER": 2
+      },
+      "ac_to_seat": {
+        "17": 2,
+        "16": 1,
+        "28": 1,
+        "22": 2,
+        "19": 2,
+        "27": 1,
+        "18": 2,
+        "24": 2,
+        "23": 1,
+        "30": 1,
+        "21": 2,
+        "29": 1,
+        "26": 1,
+        "31": 1,
+        "20": 2,
+        "25": 2,
+        "1": 1,
+        "13": 2,
+        "4": 1,
+        "8": 1,
+        "7": 1,
+        "5": 1,
+        "2": 1,
+        "6": 1,
+        "12": 2,
+        "11": 2,
+        "15": 1,
+        "10": 2,
+        "3": 1,
+        "9": 1,
+        "14": 2
+      },
+      "seats": {
+        "1": {
+          "pop_2011": 329227,
+          "pop_dev_pct": 7.84,
+          "winner_party": "SKM",
+          "winner_alliance": "OTHER",
+          "margin_votes_evm": 46973,
+          "total_evm_votes": 205447,
+          "contains_uncontested_ac": false
+        },
+        "2": {
+          "pop_2011": 281350,
+          "pop_dev_pct": -7.84,
+          "winner_party": "SKM",
+          "winner_alliance": "OTHER",
+          "margin_votes_evm": 29247,
+          "total_evm_votes": 160989,
+          "contains_uncontested_ac": false
+        }
+      }
+    },
+    "sample_3_best_found_nda": {
+      "plan_id": 313,
+      "pop_dev_max_pct": 4.75,
+      "mean_polsby_popper": 0.1019,
+      "min_polsby_popper": 0.0911,
+      "district_splits": 2,
+      "subdistrict_splits": 1,
+      "party_seats": {
+        "BJP": 0,
+        "CAPS": 0,
+        "INC": 0,
+        "IND": 0,
+        "SDF": 0,
+        "SKM": 2,
+        "SRPP": 0
+      },
+      "alliance_seats": {
+        "NDA": 1,
+        "INDIA": 0,
+        "OTHER": 1
+      },
+      "ac_to_seat": {
+        "17": 2,
+        "16": 2,
+        "28": 2,
+        "22": 2,
+        "19": 1,
+        "27": 2,
+        "18": 1,
+        "24": 2,
+        "23": 2,
+        "30": 2,
+        "21": 2,
+        "29": 2,
+        "26": 2,
+        "31": 2,
+        "20": 2,
+        "25": 2,
+        "1": 1,
+        "13": 1,
+        "4": 1,
+        "8": 1,
+        "7": 1,
+        "5": 1,
+        "2": 1,
+        "6": 1,
+        "12": 1,
+        "11": 1,
+        "15": 2,
+        "10": 1,
+        "3": 1,
+        "9": 1,
+        "14": 2
+      },
+      "seats": {
+        "1": {
+          "pop_2011": 290778,
+          "pop_dev_pct": -4.75,
+          "winner_party": "SKM",
+          "winner_alliance": "NDA",
+          "margin_votes_evm": 51157,
+          "total_evm_votes": 190441,
+          "contains_uncontested_ac": false
+        },
+        "2": {
+          "pop_2011": 319799,
+          "pop_dev_pct": 4.75,
+          "winner_party": "SKM",
+          "winner_alliance": "OTHER",
+          "margin_votes_evm": 25257,
+          "total_evm_votes": 175995,
+          "contains_uncontested_ac": false
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lok Sabha Delimitation Lab — Provisional Simulation Explorer (543 → 824)</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --banner: #b91c1c;
+      --accent: #1d4ed8;
+      --nda: #ff6f00;
+      --india: #1976d2;
+      --other: #00897b;
+      --pass: #15803d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.45;
+    }
+    .banner {
+      background: var(--banner);
+      color: #fff;
+      text-align: center;
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 0.55rem 1rem;
+      letter-spacing: 0.03em;
+    }
+    header {
+      background: #0f172a;
+      color: #fff;
+      padding: 1.1rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.8rem;
+    }
+    header h1 { margin: 0; font-size: 1.25rem; }
+    header p { margin: 0.15rem 0 0; font-size: 0.82rem; color: #cbd5e1; }
+    .controls { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+    select, button {
+      font: inherit;
+      font-size: 0.85rem;
+      padding: 0.42rem 0.72rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    button.primary { background: var(--accent); color: #fff; border-color: var(--accent); font-weight: 600; }
+    button.goa { background: #0f766e; color: #fff; border-color: #0f766e; font-weight: 600; }
+    button.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+    main { max-width: 1320px; margin: 0 auto; padding: 1.1rem 1.2rem 2.5rem; }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+    .kpi {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.75rem 0.9rem;
+    }
+    .kpi .label { font-size: 0.73rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .kpi .val { font-size: 1.35rem; font-weight: 700; margin-top: 0.15rem; }
+    .kpi .sub { font-size: 0.74rem; color: var(--muted); }
+    .workspace {
+      display: grid;
+      grid-template-columns: minmax(340px, 1.35fr) minmax(300px, 1fr);
+      gap: 1rem;
+      align-items: start;
+    }
+    @media (max-width: 900px) { .workspace { grid-template-columns: 1fr; } }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.95rem 1.05rem;
+      margin-bottom: 1rem;
+    }
+    .panel h2 { margin: 0 0 0.55rem; font-size: 1rem; display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.65rem; }
+    #mapWrap {
+      background: #eaf2f8;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      position: relative;
+      height: 500px;
+      overflow: hidden;
+    }
+    #mapSvg { width: 100%; height: 100%; display: block; }
+    #tooltip {
+      position: absolute;
+      pointer-events: none;
+      background: rgba(15, 23, 42, 0.93);
+      color: #fff;
+      font-size: 0.77rem;
+      padding: 0.45rem 0.65rem;
+      border-radius: 5px;
+      max-width: 260px;
+      display: none;
+      z-index: 10;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.71rem;
+      font-weight: 700;
+      padding: 0.18rem 0.48rem;
+      border-radius: 999px;
+      color: #fff;
+      background: var(--pass);
+    }
+    .badge.warn { background: #b45309; }
+    .badge.gray { background: #64748b; }
+    .cov-bar {
+      display: flex;
+      height: 12px;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #e2e8f0;
+      margin: 0.35rem 0;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+    th, td { text-align: left; padding: 0.36rem 0.45rem; border-bottom: 1px solid #e2e8f0; }
+    th { background: #f1f5f9; font-weight: 600; color: #334155; }
+    .bar-row { display: grid; grid-template-columns: 78px 1fr 125px; gap: 0.45rem; align-items: center; margin: 0.32rem 0; font-size: 0.79rem; }
+    .bar-track { height: 14px; background: #e2e8f0; border-radius: 4px; position: relative; overflow: hidden; }
+    .bar-range { position: absolute; top: 0; bottom: 0; opacity: 0.35; }
+    .bar-p95 { position: absolute; top: 0; bottom: 0; opacity: 0.9; }
+    .bar-med { position: absolute; top: -1px; bottom: -1px; width: 3px; background: #0f172a; }
+    .caveat {
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      color: #78350f;
+      border-radius: 6px;
+      padding: 0.6rem 0.78rem;
+      font-size: 0.79rem;
+      margin-top: 0.65rem;
+    }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0.8rem; }
+    .gallery img { width: 100%; border-radius: 6px; border: 1px solid var(--border); background: #fff; }
+    footer {
+      text-align: center;
+      font-size: 0.76rem;
+      color: var(--muted);
+      padding: 1rem 1rem 2rem;
+      border-top: 1px solid var(--border);
+      margin-top: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="banner">PROVISIONAL SIMULATION — NOT OFFICIAL DELIMITATION COMMISSION BOUNDARIES</div>
+  <header>
+    <div>
+      <h1>Lok Sabha Delimitation Lab</h1>
+      <p>Constitution (107th Amendment) Act, 2026 &amp; Delimitation Act, 2026 — 50% Round-Half-Up Rule (543 → 824 Seats)</p>
+    </div>
+    <div class="controls">
+      <select id="stateSelect" aria-label="Select State or UT"></select>
+      <button class="goa" id="btnGoa">Goa Spotlight (2→3)</button>
+      <button class="primary" id="btnIndia">All-India View</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="kpi-grid" id="kpiGrid"></div>
+
+    <div class="workspace">
+      <div class="panel">
+        <h2>
+          <span id="mapTitle">All-India SOI Boundaries (543 → 824)</span>
+          <span id="statusBadge" class="badge">536 PASS / 0 FAIL</span>
+        </h2>
+        <div class="toolbar" id="sampleBar" style="display:none;"></div>
+        <div class="toolbar" id="modeBar">
+          <button id="btnAlliance" class="active">Color by Alliance</button>
+          <button id="btnParty">Color by Party</button>
+        </div>
+        <div id="mapWrap">
+          <svg id="mapSvg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet"></svg>
+          <div id="tooltip"></div>
+        </div>
+        <div id="mapCaption" style="font-size:0.78rem;color:var(--muted);margin-top:0.45rem;"></div>
+      </div>
+
+      <div>
+        <div class="panel">
+          <h2 id="resultsTitle">National Ensemble (813 Simulated Legislative Seats)</h2>
+          <div style="font-size:0.74rem;color:var(--muted);margin-bottom:0.45rem;">
+            Pale bar = min to <strong>best found (not maximum possible)</strong>; solid = p05–p95; tick = median.
+            5 non-assembly UTs (6 → 11 seats) are reported separately below.
+          </div>
+          <div id="ensembleBars"></div>
+          <div id="caveatBox" class="caveat"></div>
+        </div>
+
+        <div class="panel">
+          <h2>Validation, Mapping Coverage &amp; SC/ST (Provisional)</h2>
+          <div id="qualityBox" style="font-size:0.81rem;"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>All 36 States &amp; UTs — Seat Expansion, Validation &amp; Ensemble Summary</h2>
+      <div style="overflow-x:auto;">
+        <table id="stateTable">
+          <thead>
+            <tr>
+              <th>State / UT</th>
+              <th>Type</th>
+              <th>Seats</th>
+              <th>SC / ST (Prov.)</th>
+              <th>Validation</th>
+              <th>Pop Tol.</th>
+              <th>Plans</th>
+              <th>NDA med (best)</th>
+              <th>INDIA med (best)</th>
+              <th>OTHER med (best)</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>Rendered Publication Maps</h2>
+      <div class="gallery">
+        <a href="./assets/india_delimitation_overview.png" target="_blank"><img src="./assets/india_delimitation_overview.png" alt="All-India Overview" /></a>
+        <a href="./assets/goa_3_sample_maps.png" target="_blank"><img src="./assets/goa_3_sample_maps.png" alt="Goa 3 Sample Maps" /></a>
+        <a href="./assets/india_featured_states_maps.png" target="_blank"><img src="./assets/india_featured_states_maps.png" alt="Featured States Maps" /></a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    PROVISIONAL SIMULATION — NOT OFFICIAL DELIMITATION COMMISSION BOUNDARIES.
+    Primary votes: ECI GE-2024 Statistical Reports #33, #34 &amp; #2A (postal votes kept separate at PC level; Surat PC-24 uncontested = NaN).
+    Boundaries: Survey of India / LGD (CC0-1.0). Population: Census 2011 revised PCA (1,210,854,977).
+  </footer>
+
+  <script>
+    let SUMMARY = null;
+    let INDIA_GEO = null;
+    let CURRENT_SLUG = "__india__";
+    let CURRENT_SAMPLE = null;
+    let COLOR_MODE = "alliance"; // "alliance" | "party"
+    const STATE_GEO_CACHE = {};
+
+    const svg = document.getElementById("mapSvg");
+    const tooltip = document.getElementById("tooltip");
+
+    function esc(s) {
+      return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+    }
+    function fmtNum(n) { return n == null ? "—" : Number(n).toLocaleString("en-IN"); }
+    function colorFor(mode, props) {
+      if (props.winner_party === "UNCONTESTED" || props.contains_uncontested_ac && props.margin_votes_evm === 0) return "#9e9e9e";
+      if (mode === "party") return SUMMARY.party_colors[props.winner_party] || SUMMARY.party_colors.DEFAULT || "#607d8b";
+      return SUMMARY.alliance_colors[props.winner_alliance] || "#00897b";
+    }
+
+    function computeBounds(features) {
+      let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+      const visit = c => {
+        if (typeof c[0] === "number") {
+          if (c[0] < minX) minX = c[0];
+          if (c[0] > maxX) maxX = c[0];
+          if (c[1] < minY) minY = c[1];
+          if (c[1] > maxY) maxY = c[1];
+        } else c.forEach(visit);
+      };
+      features.forEach(f => { if (f.geometry && f.geometry.coordinates) visit(f.geometry.coordinates); });
+      return { minX, minY, maxX, maxY };
+    }
+
+    function geomToPath(geom, proj) {
+      if (!geom) return "";
+      const ringsToD = rings => rings.map(ring =>
+        ring.map((pt, i) => {
+          const [x, y] = proj(pt[0], pt[1]);
+          return (i === 0 ? "M" : "L") + x.toFixed(1) + "," + y.toFixed(1);
+        }).join("") + "Z"
+      ).join(" ");
+      if (geom.type === "Polygon") return ringsToD(geom.coordinates);
+      if (geom.type === "MultiPolygon") return geom.coordinates.map(ringsToD).join(" ");
+      return "";
+    }
+
+    function makeProjector(bounds, W = 800, H = 500, pad = 24) {
+      const midLat = ((bounds.minY + bounds.maxY) / 2) * Math.PI / 180;
+      const cosLat = Math.max(0.25, Math.cos(midLat));
+      const dx = (bounds.maxX - bounds.minX) * cosLat || 1;
+      const dy = (bounds.maxY - bounds.minY) || 1;
+      const scale = Math.min((W - 2 * pad) / dx, (H - 2 * pad) / dy);
+      const cx = (W - dx * scale) / 2;
+      const cy = (H - dy * scale) / 2;
+      return (lon, lat) => [
+        cx + (lon - bounds.minX) * cosLat * scale,
+        cy + (bounds.maxY - lat) * scale
+      ];
+    }
+
+    function showTip(ev, html) {
+      tooltip.innerHTML = html;
+      tooltip.style.display = "block";
+      const rect = document.getElementById("mapWrap").getBoundingClientRect();
+      let left = ev.clientX - rect.left + 12;
+      let top = ev.clientY - rect.top + 12;
+      if (left + 260 > rect.width) left = Math.max(8, left - 270);
+      if (top + 130 > rect.height) top = Math.max(8, top - 110);
+      tooltip.style.left = left + "px";
+      tooltip.style.top = top + "px";
+    }
+    function hideTip() { tooltip.style.display = "none"; }
+
+    function renderBars(items, maxSeats) {
+      const el = document.getElementById("ensembleBars");
+      el.innerHTML = items.map(it => {
+        const pMin = (it.min / maxSeats) * 100;
+        const wAll = Math.max(1.2, ((it.best - it.min) / maxSeats) * 100);
+        const pLo = ((it.p05 != null ? it.p05 : it.min) / maxSeats) * 100;
+        const wMid = Math.max(1.2, (((it.p95 != null ? it.p95 : it.best) - (it.p05 != null ? it.p05 : it.min)) / maxSeats) * 100);
+        const pMed = (it.med / maxSeats) * 100;
+        return `<div class="bar-row">
+          <div style="font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;" title="${esc(it.name)}">${esc(it.name)}</div>
+          <div class="bar-track">
+            <div class="bar-range" style="left:${pMin}%;width:${wAll}%;background:${it.color};"></div>
+            <div class="bar-p95" style="left:${pLo}%;width:${wMid}%;background:${it.color};"></div>
+            <div class="bar-med" style="left:${Math.min(98.5, pMed)}%;"></div>
+          </div>
+          <div style="font-variant-numeric:tabular-nums;font-size:0.74rem;">med <b>${it.med}</b> | ${it.min}–${it.best}</div>
+        </div>`;
+      }).join("");
+    }
+
+    function renderIndiaView() {
+      CURRENT_SLUG = "__india__";
+      document.getElementById("stateSelect").value = "__india__";
+      document.getElementById("sampleBar").style.display = "none";
+      document.getElementById("mapTitle").textContent = "All-India SOI Boundaries (543 → 824)";
+      const badge = document.getElementById("statusBadge");
+      badge.className = "badge";
+      badge.textContent = "536 PASS / 0 FAIL / 6 No-Asm / 1 Uncontested";
+
+      const nat = SUMMARY.national;
+      const val = nat.validation_summary_543_pcs;
+      document.getElementById("kpiGrid").innerHTML = `
+        <div class="kpi"><div class="label">Lok Sabha Seats</div><div class="val">543 → 824</div><div class="sub">792 States + 32 UTs (+281)</div></div>
+        <div class="kpi"><div class="label">Simulated Legislative</div><div class="val">813 seats</div><div class="sub">31 States/UTs (ReCom ensemble)</div></div>
+        <div class="kpi"><div class="label">Non-Assembly UTs</div><div class="val">6 → 11 seats</div><div class="sub">5 UTs (no sub-PC votes)</div></div>
+        <div class="kpi"><div class="label">2024 Validation Gate</div><div class="val">${val.PASS} / 543</div><div class="sub">${val.FAIL} FAIL · ${val.UNCONTESTED_NO_VOTE_DATA} Uncontested</div></div>
+        <div class="kpi"><div class="label">SC / ST (Prov. Assump.)</div><div class="val">${nat.sc_st_provisional_824.sc_seats_provisional} / ${nat.sc_st_provisional_824.st_seats_provisional}</div><div class="sub">GEN: ${nat.sc_st_provisional_824.gen_seats_provisional} (Census 2011)</div></div>
+        <div class="kpi"><div class="label">Postal Votes (Separate)</div><div class="val">${fmtNum(nat.postal_votes_total_separate)}</div><div class="sub">Kept at PC level only</div></div>
+      `;
+
+      // Render SOI India states SVG colored by expanded seats
+      const feats = INDIA_GEO.features;
+      const b = computeBounds(feats);
+      const proj = makeProjector(b, 800, 500, 20);
+      svg.innerHTML = "";
+      feats.forEach(f => {
+        const p = f.properties;
+        const d = geomToPath(f.geometry, proj);
+        const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+        const seats = p.expanded_seats || 1;
+        const intensity = Math.min(1, Math.log1p(seats) / Math.log1p(120));
+        const fill = !p.has_assembly ? "#94a3b8" : `hsl(${205 - intensity * 25}, ${42 + intensity * 40}%, ${88 - intensity * 52}%)`;
+        path.setAttribute("d", d);
+        path.setAttribute("fill", fill);
+        path.setAttribute("stroke", "#0f172a");
+        path.setAttribute("stroke-width", "0.75");
+        path.style.cursor = "pointer";
+        path.addEventListener("mousemove", ev => showTip(ev,
+          `<b>${esc(p.state_ut)}</b><br/>Seats: ${p.existing_seats} → <b>${p.expanded_seats}</b><br/>` +
+          (p.has_assembly ? "Click to inspect 3 sample maps" : "Non-assembly UT (no AC segments)")
+        ));
+        path.addEventListener("mouseleave", hideTip);
+        path.addEventListener("click", () => selectState(p.slug));
+        svg.appendChild(path);
+      });
+      document.getElementById("mapCaption").textContent =
+        "Click any State/UT to view its 3 provisional ReCom sample maps. Grey = 5 non-assembly UTs (no sub-PC vote units).";
+
+      // Results bars
+      document.getElementById("resultsTitle").textContent =
+        COLOR_MODE === "alliance"
+          ? "National Alliance Ensemble (813 Simulated Seats)"
+          : "National Top 10 Parties (813 Simulated Seats)";
+      if (COLOR_MODE === "alliance") {
+        const items = Object.entries(nat.alliance_wise).map(([a, info]) => ({
+          name: a,
+          med: info.mc_median_813_simulated,
+          p05: info.mc_p05_813_simulated,
+          p95: info.mc_p95_813_simulated,
+          min: info.sum_state_min_813_simulated,
+          best: info.sum_state_best_found_813_simulated,
+          color: SUMMARY.alliance_colors[a] || "#607d8b"
+        }));
+        renderBars(items, 813);
+      } else {
+        const items = Object.entries(nat.party_wise)
+          .filter(([p]) => p !== "UNCONTESTED")
+          .slice(0, 10)
+          .map(([p, info]) => ({
+            name: p,
+            med: info.mc_median_813_simulated,
+            p05: info.mc_p05_813_simulated,
+            p95: info.mc_p95_813_simulated,
+            min: info.sum_state_min_813_simulated,
+            best: info.sum_state_best_found_813_simulated,
+            color: SUMMARY.party_colors[p] || SUMMARY.party_colors.DEFAULT || "#607d8b"
+          }));
+        renderBars(items, Math.max(300, ...items.map(i => i.best)) * 1.05);
+      }
+
+      document.getElementById("caveatBox").innerHTML =
+        `<b>Important:</b> "Best found" sums per-state highs from MCMC samples — <b>not maximum possible</b>. ` +
+        `<b>Surat (Gujarat PC-24):</b> uncontested in 2024 (no vote data, never 0). ` +
+        `<b>Non-assembly UTs (6→11):</b> ${esc(nat.non_assembly_ut_note)}`;
+
+      document.getElementById("qualityBox").innerHTML = `
+        <div><b>Mapping Coverage (All 536 PASS PCs):</b> Form 20 PDFs geo-blocked (HTTP 403 from non-India IP) → <b>100% Category D</b> (validated parent AC segments; 99.9947% territorial vote match, 11 special camp rows logged).</div>
+        <div class="cov-bar"><div style="width:100%;background:#64748b;" title="D_UNMAPPED (parent AC segment): 100%"></div></div>
+        <div style="font-size:0.74rem;color:var(--muted);">A Official: 0% · B Village/Ward: 0% · C Approx Voronoi: 0% · D AC-Segment Fallback: 100%</div>
+        <div style="margin-top:0.55rem;"><b>Census 2011 Basis:</b> Revised 640-district PCA (1,210,854,977 pop). Goa uses exact village+town PCA (1,458,545); rest of India uses district-weighted allocation preserving exact district &amp; state totals.</div>
+      `;
+    }
+
+    async function selectState(slug) {
+      if (!slug || slug === "__india__") { renderIndiaView(); return; }
+      const st = SUMMARY.states.find(s => s.slug === slug);
+      if (!st) return;
+      CURRENT_SLUG = slug;
+      document.getElementById("stateSelect").value = slug;
+      document.getElementById("mapTitle").textContent = `${st.state_ut} (${st.existing_seats} → ${st.expanded_seats} Seats)`;
+      const badge = document.getElementById("statusBadge");
+
+      document.getElementById("kpiGrid").innerHTML = `
+        <div class="kpi"><div class="label">Seats (50% Rule)</div><div class="val">${st.existing_seats} → ${st.expanded_seats}</div><div class="sub">+${st.delta_seats} seats</div></div>
+        <div class="kpi"><div class="label">Census 2011 Pop</div><div class="val">${fmtNum(st.pop_2011)}</div><div class="sub">Ideal: ${fmtNum(Math.round(st.pop_2011 / st.expanded_seats))}</div></div>
+        <div class="kpi"><div class="label">SC / ST (Prov.)</div><div class="val">${st.sc_seats_provisional} / ${st.st_seats_provisional}</div><div class="sub">GEN: ${st.gen_seats_provisional}</div></div>
+        <div class="kpi"><div class="label">Validation (PCs)</div><div class="val">${st.val_pass} PASS</div><div class="sub">${st.val_fail} FAIL · ${st.val_uncontested} Uncont.</div></div>
+        <div class="kpi"><div class="label">Ensemble Quality</div><div class="val">${st.n_plans || "—"} plans</div><div class="sub">${st.effective_epsilon ? "±" + Math.round(st.effective_epsilon * 100) + "% pop · PP " + st.mean_polsby_popper : "No AC segments"}</div></div>
+        <div class="kpi"><div class="label">Postal (Separate)</div><div class="val">${fmtNum(st.postal_votes_separate)}</div><div class="sub">Excluded from sub-units</div></div>
+      `;
+
+      const mc = SUMMARY.mapping_coverage[slug] || { pct_A: 0, pct_B: 0, pct_C: 0, pct_D: 100 };
+      document.getElementById("qualityBox").innerHTML = `
+        <div><b>Mapping Coverage:</b> A ${mc.pct_A ?? "—"}% · B ${mc.pct_B ?? "—"}% · C ${mc.pct_C ?? "—"}% · D ${mc.pct_D ?? "—"}%</div>
+        <div class="cov-bar"><div style="width:${mc.pct_D || 100}%;background:#64748b;"></div></div>
+        <div style="font-size:0.77rem;margin-top:0.35rem;"><b>District splits (median):</b> ${st.median_district_splits ?? "—"} · <b>Contiguity bridges:</b> ${st.n_bridges || 0} · <b>Geo vote match:</b> ${st.pct_geo_votes_matched ?? "—"}%</div>
+        <div style="font-size:0.76rem;color:var(--muted);margin-top:0.3rem;">${esc(st.note)}</div>
+      `;
+
+      if (!st.has_assembly) {
+        badge.className = "badge gray";
+        badge.textContent = "NO_SUB_PC_VOTE_UNITS";
+        document.getElementById("sampleBar").style.display = "none";
+        const f = INDIA_GEO.features.find(x => x.properties.slug === slug);
+        if (f) {
+          const b = computeBounds([f]);
+          const proj = makeProjector(b, 800, 500, 40);
+          svg.innerHTML = `<path d="${geomToPath(f.geometry, proj)}" fill="#94a3b8" stroke="#0f172a" stroke-width="1.5"/>`;
+        }
+        document.getElementById("mapCaption").textContent = "Non-assembly UT: no AC segments and Form 20 geo-blocked. Expanded seats not simulated.";
+        document.getElementById("resultsTitle").textContent = `${st.state_ut} — 2024 Baseline Only`;
+        document.getElementById("ensembleBars").innerHTML = `<div style="font-size:0.84rem;">2024 actual PC winners (${st.existing_seats}): NDA ${st.actual_2024_NDA}, INDIA ${st.actual_2024_INDIA}, OTHER ${st.actual_2024_OTHER}. (+${st.delta_seats} expansion seats unsimulated.)</div>`;
+        document.getElementById("caveatBox").textContent = "Sub-PC vote units are required to simulate seat redraws. Provide local Form 20 PDFs to enable ReCom here.";
+        return;
+      }
+
+      badge.className = st.effective_epsilon > 0.101 ? "badge warn" : "badge";
+      badge.textContent = `${st.val_pass} PASS · ±${Math.round(st.effective_epsilon * 100)}% pop`;
+
+      if (!STATE_GEO_CACHE[slug]) {
+        const res = await fetch(`./data/states/${slug}.geojson`);
+        STATE_GEO_CACHE[slug] = await res.json();
+      }
+      const sIdx = SUMMARY.sample_index[slug];
+      if (!CURRENT_SAMPLE || !sIdx.sample_keys.includes(CURRENT_SAMPLE)) {
+        CURRENT_SAMPLE = sIdx.sample_keys[0];
+      }
+      const sampleBar = document.getElementById("sampleBar");
+      sampleBar.style.display = "flex";
+      sampleBar.innerHTML = sIdx.sample_keys.map((k, i) => {
+        const pretty = k.replace("sample_1_compact_median", "Sample 1: Compact Median")
+                        .replace("sample_2_best_found_", "Sample 2: Best Found ")
+                        .replace("sample_3_best_found_", "Sample 3: Best Found ")
+                        .toUpperCase();
+        const label = k === "sample_1_compact_median" ? "1. Compact Median" :
+                      (i === 1 ? "2. Best Found " + k.split("_").pop().toUpperCase() : "3. Best Found " + k.split("_").pop().toUpperCase());
+        return `<button class="${k === CURRENT_SAMPLE ? 'active' : ''}" data-skey="${esc(k)}">${esc(label)}</button>`;
+      }).join("");
+      sampleBar.querySelectorAll("button").forEach(btn => {
+        btn.onclick = () => { CURRENT_SAMPLE = btn.dataset.skey; selectState(slug); };
+      });
+
+      const feats = STATE_GEO_CACHE[slug].features.filter(f => f.properties.sample === CURRENT_SAMPLE);
+      const b = computeBounds(feats);
+      const proj = makeProjector(b, 800, 500, 26);
+      svg.innerHTML = "";
+      feats.forEach(f => {
+        const p = f.properties;
+        const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+        path.setAttribute("d", geomToPath(f.geometry, proj));
+        path.setAttribute("fill", colorFor(COLOR_MODE, p));
+        path.setAttribute("fill-opacity", "0.84");
+        path.setAttribute("stroke", "#0f172a");
+        path.setAttribute("stroke-width", feats.length > 50 ? "0.7" : "1.5");
+        path.addEventListener("mousemove", ev => showTip(ev,
+          `<b>Seat #${p.sim_seat}</b>: ${esc(p.winner_party)} (${esc(p.winner_alliance)})<br/>` +
+          `Pop 2011: ${fmtNum(p.pop_2011)} (${p.pop_dev_pct >= 0 ? "+" : ""}${p.pop_dev_pct}%)<br/>` +
+          (p.winner_party === "UNCONTESTED"
+            ? "Uncontested AC(s) — no vote data"
+            : `EVM margin: +${fmtNum(p.margin_votes_evm)} votes`) +
+          (p.contains_uncontested_ac ? "<br/><i>Touches uncontested Surat AC (no vote data)</i>" : "")
+        ));
+        path.addEventListener("mouseleave", hideTip);
+        svg.appendChild(path);
+      });
+      const sm = sIdx.samples_meta[CURRENT_SAMPLE];
+      document.getElementById("mapCaption").textContent =
+        `Plan #${sm.plan_id} | Max pop dev: ±${sm.pop_dev_max_pct}% | Mean Polsby-Popper: ${sm.mean_polsby_popper} | District splits: ${sm.district_splits}. ` +
+        `PROVISIONAL SIMULATION — NOT OFFICIAL BOUNDARIES.`;
+
+      document.getElementById("resultsTitle").textContent =
+        COLOR_MODE === "alliance"
+          ? `${st.state_ut} — Alliance Ensemble (${st.expanded_seats} Seats)`
+          : `${st.state_ut} — Party Ensemble (${st.expanded_seats} Seats)`;
+      if (COLOR_MODE === "alliance") {
+        const items = Object.entries(st.alliance_summary).map(([a, info]) => ({
+          name: a, med: info.median_seats, min: info.min_seats, best: info.best_found_seats,
+          color: SUMMARY.alliance_colors[a] || "#607d8b"
+        }));
+        renderBars(items, st.expanded_seats);
+      } else {
+        const items = Object.entries(st.party_summary)
+          .sort((x, y) => y[1].median_seats - x[1].median_seats || y[1].best_found_seats - x[1].best_found_seats)
+          .slice(0, 10)
+          .map(([p, info]) => ({
+            name: p, med: info.median_seats, min: info.min_seats, best: info.best_found_seats,
+            color: SUMMARY.party_colors[p] || SUMMARY.party_colors.DEFAULT || "#607d8b"
+          }));
+        renderBars(items, st.expanded_seats);
+      }
+
+      let caveats = `<b>"Best found", not "maximum possible".</b> 2024 actual (${st.existing_seats} seats): NDA ${st.actual_2024_NDA}, INDIA ${st.actual_2024_INDIA}, OTHER ${st.actual_2024_OTHER}.`;
+      if (slug === "gujarat") caveats += " Surat PC-24 is uncontested (NaN votes, never 0); Ahmedabad/Surat LGD municipal gaps use 7 composite urban clusters.";
+      if (slug === "goa") caveats += " Exact Goa village+town Census 2011 PCA (1,458,545; North Goa 818,008 incl. Ponda, South Goa 640,537).";
+      if (st.compactness_filter_relaxed) caveats += " Compactness threshold relaxed to preserve >=15 plans for multi-enclave geometry.";
+      document.getElementById("caveatBox").innerHTML = caveats;
+    }
+
+    function populateTable() {
+      const tbody = document.querySelector("#stateTable tbody");
+      tbody.innerHTML = SUMMARY.states.map(s => `<tr data-slug="${esc(s.slug)}" style="cursor:pointer;">
+        <td><b>${esc(s.state_ut)}</b></td>
+        <td>${s.entity_type.toUpperCase()}</td>
+        <td>${s.existing_seats} → <b>${s.expanded_seats}</b></td>
+        <td>${s.sc_seats_provisional} / ${s.st_seats_provisional}</td>
+        <td>${s.val_pass} PASS${s.val_uncontested ? ` · ${s.val_uncontested} unc.` : ""}${s.val_no_assembly ? ` · ${s.val_no_assembly} no-asm` : ""}</td>
+        <td>${s.effective_epsilon ? "±" + Math.round(s.effective_epsilon * 100) + "%" : "—"}</td>
+        <td>${s.n_plans || "—"}</td>
+        <td>${s.sim_NDA_median != null ? `${s.sim_NDA_median} (${s.sim_NDA_max_best_found})` : "—"}</td>
+        <td>${s.sim_INDIA_median != null ? `${s.sim_INDIA_median} (${s.sim_INDIA_max_best_found})` : "—"}</td>
+        <td>${s.sim_OTHER_median != null ? `${s.sim_OTHER_median} (${s.sim_OTHER_max_best_found})` : "—"}</td>
+      </tr>`).join("");
+      tbody.querySelectorAll("tr").forEach(tr => tr.onclick = () => {
+        selectState(tr.dataset.slug);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    }
+
+    async function init() {
+      const [sRes, gRes] = await Promise.all([
+        fetch("./data/summary.json"),
+        fetch("./data/india_states.geojson")
+      ]);
+      SUMMARY = await sRes.json();
+      INDIA_GEO = await gRes.json();
+
+      const sel = document.getElementById("stateSelect");
+      sel.innerHTML = `<option value="__india__">All India (36 States &amp; UTs)</option>` +
+        SUMMARY.states.map(s => `<option value="${esc(s.slug)}">${esc(s.state_ut)} (${s.existing_seats}→${s.expanded_seats})</option>`).join("");
+      sel.onchange = () => selectState(sel.value);
+      document.getElementById("btnGoa").onclick = () => selectState("goa");
+      document.getElementById("btnIndia").onclick = () => renderIndiaView();
+      document.getElementById("btnAlliance").onclick = () => {
+        COLOR_MODE = "alliance";
+        document.getElementById("btnAlliance").classList.add("active");
+        document.getElementById("btnParty").classList.remove("active");
+        selectState(CURRENT_SLUG);
+      };
+      document.getElementById("btnParty").onclick = () => {
+        COLOR_MODE = "party";
+        document.getElementById("btnParty").classList.add("active");
+        document.getElementById("btnAlliance").classList.remove("active");
+        selectState(CURRENT_SLUG);
+      };
+      populateTable();
+      renderIndiaView();
+    }
+    init().catch(err => {
+      document.getElementById("mapCaption").textContent = "Failed to load data. Serve web/ over HTTP (e.g., python3 -m http.server 8000 --directory web). " + err;
+    });
+  </script>
+</body>
+</html>

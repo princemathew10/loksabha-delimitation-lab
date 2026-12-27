@@ -1,0 +1,48 @@
+# PROVISIONAL SIMULATION — NOT OFFICIAL DELIMITATION COMMISSION ALLOCATION
+# Existing Lok Sabha seats (2024 General Election baseline: 524 States + 19 UTs = 543)
+# Under the Constitution (107th Amendment) Act, 2026 & Delimitation Act, 2026 rule:
+#   expanded_seats = round_half_up(existing_seats * 1.5)
+# Expected sum: 792 State + 32 UT = 824 seats.
+
+disclaimer: "PROVISIONAL SIMULATION — Final seat allocation and boundaries are determined solely by the Delimitation Commission."
+
+entities:
+  # --- 28 States (524 existing -> 792 expanded) ---
+  - {slug: andhra-pradesh, name: "Andhra Pradesh", eci_name: "Andhra Pradesh", eci_code: "S01", census_2011_state_code: "28", entity_type: state, existing_seats: 25, has_assembly: true}
+  - {slug: arunachal-pradesh, name: "Arunachal Pradesh", eci_name: "Arunachal Pradesh", eci_code: "S02", census_2011_state_code: "12", entity_type: state, existing_seats: 2, has_assembly: true}
+  - {slug: assam, name: "Assam", eci_name: "Assam", eci_code: "S03", census_2011_state_code: "18", entity_type: state, existing_seats: 14, has_assembly: true}
+  - {slug: bihar, name: "Bihar", eci_name: "Bihar", eci_code: "S04", census_2011_state_code: "10", entity_type: state, existing_seats: 40, has_assembly: true}
+  - {slug: chhattisgarh, name: "Chhattisgarh", eci_name: "Chhattisgarh", eci_code: "S26", census_2011_state_code: "22", entity_type: state, existing_seats: 11, has_assembly: true}
+  - {slug: goa, name: "Goa", eci_name: "Goa", eci_code: "S05", census_2011_state_code: "30", entity_type: state, existing_seats: 2, has_assembly: true}
+  - {slug: gujarat, name: "Gujarat", eci_name: "Gujarat", eci_code: "S06", census_2011_state_code: "24", entity_type: state, existing_seats: 26, has_assembly: true}
+  - {slug: haryana, name: "Haryana", eci_name: "Haryana", eci_code: "S07", census_2011_state_code: "06", entity_type: state, existing_seats: 10, has_assembly: true}
+  - {slug: himachal-pradesh, name: "Himachal Pradesh", eci_name: "Himachal Pradesh", eci_code: "S08", census_2011_state_code: "02", entity_type: state, existing_seats: 4, has_assembly: true}
+  - {slug: jharkhand, name: "Jharkhand", eci_name: "Jharkhand", eci_code: "S27", census_2011_state_code: "20", entity_type: state, existing_seats: 14, has_assembly: true}
+  - {slug: karnataka, name: "Karnataka", eci_name: "Karnataka", eci_code: "S10", census_2011_state_code: "29", entity_type: state, existing_seats: 28, has_assembly: true}
+  - {slug: kerala, name: "Kerala", eci_name: "Kerala", eci_code: "S11", census_2011_state_code: "32", entity_type: state, existing_seats: 20, has_assembly: true}
+  - {slug: madhya-pradesh, name: "Madhya Pradesh", eci_name: "Madhya Pradesh", eci_code: "S12", census_2011_state_code: "23", entity_type: state, existing_seats: 29, has_assembly: true}
+  - {slug: maharashtra, name: "Maharashtra", eci_name: "Maharashtra", eci_code: "S13", census_2011_state_code: "27", entity_type: state, existing_seats: 48, has_assembly: true}
+  - {slug: manipur, name: "Manipur", eci_name: "Manipur", eci_code: "S14", census_2011_state_code: "14", entity_type: state, existing_seats: 2, has_assembly: true}
+  - {slug: meghalaya, name: "Meghalaya", eci_name: "Meghalaya", eci_code: "S15", census_2011_state_code: "17", entity_type: state, existing_seats: 2, has_assembly: true}
+  - {slug: mizoram, name: "Mizoram", eci_name: "Mizoram", eci_code: "S16", census_2011_state_code: "15", entity_type: state, existing_seats: 1, has_assembly: true}
+  - {slug: nagaland, name: "Nagaland", eci_name: "Nagaland", eci_code: "S17", census_2011_state_code: "13", entity_type: state, existing_seats: 1, has_assembly: true}
+  - {slug: odisha, name: "Odisha", eci_name: "Odisha", eci_code: "S18", census_2011_state_code: "21", entity_type: state, existing_seats: 21, has_assembly: true}
+  - {slug: punjab, name: "Punjab", eci_name: "Punjab", eci_code: "S19", census_2011_state_code: "03", entity_type: state, existing_seats: 13, has_assembly: true}
+  - {slug: rajasthan, name: "Rajasthan", eci_name: "Rajasthan", eci_code: "S20", census_2011_state_code: "08", entity_type: state, existing_seats: 25, has_assembly: true}
+  - {slug: sikkim, name: "Sikkim", eci_name: "Sikkim", eci_code: "S21", census_2011_state_code: "11", entity_type: state, existing_seats: 1, has_assembly: true}
+  - {slug: tamil-nadu, name: "Tamil Nadu", eci_name: "Tamil Nadu", eci_code: "S22", census_2011_state_code: "33", entity_type: state, existing_seats: 39, has_assembly: true}
+  - {slug: telangana, name: "Telangana", eci_name: "Telangana", eci_code: "S29", census_2011_state_code: "28", entity_type: state, existing_seats: 17, has_assembly: true}
+  - {slug: tripura, name: "Tripura", eci_name: "Tripura", eci_code: "S23", census_2011_state_code: "16", entity_type: state, existing_seats: 2, has_assembly: true}
+  - {slug: uttar-pradesh, name: "Uttar Pradesh", eci_name: "Uttar Pradesh", eci_code: "S24", census_2011_state_code: "09", entity_type: state, existing_seats: 80, has_assembly: true}
+  - {slug: uttarakhand, name: "Uttarakhand", eci_name: "Uttarakhand", eci_code: "S28", census_2011_state_code: "05", entity_type: state, existing_seats: 5, has_assembly: true}
+  - {slug: west-bengal, name: "West Bengal", eci_name: "West Bengal", eci_code: "S25", census_2011_state_code: "19", entity_type: state, existing_seats: 42, has_assembly: true}
+
+  # --- 8 Union Territories (19 existing -> 32 expanded) ---
+  - {slug: andaman-and-nicobar-islands, name: "Andaman and Nicobar Islands", eci_name: "Andaman & Nicobar Islands", eci_code: "U01", census_2011_state_code: "35", entity_type: ut, existing_seats: 1, has_assembly: false}
+  - {slug: chandigarh, name: "Chandigarh", eci_name: "Chandigarh", eci_code: "U02", census_2011_state_code: "04", entity_type: ut, existing_seats: 1, has_assembly: false}
+  - {slug: dadra-and-nagar-haveli-and-daman-and-diu, name: "Dadra and Nagar Haveli and Daman and Diu", eci_name: "Dadra & Nagar Haveli and Daman & Diu", eci_code: "U03", census_2011_state_code: "26,25", entity_type: ut, existing_seats: 2, has_assembly: false}
+  - {slug: delhi, name: "NCT of Delhi", eci_name: "NCT OF Delhi", eci_code: "U05", census_2011_state_code: "07", entity_type: ut, existing_seats: 7, has_assembly: true}
+  - {slug: jammu-and-kashmir, name: "Jammu and Kashmir", eci_name: "Jammu and Kashmir", eci_code: "U08", census_2011_state_code: "01", entity_type: ut, existing_seats: 5, has_assembly: true}
+  - {slug: ladakh, name: "Ladakh", eci_name: "Ladakh", eci_code: "U09", census_2011_state_code: "01", entity_type: ut, existing_seats: 1, has_assembly: false}
+  - {slug: lakshadweep, name: "Lakshadweep", eci_name: "Lakshadweep", eci_code: "U06", census_2011_state_code: "31", entity_type: ut, existing_seats: 1, has_assembly: false}
+  - {slug: puducherry, name: "Puducherry", eci_name: "Puducherry", eci_code: "U07", census_2011_state_code: "34", entity_type: ut, existing_seats: 1, has_assembly: true}

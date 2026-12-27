@@ -1,0 +1,237 @@
+{
+  "disclaimer": "PROVISIONAL SIMULATION \u2014 NOT OFFICIAL DELIMITATION COMMISSION BOUNDARIES OR ALLOCATION",
+  "slug": "puducherry",
+  "state_ut": "Puducherry",
+  "existing_seats": 1,
+  "target_seats": 2,
+  "ideal_pop_2011": 623976.5,
+  "effective_epsilon": 0.1,
+  "n_plans": 100,
+  "samples": {
+    "sample_1_compact_median": {
+      "plan_id": 0,
+      "pop_dev_max_pct": 4.82,
+      "mean_polsby_popper": 0.066,
+      "min_polsby_popper": 0.0223,
+      "district_splits": 1,
+      "subdistrict_splits": 2,
+      "party_seats": {
+        "ADMK": 0,
+        "BJP": 0,
+        "BSP": 0,
+        "INC": 2,
+        "IND": 0,
+        "NTK": 0,
+        "SUCI": 0,
+        "URPI": 0
+      },
+      "alliance_seats": {
+        "NDA": 0,
+        "INDIA": 2,
+        "OTHER": 0
+      },
+      "ac_to_seat": {
+        "3": 1,
+        "23": 1,
+        "21": 1,
+        "20": 1,
+        "28": 1,
+        "27": 1,
+        "29": 1,
+        "1": 1,
+        "4": 1,
+        "22": 1,
+        "26": 1,
+        "25": 1,
+        "24": 1,
+        "2": 1,
+        "18": 2,
+        "6": 2,
+        "30": 2,
+        "7": 2,
+        "13": 2,
+        "5": 2,
+        "15": 2,
+        "14": 2,
+        "8": 2,
+        "16": 2,
+        "10": 2,
+        "9": 2,
+        "11": 2,
+        "12": 2,
+        "17": 2,
+        "19": 2
+      },
+      "seats": {
+        "1": {
+          "pop_2011": 593886,
+          "pop_dev_pct": -4.82,
+          "winner_party": "INC",
+          "winner_alliance": "INDIA",
+          "margin_votes_evm": 61896,
+          "total_evm_votes": 376085,
+          "contains_uncontested_ac": false
+        },
+        "2": {
+          "pop_2011": 654067,
+          "pop_dev_pct": 4.82,
+          "winner_party": "INC",
+          "winner_alliance": "INDIA",
+          "margin_votes_evm": 74346,
+          "total_evm_votes": 418648,
+          "contains_uncontested_ac": false
+        }
+      }
+    },
+    "sample_2_best_found_nda": {
+      "plan_id": 1,
+      "pop_dev_max_pct": 5.29,
+      "mean_polsby_popper": 0.0377,
+      "min_polsby_popper": 0.0328,
+      "district_splits": 1,
+      "subdistrict_splits": 2,
+      "party_seats": {
+        "ADMK": 0,
+        "BJP": 0,
+        "BSP": 0,
+        "INC": 2,
+        "IND": 0,
+        "NTK": 0,
+        "SUCI": 0,
+        "URPI": 0
+      },
+      "alliance_seats": {
+        "NDA": 0,
+        "INDIA": 2,
+        "OTHER": 0
+      },
+      "ac_to_seat": {
+        "3": 2,
+        "23": 1,
+        "21": 1,
+        "20": 1,
+        "28": 1,
+        "27": 1,
+        "29": 1,
+        "1": 2,
+        "4": 1,
+        "22": 1,
+        "26": 1,
+        "25": 1,
+        "24": 1,
+        "2": 2,
+        "18": 1,
+        "6": 2,
+        "30": 2,
+        "7": 2,
+        "13": 2,
+        "5": 2,
+        "15": 1,
+        "14": 2,
+        "8": 2,
+        "16": 2,
+        "10": 2,
+        "9": 2,
+        "11": 2,
+        "12": 2,
+        "17": 2,
+        "19": 1
+      },
+      "seats": {
+        "1": {
+          "pop_2011": 590968,
+          "pop_dev_pct": -5.29,
+          "winner_party": "INC",
+          "winner_alliance": "INDIA",
+          "margin_votes_evm": 73426,
+          "total_evm_votes": 373766,
+          "contains_uncontested_ac": false
+        },
+        "2": {
+          "pop_2011": 656985,
+          "pop_dev_pct": 5.29,
+          "winner_party": "INC",
+          "winner_alliance": "INDIA",
+          "margin_votes_evm": 62816,
+          "total_evm_votes": 420967,
+          "contains_uncontested_ac": false
+        }
+      }
+    },
+    "sample_3_best_found_india": {
+      "plan_id": 2,
+      "pop_dev_max_pct": 5.29,
+      "mean_polsby_popper": 0.0377,
+      "min_polsby_popper": 0.0328,
+      "district_splits": 1,
+      "subdistrict_splits": 2,
+      "party_seats": {
+        "ADMK": 0,
+        "BJP": 0,
+        "BSP": 0,
+        "INC": 2,
+        "IND": 0,
+        "NTK": 0,
+        "SUCI": 0,
+        "URPI": 0
+      },
+      "alliance_seats": {
+        "NDA": 0,
+        "INDIA": 2,
+        "OTHER": 0
+      },
+      "ac_to_seat": {
+        "3": 2,
+        "23": 1,
+        "21": 1,
+        "20": 1,
+        "28": 1,
+        "27": 1,
+        "29": 1,
+        "1": 2,
+        "4": 1,
+        "22": 1,
+        "26": 1,
+        "25": 1,
+        "24": 1,
+        "2": 2,
+        "18": 1,
+        "6": 2,
+        "30": 2,
+        "7": 2,
+        "13": 2,
+        "5": 2,
+        "15": 1,
+        "14": 2,
+        "8": 2,
+        "16": 2,
+        "10": 2,
+        "9": 2,
+        "11": 2,
+        "12": 2,
+        "17": 2,
+        "19": 1
+      },
+      "seats": {
+        "1": {
+          "pop_2011": 590968,
+          "pop_dev_pct": -5.29,
+          "winner_party": "INC",
+          "winner_alliance": "INDIA",
+          "margin_votes_evm": 73426,
+          "total_evm_votes": 373766,
+          "contains_uncontested_ac": false
+        },
+        "2": {
+          "pop_2011": 656985,
+          "pop_dev_pct": 5.29,
+          "winner_party": "INC",
+          "winner_alliance": "INDIA",
+          "margin_votes_evm": 62816,
+          "total_evm_votes": 420967,
+          "contains_uncontested_ac": false
+        }
+      }
+    }
+  }
+}

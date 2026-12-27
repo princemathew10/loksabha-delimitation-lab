@@ -1,0 +1,37 @@
+slug,state_ut,eci_state_name,eci_state_code,census_2011_state_code,entity_type,has_assembly,existing_seats,expanded_seats,seat_gain,simulation_status,pop_2011,sc_2011,st_2011
+andhra-pradesh,Andhra Pradesh,Andhra Pradesh,S01,28,state,True,25,38,13,PROVISIONAL_SIMULATION,49386799,8445398,2631145
+arunachal-pradesh,Arunachal Pradesh,Arunachal Pradesh,S02,12,state,True,2,3,1,PROVISIONAL_SIMULATION,1383727,0,951821
+assam,Assam,Assam,S03,18,state,True,14,21,7,PROVISIONAL_SIMULATION,31205576,2231321,3884371
+bihar,Bihar,Bihar,S04,10,state,True,40,60,20,PROVISIONAL_SIMULATION,104099452,16567325,1336573
+chhattisgarh,Chhattisgarh,Chhattisgarh,S26,22,state,True,11,17,6,PROVISIONAL_SIMULATION,25545198,3274269,7822902
+goa,Goa,Goa,S05,30,state,True,2,3,1,PROVISIONAL_SIMULATION,1458545,25449,149275
+gujarat,Gujarat,Gujarat,S06,24,state,True,26,39,13,PROVISIONAL_SIMULATION,60439692,4074447,8917174
+haryana,Haryana,Haryana,S07,06,state,True,10,15,5,PROVISIONAL_SIMULATION,25351462,5113615,0
+himachal-pradesh,Himachal Pradesh,Himachal Pradesh,S08,02,state,True,4,6,2,PROVISIONAL_SIMULATION,6864602,1729252,392126
+jharkhand,Jharkhand,Jharkhand,S27,20,state,True,14,21,7,PROVISIONAL_SIMULATION,32988134,3985644,8645042
+karnataka,Karnataka,Karnataka,S10,29,state,True,28,42,14,PROVISIONAL_SIMULATION,61095297,10474992,4248987
+kerala,Kerala,Kerala,S11,32,state,True,20,30,10,PROVISIONAL_SIMULATION,33406061,3039573,484839
+madhya-pradesh,Madhya Pradesh,Madhya Pradesh,S12,23,state,True,29,44,15,PROVISIONAL_SIMULATION,72626809,11342320,15316784
+maharashtra,Maharashtra,Maharashtra,S13,27,state,True,48,72,24,PROVISIONAL_SIMULATION,112374333,13275898,10510213
+manipur,Manipur,Manipur,S14,14,state,True,2,3,1,PROVISIONAL_SIMULATION,2855794,97328,1167422
+meghalaya,Meghalaya,Meghalaya,S15,17,state,True,2,3,1,PROVISIONAL_SIMULATION,2966889,17355,2555861
+mizoram,Mizoram,Mizoram,S16,15,state,True,1,2,1,PROVISIONAL_SIMULATION,1097206,1218,1036115
+nagaland,Nagaland,Nagaland,S17,13,state,True,1,2,1,PROVISIONAL_SIMULATION,1978502,0,1710973
+odisha,Odisha,Odisha,S18,21,state,True,21,32,11,PROVISIONAL_SIMULATION,41974218,7188463,9590756
+punjab,Punjab,Punjab,S19,03,state,True,13,20,7,PROVISIONAL_SIMULATION,27743338,8860179,0
+rajasthan,Rajasthan,Rajasthan,S20,08,state,True,25,38,13,PROVISIONAL_SIMULATION,68548437,12221593,9238534
+sikkim,Sikkim,Sikkim,S21,11,state,True,1,2,1,PROVISIONAL_SIMULATION,610577,28275,206360
+tamil-nadu,Tamil Nadu,Tamil Nadu,S22,33,state,True,39,59,20,PROVISIONAL_SIMULATION,72147030,14438445,794697
+telangana,Telangana,Telangana,S29,28,state,True,17,26,9,PROVISIONAL_SIMULATION,35193978,5432680,3286928
+tripura,Tripura,Tripura,S23,16,state,True,2,3,1,PROVISIONAL_SIMULATION,3673917,654918,1166813
+uttar-pradesh,Uttar Pradesh,Uttar Pradesh,S24,09,state,True,80,120,40,PROVISIONAL_SIMULATION,199812341,41357608,1134273
+uttarakhand,Uttarakhand,Uttarakhand,S28,05,state,True,5,8,3,PROVISIONAL_SIMULATION,10086292,1892516,291903
+west-bengal,West Bengal,West Bengal,S25,19,state,True,42,63,21,PROVISIONAL_SIMULATION,91276115,21463270,5296953
+andaman-and-nicobar-islands,Andaman and Nicobar Islands,Andaman & Nicobar Islands,U01,35,ut,False,1,2,1,PROVISIONAL_SIMULATION,380581,0,28530
+chandigarh,Chandigarh,Chandigarh,U02,04,ut,False,1,2,1,PROVISIONAL_SIMULATION,1055450,199086,0
+dadra-and-nagar-haveli-and-daman-and-diu,Dadra and Nagar Haveli and Daman and Diu,Dadra & Nagar Haveli and Daman & Diu,U03,"26,25",ut,False,2,3,1,PROVISIONAL_SIMULATION,586956,12310,193927
+delhi,NCT of Delhi,NCT OF Delhi,U05,07,ut,True,7,11,4,PROVISIONAL_SIMULATION,16787941,2812309,0
+jammu-and-kashmir,Jammu and Kashmir,Jammu and Kashmir,U08,01,ut,True,5,8,3,PROVISIONAL_SIMULATION,12267013,924485,1275106
+ladakh,Ladakh,Ladakh,U09,01,ut,False,1,2,1,PROVISIONAL_SIMULATION,274289,506,218193
+lakshadweep,Lakshadweep,Lakshadweep,U06,31,ut,False,1,2,1,PROVISIONAL_SIMULATION,64473,0,61120
+puducherry,Puducherry,Puducherry,U07,34,ut,True,1,2,1,PROVISIONAL_SIMULATION,1247953,196325,0

@@ -1,0 +1,147 @@
+# Editable 2024 Lok Sabha Alliance Configuration
+# Party-wise and alliance-wise results are ALWAYS reported separately.
+# NOTA is excluded from winning a seat and tracked separately.
+# Any party not explicitly listed below defaults to "OTHER".
+
+alliances:
+  NDA:
+    - BJP
+    - TDP
+    - JD(U)
+    - SHS
+    - LJP(RV)
+    - LJPRV
+    - JD(S)
+    - JnP
+    - JNP
+    - RLD
+    - ADAL
+    - HAM(S)
+    - HAMS
+    - AJSUP
+    - AGP
+    - UPPL
+    - NCP
+    - PMK
+    - MGP
+    - SKM
+    - NDPP
+    - NPEP
+    - NPP
+    - RLM
+    - SBSP
+    - NISHAD
+    - BDJS
+    - TMC(M)
+    - AMMK
+    - KMDK
+    - JKP
+    - UDP
+    - HSDP
+    - MNF
+    - IPFT
+    - TMP
+  INDIA:
+    - INC
+    - SP
+    - AITC
+    - DMK
+    - SHS(UBT)
+    - SHSUBT
+    - NCP(SP)
+    - NCPSP
+    - RJD
+    - CPI(M)
+    - CPIM
+    - CPI
+    - CPI(ML)(L)
+    - CPIML(L)
+    - AAP
+    - AAAP
+    - JMM
+    - IUML
+    - JKNC
+    - VCK
+    - MDMK
+    - KEC
+    - KEC(M)
+    - RSP
+    - BAP
+    - RLP
+    - GFP
+    - VIP
+    - AIFB
+    - JKPDP
+    - MMK
+    - KC
+  OTHER:
+    - YSRCP
+    - BJD
+    - BRS
+    - BSP
+    - AIADMK
+    - ADMK
+    - SAD
+    - AIMIM
+    - RGP
+    - ZPM
+    - VPP
+    - IND
+    - SDF
+    - NTK
+    - ASP(KR)
+    - ASPKR
+    - BSW
+    - BPF
+    - CoAP
+    - RVLTGONP
+    - DMDK
+    - JKPC
+    - SAD(A)
+    - SWP
+    - VBA
+    - JCC(J)
+    - GGP
+    - JDL
+    - KC(M)
+
+party_colors:
+  BJP: "#FF6F00"
+  INC: "#1976D2"
+  SP: "#D32F2F"
+  AITC: "#00897B"
+  DMK: "#B71C1C"
+  TDP: "#FBC02D"
+  JD(U): "#2E7D32"
+  SHS: "#F57C00"
+  SHS(UBT): "#6A1B9A"
+  NCP: "#EC407A"
+  NCP(SP): "#8E24AA"
+  RJD: "#388E3C"
+  CPI(M): "#C62828"
+  CPI: "#E53935"
+  LJP(RV): "#FFA000"
+  AAP: "#0288D1"
+  AAAP: "#0288D1"
+  JMM: "#1B5E20"
+  YSRCP: "#1565C0"
+  BJD: "#43A047"
+  BRS: "#E91E63"
+  BSP: "#283593"
+  AIADMK: "#00695C"
+  ADMK: "#00695C"
+  AIMIM: "#004D40"
+  JKNC: "#AD1457"
+  IUML: "#2E7D32"
+  RGP: "#0097A7"
+  ZPM: "#7B1FA2"
+  VPP: "#00ACC1"
+  IND: "#78909C"
+  UNCONTESTED: "#9E9E9E"
+  DEFAULT: "#607D8B"
+
+alliance_colors:
+  NDA: "#FF6F00"
+  INDIA: "#1976D2"
+  OTHER: "#00897B"
+  UNCONTESTED: "#9E9E9E"

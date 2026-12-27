@@ -1,0 +1,37 @@
+slug,state_ut,eci_state_name,eci_state_code,census_2011_state_code,entity_type,has_assembly,existing_seats,expanded_seats,seat_gain,simulation_status
+andhra-pradesh,Andhra Pradesh,Andhra Pradesh,S01,28,state,True,25,38,13,PROVISIONAL_SIMULATION
+arunachal-pradesh,Arunachal Pradesh,Arunachal Pradesh,S02,12,state,True,2,3,1,PROVISIONAL_SIMULATION
+assam,Assam,Assam,S03,18,state,True,14,21,7,PROVISIONAL_SIMULATION
+bihar,Bihar,Bihar,S04,10,state,True,40,60,20,PROVISIONAL_SIMULATION
+chhattisgarh,Chhattisgarh,Chhattisgarh,S26,22,state,True,11,17,6,PROVISIONAL_SIMULATION
+goa,Goa,Goa,S05,30,state,True,2,3,1,PROVISIONAL_SIMULATION
+gujarat,Gujarat,Gujarat,S06,24,state,True,26,39,13,PROVISIONAL_SIMULATION
+haryana,Haryana,Haryana,S07,06,state,True,10,15,5,PROVISIONAL_SIMULATION
+himachal-pradesh,Himachal Pradesh,Himachal Pradesh,S08,02,state,True,4,6,2,PROVISIONAL_SIMULATION
+jharkhand,Jharkhand,Jharkhand,S27,20,state,True,14,21,7,PROVISIONAL_SIMULATION
+karnataka,Karnataka,Karnataka,S10,29,state,True,28,42,14,PROVISIONAL_SIMULATION
+kerala,Kerala,Kerala,S11,32,state,True,20,30,10,PROVISIONAL_SIMULATION
+madhya-pradesh,Madhya Pradesh,Madhya Pradesh,S12,23,state,True,29,44,15,PROVISIONAL_SIMULATION
+maharashtra,Maharashtra,Maharashtra,S13,27,state,True,48,72,24,PROVISIONAL_SIMULATION
+manipur,Manipur,Manipur,S14,14,state,True,2,3,1,PROVISIONAL_SIMULATION
+meghalaya,Meghalaya,Meghalaya,S15,17,state,True,2,3,1,PROVISIONAL_SIMULATION
+mizoram,Mizoram,Mizoram,S16,15,state,True,1,2,1,PROVISIONAL_SIMULATION
+nagaland,Nagaland,Nagaland,S17,13,state,True,1,2,1,PROVISIONAL_SIMULATION
+odisha,Odisha,Odisha,S18,21,state,True,21,32,11,PROVISIONAL_SIMULATION
+punjab,Punjab,Punjab,S19,03,state,True,13,20,7,PROVISIONAL_SIMULATION
+rajasthan,Rajasthan,Rajasthan,S20,08,state,True,25,38,13,PROVISIONAL_SIMULATION
+sikkim,Sikkim,Sikkim,S21,11,state,True,1,2,1,PROVISIONAL_SIMULATION
+tamil-nadu,Tamil Nadu,Tamil Nadu,S22,33,state,True,39,59,20,PROVISIONAL_SIMULATION
+telangana,Telangana,Telangana,S29,28,state,True,17,26,9,PROVISIONAL_SIMULATION
+tripura,Tripura,Tripura,S23,16,state,True,2,3,1,PROVISIONAL_SIMULATION
+uttar-pradesh,Uttar Pradesh,Uttar Pradesh,S24,09,state,True,80,120,40,PROVISIONAL_SIMULATION
+uttarakhand,Uttarakhand,Uttarakhand,S28,05,state,True,5,8,3,PROVISIONAL_SIMULATION
+west-bengal,West Bengal,West Bengal,S25,19,state,True,42,63,21,PROVISIONAL_SIMULATION
+andaman-and-nicobar-islands,Andaman and Nicobar Islands,Andaman & Nicobar Islands,U01,35,ut,False,1,2,1,PROVISIONAL_SIMULATION
+chandigarh,Chandigarh,Chandigarh,U02,04,ut,False,1,2,1,PROVISIONAL_SIMULATION
+dadra-and-nagar-haveli-and-daman-and-diu,Dadra and Nagar Haveli and Daman and Diu,Dadra & Nagar Haveli and Daman & Diu,U03,"26,25",ut,False,2,3,1,PROVISIONAL_SIMULATION
+delhi,NCT of Delhi,NCT OF Delhi,U05,07,ut,True,7,11,4,PROVISIONAL_SIMULATION
+jammu-and-kashmir,Jammu and Kashmir,Jammu and Kashmir,U08,01,ut,True,5,8,3,PROVISIONAL_SIMULATION
+ladakh,Ladakh,Ladakh,U09,01,ut,False,1,2,1,PROVISIONAL_SIMULATION
+lakshadweep,Lakshadweep,Lakshadweep,U06,31,ut,False,1,2,1,PROVISIONAL_SIMULATION
+puducherry,Puducherry,Puducherry,U07,34,ut,True,1,2,1,PROVISIONAL_SIMULATION
