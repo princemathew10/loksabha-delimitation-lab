@@ -1,10 +1,12 @@
-"""Precompute compact JSON/GeoJSON payloads for the 4-page static GitHub Pages dashboard.
+"""Precompute compact JSON/GeoJSON payloads and all-36 State/UT analysis for the GitHub Pages dashboard.
 
-Reads ONLY existing precomputed outputs (zero ReCom re-runs) and writes to data/processed/dashboard/:
-  - national.json
-  - current_pcs/<slug>.geojson  (36 States/UTs)
-  - ac_units/<slug>.geojson     (31 legislative States/UTs)
-  - scenarios/<slug>.json       (31 legislative States/UTs)
+Reads ONLY existing precomputed outputs (zero ReCom re-runs) and writes:
+  - data/processed/dashboard/national.json
+      (incl. state_insights for all 36 States/UTs, national_insights, quality_insights, glossary)
+  - data/processed/dashboard/current_pcs/<slug>.geojson  (36 States/UTs)
+  - data/processed/dashboard/ac_units/<slug>.geojson     (31 legislative States/UTs)
+  - data/processed/dashboard/scenarios/<slug>.json       (31 legislative States/UTs)
+  - docs/all_states_analysis.md                          (structured report covering all 36 States/UTs)
 """
 from __future__ import annotations
 
@@ -13,7 +15,6 @@ import math
 import re
 import unicodedata
 import warnings
-from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
 import geopandas as gpd
@@ -78,7 +79,87 @@ EXACT_STATE_ALIASES = {
     "WEST BENGAL": "west-bengal",
 }
 
-SMALL_SLUGS = {"goa", "delhi", "puducherry", "sikkim", "chandigarh", "lakshadweep", "dadra-and-nagar-haveli-and-daman-and-diu"}
+SMALL_SLUGS = {
+    "goa", "delhi", "puducherry", "sikkim", "chandigarh",
+    "lakshadweep", "dadra-and-nagar-haveli-and-daman-and-diu",
+}
+
+REGIONS: dict[str, list[str]] = {
+    "North India": ["uttar-pradesh", "rajasthan", "haryana", "punjab", "himachal-pradesh", "uttarakhand"],
+    "West India": ["maharashtra", "gujarat", "goa"],
+    "South India": ["tamil-nadu", "karnataka", "andhra-pradesh", "telangana", "kerala"],
+    "East India": ["west-bengal", "bihar", "odisha", "jharkhand"],
+    "Central India": ["madhya-pradesh", "chhattisgarh"],
+    "Northeast India": ["assam", "arunachal-pradesh", "manipur", "meghalaya", "mizoram", "nagaland", "sikkim", "tripura"],
+    "Union Territories": [
+        "delhi", "jammu-and-kashmir", "puducherry",
+        "andaman-and-nicobar-islands", "chandigarh",
+        "dadra-and-nagar-haveli-and-daman-and-diu", "ladakh", "lakshadweep",
+    ],
+}
+
+GLOSSARY = [
+    {
+        "term": "50% Round-Half-Up Seat Rule",
+        "formula": "New seats = round half up (2024 seats × 1.5)",
+        "definition": "Every State and UT grows by half its current Lok Sabha seats, rounding .5 upward.",
+        "example": "Odisha has 21 seats; 21 × 1.5 = 31.5, which rounds up to 32. Across India, 543 becomes 824 (792 States + 32 UTs).",
+    },
+    {
+        "term": "GerryChain ReCom (MCMC Ensemble)",
+        "formula": "Merge 2 neighboring seats → draw a random spanning tree → cut into 2 balanced seats",
+        "definition": "A computer algorithm (ReCombination Markov Chain Monte Carlo) that repeatedly redraws pairs of neighboring constituencies to generate hundreds of valid, contiguous alternative maps without favoring any party.",
+        "example": "After a warm-up period ('burn-in'), every saved map represents a valid alternative layout that obeys contiguity and population limits.",
+    },
+    {
+        "term": "Ensemble, Median & Typical Range (middle 90%)",
+        "formula": "Median = 50th percentile; Typical range = 5th to 95th percentile (p05–p95)",
+        "definition": "Instead of trusting one single map, we look at the whole batch (ensemble) of valid maps. The median is the middle outcome, and the middle 90% range shows what happens on 9 out of 10 random maps.",
+        "example": "If an alliance has median 421 and middle 90% range 414–427, typical redraws move it by only about ±6 seats.",
+    },
+    {
+        "term": "'Best Found' vs 'Maximum Possible'",
+        "formula": "Best found = highest seat count observed inside our sampled maps",
+        "definition": "Because there are astronomically many ways to draw maps, a sample can never prove the absolute theoretical maximum. We always report 'best found', never 'maximum possible'.",
+        "example": "Adding up each state's single luckiest map gives a theoretical high across states that is unlikely to occur all at once.",
+    },
+    {
+        "term": "Population Tolerance (±%)",
+        "formula": "|Seat Pop − Ideal Pop| ÷ Ideal Pop ≤ Tolerance",
+        "definition": "How far a simulated seat's Census 2011 population is allowed to differ from the state's exact average (state population ÷ new seat count). Default target is ±10%.",
+        "example": "When only large assembly segments (ACs) are available — e.g., UP has 403 ACs for 120 seats (3.4 per seat) — hitting ±10% is mathematically rigid, so the algorithm logs a wider feasible tolerance.",
+    },
+    {
+        "term": "Polsby-Popper Compactness (0 to 1)",
+        "formula": "4 × π × Area ÷ (Perimeter²)",
+        "definition": "A shape score comparing a seat's area to its border length. A perfect circle scores 1.0; stretched, jagged, or heavily winding shapes score closer to 0.0.",
+        "example": "Coastal or island states naturally score lower (0.10–0.20) than compact landlocked states (0.20–0.30).",
+    },
+    {
+        "term": "Fragile Seat (<5% Margin)",
+        "formula": "(Winner votes − Runner-up votes) ÷ Total EVM votes < 5%",
+        "definition": "A close constituency where less than 5% of EVM voters separate first and second place. Small shifts in turnout, candidates, or postal ballots could flip these seats.",
+        "example": "A seat won by 12,000 votes out of 400,000 (3.0% margin) is flagged fragile.",
+    },
+    {
+        "term": "Proportional Share & Seat Bonus",
+        "formula": "Expected seats = Expanded seats × 2024 EVM vote share",
+        "definition": "Shows how many seats a party or alliance would win if seats matched its exact statewide vote share. Winner-take-all voting usually gives the leading force a 'seat bonus' above this number.",
+        "example": "Winning 45% of votes in a 40-seat state gives a proportional share of 18 seats, though geographically widespread support can yield 28+ seats.",
+    },
+    {
+        "term": "Statistical Outlier / Possible Gerrymandering",
+        "formula": "z-score = (Best − Mean) ÷ SD ≥ 2.0  OR  Best > Q3 + 1.5 × IQR",
+        "definition": "A red warning flag when a map's seat count for one party sits unusually far above the normal batch of valid maps (2+ standard deviations above the mean, or beyond the Tukey IQR fence).",
+        "example": "An outlier flag is a statistical alert that a specific map looks unusually lopsided — it is not proof of political intent.",
+    },
+    {
+        "term": "Validation Gate & Mapping Confidence (A / B / C / D)",
+        "formula": "Sum of AC EVM votes + PC postal votes == Official ECI PC total (diff = 0)",
+        "definition": "Only constituencies whose sub-unit totals match official ECI results with zero error enter the simulator. Mapping tags show spatial precision: A (official booth area), B (exact village/ward), C (Voronoi approx.), D (parent assembly segment fallback).",
+        "example": "All 536 contested assembly-segment PCs pass with 0 vote difference. Because CEO Form 20 booth PDFs returned HTTP 403 from cloud IPs, votes sit at Category D.",
+    },
+]
 
 
 def _norm(s: object) -> str:
@@ -105,7 +186,6 @@ def _geom_to_compact(geom):
 
 
 def _largest_remainder(shares: dict[str, float], total_seats: int) -> dict[str, int]:
-    """Scale proportional shares to integer seats summing to total_seats."""
     raw = {k: v * total_seats for k, v in shares.items()}
     flr = {k: int(math.floor(v)) for k, v in raw.items()}
     rem = total_seats - sum(flr.values())
@@ -127,7 +207,11 @@ def _outlier_stats(vals: np.ndarray) -> dict:
     best = int(np.max(vals))
     vmin = int(np.min(vals))
     z = (best - mean) / std if std > 1e-9 else 0.0
-    is_out = bool((std > 1e-9 and z >= 2.0) or (iqr > 0 and best > q3 + 1.5 * iqr) or (iqr == 0 and std > 0 and best > q3 + 1.0))
+    is_out = bool(
+        (std > 1e-9 and z >= 2.0)
+        or (iqr > 0 and best > q3 + 1.5 * iqr)
+        or (iqr == 0 and std > 0 and best > q3 + 1.0)
+    )
     return {
         "mean": round(mean, 2),
         "std": round(std, 2),
@@ -142,6 +226,246 @@ def _outlier_stats(vals: np.ndarray) -> dict:
         "z_score_best": round(z, 2),
         "is_outlier": is_out,
     }
+
+
+def _leading_alliance(counts: dict[str, float]) -> tuple[str, float]:
+    best = max(("NDA", "INDIA", "OTHER"), key=lambda a: counts.get(a, 0))
+    return best, float(counts.get(best, 0))
+
+
+def _build_state_insight_cards(
+    st: dict,
+    scen: dict | None,
+    ns_votes_for_state: int,
+    bridges_for_state: int,
+) -> list[dict]:
+    """Generate 3 concise, plain-English insight cards for ANY State or UT (all 36)."""
+    name = st["state_ut"]
+    ex_s = int(st["existing_seats"])
+    exp_s = int(st["expanded_seats"])
+    delta = exp_s - ex_s
+    pop = int(st["pop_2011"])
+    ideal_pop = round(pop / exp_s)
+    sc_s = int(st["sc_seats_provisional"])
+    st_s = int(st["st_seats_provisional"])
+    postal = int(st["postal_votes_separate"])
+
+    if not st["has_assembly"]:
+        ill_a = st.get("illustrative_scaled_alliance", {})
+        top_a, top_v = _leading_alliance(ill_a)
+        act_a, act_v = _leading_alliance({
+            "NDA": st["actual_2024_NDA"],
+            "INDIA": st["actual_2024_INDIA"],
+            "OTHER": st["actual_2024_OTHER"],
+        })
+        return [
+            {
+                "title": "Seat Expansion & 2024 Baseline",
+                "badge": "ILLUSTRATIVE, NOT A FORECAST",
+                "tone": "warn",
+                "text": (
+                    f"{name} grows from {ex_s} to {exp_s} seat{'s' if exp_s != 1 else ''} (+{delta}), "
+                    f"averaging {ideal_pop:,} people per seat (Census 2011). In 2024, {act_a} won {int(act_v)}/{ex_s}; "
+                    f"scaling 2024 vote share proportionally puts {top_a} at {int(top_v)}/{exp_s} (illustrative only, not a forecast)."
+                ),
+            },
+            {
+                "title": "Why No Map Redraw Was Simulated",
+                "badge": "NO SUB-PC VOTE UNITS",
+                "tone": "gray",
+                "text": (
+                    f"This Union Territory has no Legislative Assembly segments, and official booth-level Form 20 PDFs "
+                    f"returned HTTP 403 (geo-blocked) from cloud servers. We refuse to invent fake split-seat boundaries "
+                    f"without verified sub-constituency vote data."
+                ),
+            },
+            {
+                "title": "SC/ST Assumption & Postal Ballots",
+                "badge": "PROVISIONAL",
+                "tone": "info",
+                "text": (
+                    f"Proportional Census 2011 reservation gives {sc_s} SC and {st_s} ST reserved seat(s) out of {exp_s} "
+                    f"(assumption only — Delimitation Commission decides). {postal:,} postal votes are kept separate at UT level."
+                ),
+            },
+        ]
+
+    # Legislative State / UT (31 entities)
+    act_a, act_v = _leading_alliance({
+        "NDA": st["actual_2024_NDA"],
+        "INDIA": st["actual_2024_INDIA"],
+        "OTHER": st["actual_2024_OTHER"],
+    })
+    sim_a_med = {
+        "NDA": st["sim_NDA_median"] or 0,
+        "INDIA": st["sim_INDIA_median"] or 0,
+        "OTHER": st["sim_OTHER_median"] or 0,
+    }
+    sim_top_a, sim_top_v = _leading_alliance(sim_a_med)
+    # Swing calculation across NDA, INDIA, OTHER
+    swings = {
+        "NDA": int((st["sim_NDA_max_best_found"] or 0) - (st["sim_NDA_min"] or 0)),
+        "INDIA": int((st["sim_INDIA_max_best_found"] or 0) - (st["sim_INDIA_min"] or 0)),
+        "OTHER": int((st["sim_OTHER_max_best_found"] or 0) - (st["sim_OTHER_min"] or 0)),
+    }
+    max_sw_a = max(swings, key=lambda k: swings[k])
+    max_sw = swings[max_sw_a]
+
+    # Fragile seats on compact median sample map
+    med_sample = scen["samples"]["sample_1_compact_median"] if scen else None
+    frag_cnt = int(med_sample["fragile_seats_count"]) if med_sample else 0
+    eps_pct = round(float(st["effective_epsilon"]) * 100)
+    acs_per_seat = round(int(st["n_units"]) / max(1, exp_s), 2)
+    pp = float(st["mean_polsby_popper"])
+    n_plans = int(st["n_plans"])
+
+    # Card 1: Seats & Leading Force
+    c1 = (
+        f"{name} expands from {ex_s} to {exp_s} seats (+{delta}), averaging {ideal_pop:,} people per seat (Census 2011). "
+        f"In 2024, {act_a} led with {int(act_v)}/{ex_s}; across {n_plans} valid redrawn maps, {sim_top_a} leads with a median "
+        f"of {sim_top_v:g}/{exp_s} (NDA {sim_a_med['NDA']:g}, INDIA {sim_a_med['INDIA']:g}, OTHER {sim_a_med['OTHER']:g})."
+    )
+
+    # Card 2: Boundary Swing & Fragility
+    if max_sw == 0:
+        c2 = (
+            f"Redrawing lines produced zero seat swings (0-seat spread across all {n_plans} maps), meaning 2024 support "
+            f"is geographically decisive under these building units. The compact median map has {frag_cnt} fragile seat(s) "
+            f"won by less than 5% of EVM votes."
+        )
+        c2_tone = "ok"
+        c2_badge = "STABLE OUTCOME"
+    else:
+        c2 = (
+            f"Purely from redrawing boundaries on identical 2024 votes, {max_sw_a} swings by {max_sw} seat(s) "
+            f"(from {int(st[f'sim_{max_sw_a}_min'] or 0)} to {int(st[f'sim_{max_sw_a}_max_best_found'] or 0)} best found — not max possible). "
+            f"The compact median map contains {frag_cnt} fragile seat(s) with EVM margins under 5%."
+        )
+        c2_tone = "warn" if (max_sw >= 4 or frag_cnt >= 3) else "info"
+        c2_badge = f"±{max_sw} SEAT SWING" if max_sw > 0 else "STABLE"
+
+    # Card 3: Population Balance, SC/ST & Specific Data Caveats
+    extras = []
+    if st["slug"] == "goa":
+        extras.append("Uses exact village+town Census 2011 PCA (1,458,545; 3 urban towns split by electors).")
+    else:
+        extras.append("Uses revised district-weighted Census 2011 totals preserving exact state population.")
+    if eps_pct > 10:
+        extras.append(f"Coarse AC segments ({acs_per_seat} ACs/seat) required a ±{eps_pct}% balance floor instead of ±10%.")
+    else:
+        extras.append(f"Strictly balanced within ±{eps_pct}% ({acs_per_seat} ACs/seat).")
+    if st["slug"] == "gujarat":
+        extras.append("Surat PC-24 is uncontested (NaN votes, never 0); 7 composite urban clusters fill missing LGD city polygons.")
+    if ns_votes_for_state > 0:
+        extras.append(f"{ns_votes_for_state:,} special camp EVM votes logged separately (no polygon).")
+    if bridges_for_state > 0:
+        extras.append(f"{bridges_for_state} island/estuary contiguity bridge(s) used.")
+    if st.get("compactness_filter_relaxed"):
+        extras.append("Compactness filter relaxed to retain a larger valid plan sample.")
+    c3 = (
+        f"Provisional SC/ST reservation: {sc_s} SC, {st_s} ST, {exp_s - sc_s - st_s} GEN. "
+        f"Mean compactness {pp:.2f}/1.00; {postal:,} postal votes kept separate. " + " ".join(extras)
+    )
+
+    return [
+        {"title": "Seats & Leading Force", "badge": f"{ex_s} → {exp_s} SEATS", "tone": "info", "text": c1},
+        {"title": "Boundary Swing & Fragile Seats", "badge": c2_badge, "tone": c2_tone, "text": c2},
+        {"title": "Balance, SC/ST & Data Notes", "badge": f"±{eps_pct}% TOL.", "tone": "ok" if eps_pct <= 10 else "warn", "text": c3},
+    ]
+
+
+def _write_all_states_analysis_md(
+    states_enriched: list[dict],
+    state_insights: dict[str, list[dict]],
+    fragile_counts: dict[str, int],
+    nat_json: dict,
+) -> None:
+    by_slug = {s["slug"]: s for s in states_enriched}
+    lines = [
+        "# All-India State & UT Delimitation Analysis (All 36 Entities)",
+        "",
+        "> **PROVISIONAL SIMULATION — NOT OFFICIAL DELIMITATION COMMISSION BOUNDARIES.**",
+        "> Every legislative State/UT (31 entities, `813` expanded seats) uses the upgraded uniform GerryChain ReCom ensemble (`config/simulation.yaml`); the 5 non-assembly UTs (`11` expanded seats) show proportional scaled baselines labelled **ILLUSTRATIVE, NOT A FORECAST**.",
+        "",
+        "## Why Goa Originally Had Extra Detail — And What Was Upgraded",
+        "",
+        "Goa was the initial pilot requested in the original project brief (`2 → 3` seats), so it received an earlier `2,000`-step override and village+town LGD crosswalk lookups (`publicmap/amche-atlas`, Unlicense) because those small crosswalk CSVs were publicly available in one clean file. After scaling to all 36 States/UTs, **every legislative State/UT now runs on a uniform, deep MCMC schedule** (`500–1,000` steps across all 31 entities, compactness fallback expanded to preserve healthy plan counts), and **all 36 States & UTs receive identical structured analysis and 3 plain-English insight cards** below and inside the interactive dashboard.",
+        "",
+        "*(Village+town Census 2011 crosswalks remain Goa-only solely because nationwide village-to-AC official crosswalks are not uniformly published in open machine-readable form; for the other 30 legislative States/UTs, exact revised Census 2011 district totals are apportioned across overlapping ACs.)*",
+        "",
+        "## Top 10 States by Boundary-Driven Seat Swing",
+        "",
+        "| Rank | State / UT | Seats | Max Swing (Alliance) | Range (Min–Best Found*) | Fragile Seats (<5%) | Plans | Balance Tol. |",
+        "|---:|---|---:|---:|---|---:|---:|---:|",
+    ]
+    leg = [s for s in states_enriched if s["has_assembly"]]
+    def _max_swing(s):
+        return max(
+            (s["sim_NDA_max_best_found"] or 0) - (s["sim_NDA_min"] or 0),
+            (s["sim_INDIA_max_best_found"] or 0) - (s["sim_INDIA_min"] or 0),
+            (s["sim_OTHER_max_best_found"] or 0) - (s["sim_OTHER_min"] or 0),
+        )
+    ranked = sorted(leg, key=lambda s: (-_max_swing(s), -fragile_counts.get(s["slug"], 0)))
+    for i, s in enumerate(ranked[:10], start=1):
+        sw_a = max(
+            ("NDA", "INDIA", "OTHER"),
+            key=lambda a: (s[f"sim_{a}_max_best_found"] or 0) - (s[f"sim_{a}_min"] or 0),
+        )
+        lo = int(s[f"sim_{sw_a}_min"] or 0)
+        hi = int(s[f"sim_{sw_a}_max_best_found"] or 0)
+        lines.append(
+            f"| {i} | **{s['state_ut']}** | {s['existing_seats']}→{s['expanded_seats']} | "
+            f"{sw_a}: **{hi - lo}** | {lo}–{hi} | {fragile_counts.get(s['slug'], 0)} | "
+            f"{s['n_plans']} | ±{round(s['effective_epsilon']*100)}% |"
+        )
+    lines.append("")
+    lines.append("*\\*'Best found' is the highest seat count seen in our sampled maps, never 'maximum possible'.*")
+    lines.append("")
+
+    # Region-by-region detailed breakdowns covering ALL 36 States/UTs
+    for region, slugs in REGIONS.items():
+        lines.append(f"## {region}")
+        lines.append("")
+        lines.append("| State / UT | Seats | SC/ST (Prov.) | 2024 Actual (N/I/O) | Expanded Med. (N/I/O) | Swing | Fragile (<5%) | Plans | Tol. | Compact. |")
+        lines.append("|---|---:|---:|---|---|---:|---:|---:|---:|---:|")
+        for slug in slugs:
+            s = by_slug[slug]
+            act = f"{s['actual_2024_NDA']}/{s['actual_2024_INDIA']}/{s['actual_2024_OTHER']}"
+            scst = f"{s['sc_seats_provisional']}/{s['st_seats_provisional']}"
+            if s["has_assembly"]:
+                med = f"{s['sim_NDA_median']:g}/{s['sim_INDIA_median']:g}/{s['sim_OTHER_median']:g}"
+                sw = f"±{_max_swing(s)}"
+                fr = str(fragile_counts.get(slug, 0))
+                pl = str(s["n_plans"])
+                tol = f"±{round(s['effective_epsilon']*100)}%"
+                pp = f"{s['mean_polsby_popper']:.2f}"
+            else:
+                ia = s["illustrative_scaled_alliance"]
+                med = f"{ia.get('NDA',0)}/{ia.get('INDIA',0)}/{ia.get('OTHER',0)}*"
+                sw = "N/A"
+                fr = "N/A"
+                pl = "0"
+                tol = "N/A"
+                pp = "N/A"
+            lines.append(f"| **{s['state_ut']}** | {s['existing_seats']}→{s['expanded_seats']} | {scst} | {act} | {med} | {sw} | {fr} | {pl} | {tol} | {pp} |")
+        lines.append("")
+        for slug in slugs:
+            s = by_slug[slug]
+            lines.append(f"### {s['state_ut']} ({s['existing_seats']} → {s['expanded_seats']} seats)")
+            for card in state_insights[slug]:
+                lines.append(f"- **{card['title']}** *({card['badge']})*: {card['text']}")
+            lines.append("")
+
+    # Plain-English Glossary mirror
+    lines.append("## Statistical Methods & Terms (Plain-English Guide)")
+    lines.append("")
+    for g in GLOSSARY:
+        lines.append(f"- **{g['term']}** (`{g['formula']}`): {g['definition']} *Example:* {g['example']}")
+    lines.append("")
+
+    out_md = ROOT / "docs" / "all_states_analysis.md"
+    out_md.write_text("\n".join(lines), encoding="utf-8")
+    print(f"Wrote {out_md} ({out_md.stat().st_size // 1024} KB)")
 
 
 def main() -> None:
@@ -163,7 +487,10 @@ def main() -> None:
     ns_segs = pd.read_csv(QUAL / "non_spatial_special_segments.csv")
     bridges = pd.read_csv(QUAL / "contiguity_bridges.csv")
 
-    # 1) Build PC-level 2024 winners & margins lookup
+    ns_votes_by_slug = ns_segs.groupby("slug")["evm_votes"].sum().to_dict() if not ns_segs.empty else {}
+    bridges_by_slug = bridges.groupby("slug").size().to_dict() if not bridges.empty else {}
+
+    # 1) PC-level 2024 winners & margins lookup
     contested = pc_df[~pc_df["is_nota"]].copy()
     pc_info: dict[tuple[str, int], dict] = {}
     for (slug, pc_no), grp in contested.groupby(["slug", "pc_no"]):
@@ -242,12 +569,7 @@ def main() -> None:
                 continue
             feats.append({
                 "type": "Feature",
-                "properties": {
-                    "pc_no": pc_no,
-                    **info,
-                    "val_status": val_map.get((slug, pc_no), "MISSING"),
-                    **mc,
-                },
+                "properties": {"pc_no": pc_no, **info, "val_status": val_map.get((slug, pc_no), "MISSING"), **mc},
                 "geometry": geom,
             })
         fp = OUT / "current_pcs" / f"{slug}.geojson"
@@ -309,26 +631,25 @@ def main() -> None:
 
     # 4) Export scenarios/<slug>.json (31 legislative files)
     sc_bytes = 0
+    scenarios_mem: dict[str, dict] = {}
     st_lookup = {s["slug"]: s for s in state_json["states"]}
+    fragile_counts: dict[str, int] = {}
     for slug in sorted(units["slug"].unique()):
         st = st_lookup[slug]
         edf = pd.read_csv(PROC / "ensembles" / f"{slug}.csv")
         smeta = json.loads((PROC / "state_sample_maps" / f"{slug}.json").read_text(encoding="utf-8"))
 
-        # 2024 EVM vote shares in this state (party & alliance)
         sv = ac_non_nota[ac_non_nota["slug"] == slug]
         sv_tot = float(sv["evm_votes"].sum()) if not sv.empty else 0.0
         p_shares = (sv.groupby("party")["evm_votes"].sum() / max(1.0, sv_tot)).sort_values(ascending=False).to_dict() if sv_tot > 0 else {}
         a_shares = (sv.groupby("alliance")["evm_votes"].sum() / max(1.0, sv_tot)).sort_values(ascending=False).to_dict() if sv_tot > 0 else {}
         exp_seats = int(st["expanded_seats"])
 
-        # Top parties by max seats in ensemble or vote share
         party_cols = [c for c in edf.columns if c.startswith("party_") and c != "party_UNCONTESTED"]
         party_cols.sort(key=lambda c: (-float(edf[c].max()), -float(edf[c].mean())))
         top_p_cols = [c for c in party_cols if edf[c].max() > 0][:10]
         top_parties = [c[len("party_"):] for c in top_p_cols]
 
-        # Compact plans array: [plan_id, pop_dev_pct, mean_pp, dist_splits, alliance_dict, party_dict]
         plans = []
         for _, row in edf.iterrows():
             ad = {a: int(row[f"alliance_{a}"]) for a in ("NDA", "INDIA", "OTHER") if f"alliance_{a}" in edf.columns}
@@ -344,7 +665,6 @@ def main() -> None:
                 pd_row,
             ])
 
-        # Augment sample seat metadata with margin_pct & fragile (<5%)
         samples_aug = {}
         for skey, sdata in smeta["samples"].items():
             seats_aug = {}
@@ -359,7 +679,7 @@ def main() -> None:
                 seats_aug[sno] = {**si, "margin_pct": mp, "fragile": is_frag}
             samples_aug[skey] = {**sdata, "fragile_seats_count": fragile_cnt, "seats": seats_aug}
 
-        # Outlier flags
+        fragile_counts[slug] = int(samples_aug["sample_1_compact_median"]["fragile_seats_count"])
         outliers_a = {a: _outlier_stats(edf[f"alliance_{a}"].to_numpy(dtype=float)) for a in ("NDA", "INDIA", "OTHER") if f"alliance_{a}" in edf.columns}
         outliers_p = {p: _outlier_stats(edf[f"party_{p}"].to_numpy(dtype=float)) for p in top_parties}
 
@@ -386,11 +706,12 @@ def main() -> None:
             "samples": samples_aug,
             "plans": plans,
         }
+        scenarios_mem[slug] = payload
         fp = OUT / "scenarios" / f"{slug}.json"
         fp.write_text(json.dumps(payload, separators=(",", ":")), encoding="utf-8")
         sc_bytes += fp.stat().st_size
 
-    # 5) Build national.json with 2024 actual + expanded (incl. ILLUSTRATIVE scaled 5 non-assembly UTs) + Page 4 metadata
+    # 5) Enrich states + build insights for ALL 36 States & UTs
     mcov_state = {}
     for st in state_json["states"]:
         sub = mcov[mcov["slug"] == st["slug"]]
@@ -402,13 +723,14 @@ def main() -> None:
         }
 
     states_enriched = []
+    state_insights: dict[str, list[dict]] = {}
     illustrative_ut_alliance = {"NDA": 0, "INDIA": 0, "OTHER": 0}
     illustrative_ut_party: dict[str, int] = {}
+
     for st in state_json["states"]:
         slug = st["slug"]
-        entry = {**st, "mapping_coverage": mcov_state[slug]}
+        entry = {**st, "mapping_coverage": mcov_state[slug], "fragile_seats_median_map": fragile_counts.get(slug)}
         if not st["has_assembly"]:
-            # Scale 2024 state/UT vote shares to expanded seats — explicitly ILLUSTRATIVE, NOT A FORECAST
             ut_rows = contested[contested["slug"] == slug].copy()
             ut_rows["alliance"] = ut_rows["party"].str.upper().map(lambda p: p2a.get(p, "OTHER"))
             tot_v = float(ut_rows["total_votes"].sum())
@@ -424,8 +746,124 @@ def main() -> None:
             entry["illustrative_scaled_party"] = p_scaled
             entry["illustrative_label"] = "ILLUSTRATIVE, NOT A FORECAST"
         states_enriched.append(entry)
+        state_insights[slug] = _build_state_insight_cards(
+            entry,
+            scenarios_mem.get(slug),
+            int(round(ns_votes_by_slug.get(slug, 0))),
+            int(bridges_by_slug.get(slug, 0)),
+        )
 
-    # Top sources & license audit for Page 4
+    # National insight cards (Current 2024 & Expanded 824)
+    aw = nat_json["alliance_wise"]
+    top_gain_states = sorted(states_enriched, key=lambda s: -s["delta_seats"])[:4]
+    gain_str = ", ".join(f"{s['state_ut']} (+{s['delta_seats']})" for s in top_gain_states)
+    eps_10 = sum(1 for s in states_enriched if s["has_assembly"] and s["effective_epsilon"] <= 0.101)
+    eps_15 = sum(1 for s in states_enriched if s["has_assembly"] and 0.101 < s["effective_epsilon"] <= 0.151)
+    eps_hi = sum(1 for s in states_enriched if s["has_assembly"] and s["effective_epsilon"] > 0.151)
+    min_plans = min(s["n_plans"] for s in states_enriched if s["has_assembly"])
+    med_plans = int(np.median([s["n_plans"] for s in states_enriched if s["has_assembly"]]))
+
+    national_insights = {
+        "current_2024": [
+            {
+                "title": "Close 2024 Alliance Split",
+                "badge": "543 ACTUAL SEATS",
+                "tone": "info",
+                "text": (
+                    f"In 2024, NDA won {aw['NDA']['actual_2024_seats_543']} seats, INDIA won {aw['INDIA']['actual_2024_seats_543']}, "
+                    f"and OTHER won {aw['OTHER']['actual_2024_seats_543']} (majority: 272). Compared to 2019 mapped with the same 2024 alliances "
+                    f"(NDA {nat_json['comparison_2019_vs_2024_pc_level_only']['alliance_2019_mapped_with_2024_config']['NDA']}, "
+                    f"INDIA {nat_json['comparison_2019_vs_2024_pc_level_only']['alliance_2019_mapped_with_2024_config']['INDIA']}), "
+                    f"2024 was substantially more competitive."
+                ),
+            },
+            {
+                "title": "Who Gains the Most Seats Next",
+                "badge": "+281 NEW SEATS",
+                "tone": "ok",
+                "text": (
+                    f"Under the 50% rule (ROUND_HALF_UP), every state expands proportionally rather than reallocating across states. "
+                    f"Largest raw seat additions: {gain_str}. All 36 States & UTs rise from 543 to 824 seats."
+                ),
+            },
+            {
+                "title": "Data Honesty & Special Cases",
+                "badge": "536/536 PASS",
+                "tone": "warn",
+                "text": (
+                    f"All 536 contested assembly-segment PCs match official ECI results with 0 vote error. "
+                    f"Surat (Gujarat PC-24) was uncontested (no vote data, never 0), and {nat_json['postal_votes_total_separate']:,} "
+                    f"postal ballots are kept separate at PC level."
+                ),
+            },
+        ],
+        "expanded_824": [
+            {
+                "title": "Typical Range vs 'Best Found'",
+                "badge": "813 SIM. + 11 ILLUSTR.*",
+                "tone": "info",
+                "text": (
+                    f"Across 2,000 random national map combinations (813 simulated seats; majority 407), NDA centers at "
+                    f"median {aw['NDA']['mc_median_813_simulated']:g} (middle 90%: {aw['NDA']['mc_p05_813_simulated']:.0f}–{aw['NDA']['mc_p95_813_simulated']:.0f}), "
+                    f"INDIA at {aw['INDIA']['mc_median_813_simulated']:g} ({aw['INDIA']['mc_p05_813_simulated']:.0f}–{aw['INDIA']['mc_p95_813_simulated']:.0f}), "
+                    f"and OTHER at {aw['OTHER']['mc_median_813_simulated']:g}. Adding every state's single luckiest map gives "
+                    f"'best found' totals ({aw['NDA']['sum_state_best_found_813_simulated']} / {aw['INDIA']['sum_state_best_found_813_simulated']}), not realistic simultaneous outcomes."
+                ),
+            },
+            {
+                "title": "Why Party Totals Differ from Alliances",
+                "badge": "SEAT-SHARING EFFECT",
+                "tone": "warn",
+                "text": (
+                    f"Alliance scoring pools partner votes (e.g., SP+INC in UP, AAP+INC in Punjab), whereas party scoring counts "
+                    f"only each party's own votes on merged seats. That lets solo-heavy parties like BJP win higher party-wise "
+                    f"pluralities ({nat_json['party_wise']['BJP']['mc_median_813_simulated']:g}) relative to their alliance ({aw['NDA']['mc_median_813_simulated']:g})."
+                ),
+            },
+            {
+                "title": "Equal Depth Across All 31 Legislative States/UTs",
+                "badge": f"MEDIAN {med_plans} PLANS/STATE",
+                "tone": "ok",
+                "text": (
+                    f"Every legislative State/UT now has {min_plans}+ precomputed ReCom maps (median {med_plans}). "
+                    f"The 5 non-assembly UTs (6→11 seats) show scaled 2024 vote shares marked ILLUSTRATIVE, NOT A FORECAST. "
+                    f"Surat (1 seat) remains flagged uncontested."
+                ),
+            },
+        ],
+    }
+
+    quality_insights = [
+        {
+            "title": "Zero-Error Validation Gate",
+            "badge": "536 PASS / 0 FAIL",
+            "tone": "ok",
+            "text": (
+                "All 536 contested assembly-segment constituencies match official ECI Report #33 candidate-by-candidate "
+                "(including NOTA and 3 Tamil Nadu homonym independent pairs) with zero vote difference."
+            ),
+        },
+        {
+            "title": "Why Goa Originally Looked Deeper — Now Equalized",
+            "badge": "ALL 36 ANALYZED",
+            "tone": "info",
+            "text": (
+                "Goa was the initial pilot and had an extra LGD village+town crosswalk CSV publicly available. "
+                "Every legislative State/UT (31 entities) now runs uniform, deep ReCom ensembles, and all 36 States/UTs "
+                "have identical structured insight cards and docs/all_states_analysis.md write-ups."
+            ),
+        },
+        {
+            "title": "Why Population Tolerance Varies by State",
+            "badge": f"{eps_10} AT ±10%",
+            "tone": "warn",
+            "text": (
+                f"{eps_10} States/UTs hit exact ±10% Census 2011 balance, {eps_15} run at ±11–15%, and {eps_hi} coarse-AC states "
+                f"(such as UP with 3.36 ACs per seat) require ±17–39% because sub-AC booth Form 20 PDFs are geo-blocked (HTTP 403)."
+            ),
+        },
+    ]
+
     sources_table = [
         {"name": "Constitution (107th Amendment) Act, 2026", "url": "https://egazette.gov.in/WriteReadData/2026/278682.pdf", "type": "Official Gazette", "license": "Public Act", "note": "Assented 12 Dec 2026; CG-DL-E-12122026-278682"},
         {"name": "Delimitation Act, 2026 (Act No. 23 of 2026)", "url": "https://egazette.gov.in/WriteReadData/2026/278681.pdf", "type": "Official Gazette", "license": "Public Act", "note": "50% round-half-up seat formula; Census 2011 basis"},
@@ -457,6 +895,10 @@ def main() -> None:
             "parties": illustrative_ut_party,
         },
         "states": states_enriched,
+        "state_insights": state_insights,
+        "national_insights": national_insights,
+        "quality_insights": quality_insights,
+        "glossary": GLOSSARY,
         "party_colors": alliances_cfg["party_colors"],
         "alliance_colors": alliances_cfg["alliance_colors"],
         "geo_match_audit": geo_audit.to_dict("records"),
@@ -474,6 +916,9 @@ def main() -> None:
     }
     nat_path = OUT / "national.json"
     nat_path.write_text(json.dumps(national_payload, separators=(",", ":")), encoding="utf-8")
+
+    # Write structured markdown report covering all 36 States & UTs
+    _write_all_states_analysis_md(states_enriched, state_insights, fragile_counts, nat_json)
 
     tot_mb = (pc_bytes + ac_bytes + sc_bytes + nat_path.stat().st_size) / (1024 * 1024)
     print(f"DONE build_dashboard_data: national={nat_path.stat().st_size // 1024}KB, "

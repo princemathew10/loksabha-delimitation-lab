@@ -6,100 +6,209 @@
   <title>Lok Sabha Delimitation Lab — Provisional Dashboard (543 → 824)</title>
   <style>
     :root {
-      --bg: #f8fafc; --card: #fff; --ink: #0f172a; --muted: #475569;
-      --border: #cbd5e1; --banner: #b91c1c; --navy: #0f172a; --accent: #1d4ed8;
-      --nda: #ff6f00; --india: #1976d2; --other: #00897b; --ok: #15803d; --warn: #b45309;
+      --bg: #f8fafc; --card: #ffffff; --ink: #0f172a; --muted: #475569;
+      --border: #dbe3ee; --banner: #b91c1c; --navy: #0f172a; --accent: #1d4ed8;
+      --nda: #f97316; --india: #2563eb; --other: #0d9488;
+      --ok-bg: #f0fdf4; --ok-bd: #86efac; --ok-tx: #166534;
+      --info-bg: #eff6ff; --info-bd: #93c5fd; --info-tx: #1e40af;
+      --warn-bg: #fffbeb; --warn-bd: #fcd34d; --warn-tx: #92400e;
+      --gray-bg: #f1f5f9; --gray-bd: #cbd5e1; --gray-tx: #334155;
+      --bad-bg: #fef2f2; --bad-bd: #fca5a5; --bad-tx: #991b1b;
     }
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.45; font-size: 14px; }
-    .banner { background: var(--banner); color: #fff; text-align: center; font-weight: 700; font-size: 0.78rem; padding: 0.48rem 0.8rem; letter-spacing: 0.03em; }
-    header { background: var(--navy); color: #fff; padding: 0.9rem 1rem 0; }
-    .head-top { max-width: 1320px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; padding-bottom: 0.6rem; }
-    header h1 { margin: 0; font-size: 1.15rem; }
-    header p { margin: 0.1rem 0 0; font-size: 0.78rem; color: #cbd5e1; }
-    nav.tabs { max-width: 1320px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 0.25rem; }
-    nav.tabs button { background: transparent; color: #cbd5e1; border: none; border-bottom: 3px solid transparent; border-radius: 0; padding: 0.58rem 0.85rem; font-size: 0.82rem; font-weight: 600; cursor: pointer; }
-    nav.tabs button.active { color: #fff; border-bottom-color: #f97316; background: rgba(255,255,255,0.06); }
-    main { max-width: 1320px; margin: 0 auto; padding: 0.9rem 0.85rem 2.5rem; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.5; font-size: 15px;
+    }
+    .banner {
+      background: var(--banner); color: #fff; text-align: center; font-weight: 700;
+      font-size: 0.78rem; padding: 0.5rem 0.9rem; letter-spacing: 0.03em;
+    }
+    header { background: var(--navy); color: #fff; padding: 1rem 1rem 0; }
+    .head-inner {
+      max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap;
+      justify-content: space-between; align-items: center; gap: 0.6rem; padding-bottom: 0.7rem;
+    }
+    header h1 { margin: 0; font-size: 1.25rem; font-weight: 700; }
+    header p { margin: 0.15rem 0 0; font-size: 0.82rem; color: #cbd5e1; }
+    .guide-link {
+      background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 6px; padding: 0.36rem 0.72rem; font-size: 0.8rem; font-weight: 600; cursor: pointer;
+    }
+    .guide-link:hover { background: rgba(255,255,255,0.22); }
+    nav.tabs { max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 0.25rem; }
+    nav.tabs button {
+      background: transparent; color: #cbd5e1; border: none; border-bottom: 3px solid transparent;
+      border-radius: 0; padding: 0.62rem 0.95rem; font-size: 0.85rem; font-weight: 600; cursor: pointer;
+    }
+    nav.tabs button.active { color: #fff; border-bottom-color: #f97316; background: rgba(255,255,255,0.07); }
+    main { max-width: 1240px; margin: 0 auto; padding: 1.05rem 1rem 2.8rem; }
     .page { display: none; }
     .page.active { display: block; }
-    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 0.6rem; margin-bottom: 0.85rem; }
-    .kpi { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 0.62rem 0.78rem; }
-    .kpi .lbl { font-size: 0.69rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
-    .kpi .val { font-size: 1.2rem; font-weight: 700; margin-top: 0.1rem; }
-    .kpi .sub { font-size: 0.71rem; color: var(--muted); }
-    .panel { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 0.82rem 0.92rem; margin-bottom: 0.85rem; }
-    .panel h2 { margin: 0 0 0.5rem; font-size: 0.96rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.4rem; }
-    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem; }
-    .grid-main { display: grid; grid-template-columns: minmax(290px, 1.25fr) minmax(270px, 1fr); gap: 0.85rem; align-items: start; }
-    @media (max-width: 860px) { .grid-2, .grid-main { grid-template-columns: 1fr; } .map-box { height: 340px !important; } }
-    .toolbar { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin-bottom: 0.55rem; }
-    select, input[type=search], button.btn { font: inherit; font-size: 0.8rem; padding: 0.36rem 0.62rem; border-radius: 6px; border: 1px solid var(--border); background: #fff; color: var(--ink); cursor: pointer; }
-    input[type=search] { cursor: text; min-width: 155px; }
+    .page-intro { font-size: 0.9rem; color: var(--muted); margin: 0 0 0.85rem; }
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 0.7rem; margin-bottom: 0.95rem;
+    }
+    .kpi {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 10px; padding: 0.75rem 0.9rem;
+    }
+    .kpi .lbl { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .kpi .val { font-size: 1.32rem; font-weight: 700; margin-top: 0.15rem; }
+    .kpi .sub { font-size: 0.74rem; color: var(--muted); margin-top: 0.08rem; }
+    .panel {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 10px; padding: 1rem 1.1rem; margin-bottom: 0.95rem;
+    }
+    .panel h2 {
+      margin: 0 0 0.65rem; font-size: 1.02rem; display: flex; flex-wrap: wrap;
+      justify-content: space-between; align-items: center; gap: 0.45rem;
+    }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.95rem; }
+    .grid-main { display: grid; grid-template-columns: minmax(290px, 1.2fr) minmax(280px, 1fr); gap: 1rem; align-items: start; }
+    @media (max-width: 860px) {
+      .grid-2, .grid-main { grid-template-columns: 1fr; }
+      .map-box { height: 320px !important; }
+      body { font-size: 14px; }
+    }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; margin-bottom: 0.65rem; }
+    .chips { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; margin: 0.4rem 0 0.2rem; }
+    .chips-lbl { font-size: 0.75rem; color: var(--muted); font-weight: 600; margin-right: 0.2rem; }
+    select, input[type=search], button.btn {
+      font: inherit; font-size: 0.82rem; padding: 0.4rem 0.68rem; border-radius: 7px;
+      border: 1px solid var(--border); background: #fff; color: var(--ink); cursor: pointer;
+    }
+    input[type=search] { cursor: text; min-width: 170px; }
+    button.btn:hover { background: #f1f5f9; }
     button.btn.active { background: var(--navy); color: #fff; border-color: var(--navy); font-weight: 600; }
-    button.btn.goa { background: #0f766e; color: #fff; border-color: #0f766e; font-weight: 600; }
-    .map-box { background: #eaf2f8; border: 1px solid var(--border); border-radius: 6px; height: 420px; position: relative; overflow: hidden; }
+    button.btn.chip { padding: 0.25rem 0.56rem; font-size: 0.76rem; border-radius: 999px; }
+    .map-box {
+      background: #eaf2f8; border: 1px solid var(--border); border-radius: 8px;
+      height: 410px; position: relative; overflow: hidden;
+    }
     .map-box svg { width: 100%; height: 100%; display: block; }
-    .caption { font-size: 0.74rem; color: var(--muted); margin-top: 0.38rem; font-style: italic; }
-    .badge { display: inline-block; font-size: 0.68rem; font-weight: 700; padding: 0.14rem 0.44rem; border-radius: 999px; color: #fff; background: var(--ok); }
-    .badge.warn { background: var(--warn); }
+    .caption { font-size: 0.78rem; color: var(--muted); margin-top: 0.42rem; }
+    .badge {
+      display: inline-block; font-size: 0.68rem; font-weight: 700; padding: 0.16rem 0.5rem;
+      border-radius: 999px; color: #fff; background: #15803d; white-space: nowrap;
+    }
+    .badge.warn { background: #b45309; }
     .badge.danger { background: var(--banner); }
     .badge.gray { background: #64748b; }
     .badge.info { background: var(--accent); }
-    .callout { background: #fffbeb; border: 1px solid #fcd34d; color: #78350f; border-radius: 6px; padding: 0.55rem 0.75rem; font-size: 0.78rem; margin-top: 0.55rem; }
-    .callout.danger { background: #fef2f2; border-color: #f87171; color: #7f1d1d; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.77rem; }
-    th, td { text-align: left; padding: 0.34rem 0.42rem; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
-    th { background: #f1f5f9; font-weight: 600; position: sticky; top: 0; }
-    th.sortable { cursor: pointer; }
-    .table-wrap { overflow-x: auto; max-height: 440px; overflow-y: auto; border: 1px solid #e2e8f0; border-radius: 6px; }
-    .bar-row { display: grid; grid-template-columns: 74px 1fr 122px; gap: 0.4rem; align-items: center; margin: 0.28rem 0; font-size: 0.76rem; }
-    .bar-track { height: 13px; background: #e2e8f0; border-radius: 4px; position: relative; overflow: hidden; }
-    .bar-fill { position: absolute; top: 0; bottom: 0; }
+    .callout {
+      background: var(--warn-bg); border: 1px solid var(--warn-bd); color: var(--warn-tx);
+      border-radius: 8px; padding: 0.68rem 0.88rem; font-size: 0.83rem; margin-top: 0.65rem;
+    }
+    .callout.danger { background: var(--bad-bg); border-color: var(--bad-bd); color: var(--bad-tx); }
+    .bar-row {
+      display: grid; grid-template-columns: 78px 1fr 142px; gap: 0.45rem;
+      align-items: center; margin: 0.36rem 0; font-size: 0.8rem;
+    }
+    .bar-track { height: 14px; background: #e2e8f0; border-radius: 5px; position: relative; overflow: hidden; }
+    .bar-fill { position: absolute; top: 0; bottom: 0; border-radius: 3px; }
     .bar-tick { position: absolute; top: -1px; bottom: -1px; width: 3px; background: #0f172a; }
-    .slider-row { display: grid; grid-template-columns: 1fr auto; gap: 0.3rem 0.7rem; align-items: center; font-size: 0.79rem; margin: 0.4rem 0; }
+    .slider-row { display: grid; grid-template-columns: 1fr auto; gap: 0.25rem 0.6rem; font-size: 0.83rem; margin: 0.4rem 0; }
     .slider-row input[type=range] { grid-column: 1 / -1; width: 100%; accent-color: var(--accent); }
-    #tooltip { position: fixed; pointer-events: none; background: rgba(15,23,42,0.94); color: #fff; font-size: 0.74rem; padding: 0.42rem 0.6rem; border-radius: 5px; max-width: 250px; display: none; z-index: 99; line-height: 1.35; }
+    .table-wrap { overflow-x: auto; max-height: 410px; overflow-y: auto; border: 1px solid #e2e8f0; border-radius: 8px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.81rem; }
+    th, td { text-align: left; padding: 0.42rem 0.52rem; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+    th { background: #f1f5f9; font-weight: 600; position: sticky; top: 0; z-index: 1; }
+    th.sortable { cursor: pointer; }
     .fragile-row { background: #fef2f2; }
-    .legend { display: flex; flex-wrap: wrap; gap: 0.55rem; font-size: 0.72rem; margin-top: 0.35rem; color: var(--muted); }
-    .legend span { display: inline-flex; align-items: center; gap: 0.25rem; }
-    .swatch { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
-    footer { text-align: center; font-size: 0.73rem; color: var(--muted); padding: 1rem; border-top: 1px solid var(--border); }
-    .limits-list { margin: 0.35rem 0 0; padding-left: 1.2rem; font-weight: 600; }
+    .legend { display: flex; flex-wrap: wrap; gap: 0.6rem; font-size: 0.76rem; margin-top: 0.4rem; color: var(--muted); }
+    .legend span { display: inline-flex; align-items: center; gap: 0.28rem; }
+    .swatch { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+    /* Bottom Insight Cards */
+    .insights-section { margin-top: 1.1rem; }
+    .insights-heading {
+      font-size: 0.92rem; font-weight: 700; color: var(--navy);
+      text-transform: uppercase; letter-spacing: 0.04em; margin: 0 0 0.55rem;
+    }
+    .insights-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); gap: 0.75rem;
+    }
+    .insight-card {
+      border-radius: 10px; border: 1px solid var(--border); padding: 0.85rem 0.95rem;
+      background: var(--card); display: flex; flex-direction: column; gap: 0.35rem;
+    }
+    .insight-card.ok { background: var(--ok-bg); border-color: var(--ok-bd); color: var(--ok-tx); }
+    .insight-card.info { background: var(--info-bg); border-color: var(--info-bd); color: var(--info-tx); }
+    .insight-card.warn { background: var(--warn-bg); border-color: var(--warn-bd); color: var(--warn-tx); }
+    .insight-card.gray { background: var(--gray-bg); border-color: var(--gray-bd); color: var(--gray-tx); }
+    .insight-card.danger { background: var(--bad-bg); border-color: var(--bad-bd); color: var(--bad-tx); }
+    .insight-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.45rem; }
+    .insight-title { font-weight: 700; font-size: 0.9rem; color: var(--ink); }
+    .insight-card p { margin: 0; font-size: 0.83rem; color: #1e293b; line-height: 1.48; }
+
+    /* Plain-English Glossary */
+    .glossary-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0.75rem;
+    }
+    .gloss-card {
+      border: 1px solid var(--border); border-radius: 9px; padding: 0.8rem 0.9rem; background: #f8fafc;
+    }
+    .gloss-card h3 { margin: 0 0 0.25rem; font-size: 0.9rem; color: var(--navy); }
+    .gloss-formula {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.73rem;
+      background: #e2e8f0; color: #0f172a; display: inline-block; padding: 0.14rem 0.42rem;
+      border-radius: 4px; margin-bottom: 0.35rem;
+    }
+    .gloss-card p { margin: 0.2rem 0; font-size: 0.81rem; color: #334155; }
+    details.panel summary { cursor: pointer; font-weight: 700; font-size: 0.96rem; list-style: none; }
+    details.panel summary::-webkit-details-marker { display: none; }
+    details.panel summary::before { content: "▸ "; color: var(--accent); }
+    details.panel[open] summary::before { content: "▾ "; }
+    details.panel .detail-body { margin-top: 0.7rem; }
+
+    #tooltip {
+      position: fixed; pointer-events: none; background: rgba(15,23,42,0.94); color: #fff;
+      font-size: 0.76rem; padding: 0.45rem 0.65rem; border-radius: 6px; max-width: 260px;
+      display: none; z-index: 99; line-height: 1.38;
+    }
+    .limits-list { margin: 0.4rem 0 0; padding-left: 1.25rem; font-weight: 600; font-size: 0.88rem; }
+    footer {
+      text-align: center; font-size: 0.76rem; color: var(--muted);
+      padding: 1.1rem 1rem; border-top: 1px solid var(--border);
+    }
   </style>
 </head>
 <body>
   <div class="banner">PROVISIONAL SIMULATION — NOT OFFICIAL DELIMITATION COMMISSION BOUNDARIES</div>
   <header>
-    <div class="head-top">
+    <div class="head-inner">
       <div>
         <h1>Lok Sabha Delimitation Lab</h1>
-        <p>Static Dashboard · 50% Round-Half-Up Rule (543 → 824 Seats) · Census 2011 &amp; ECI 2024 Data</p>
+        <p>Explore India's 50% seat expansion rule (543 → 824 seats) using 2024 election votes &amp; Census 2011</p>
       </div>
-      <div style="font-size:0.74rem;color:#94a3b8;">Precomputed offline data · Zero simulation in browser</div>
+      <button class="guide-link" id="btnGuide">Guide to terms →</button>
     </div>
     <nav class="tabs" id="navTabs">
       <button data-page="p1" class="active">1. National View</button>
       <button data-page="p2">2. State Drill-Down</button>
       <button data-page="p3">3. Party Scenario Explorer</button>
-      <button data-page="p4">4. Method &amp; Data Quality</button>
+      <button data-page="p4">4. Method &amp; Terms</button>
     </nav>
   </header>
 
   <main>
     <!-- PAGE 1: NATIONAL VIEW -->
     <section id="p1" class="page active">
+      <p class="page-intro">Compare actual 2024 Lok Sabha results (543 seats) with a 50% seat expansion (824 seats). Click any state on the map or table to inspect it closely.</p>
       <div class="kpi-grid" id="p1Kpis"></div>
+
       <div class="panel">
         <div class="toolbar">
-          <button class="btn active" id="p1Current">Current 2024 (543 seats)</button>
-          <button class="btn" id="p1Expanded">Expanded 50% Rule (824 seats)</button>
-          <span style="width:8px;"></span>
+          <button class="btn active" id="p1Current">Current 2024 (543)</button>
+          <button class="btn" id="p1Expanded">Expanded 50% Rule (824)</button>
+          <span style="width:6px;"></span>
           <button class="btn active" id="p1Alliance">By Alliance</button>
           <button class="btn" id="p1Party">By Party</button>
-          <button class="btn goa" id="p1GoaBtn">Open Goa (2→3)</button>
         </div>
-        <div class="grid-main">
+        <div class="chips" id="p1Featured"></div>
+        <div class="grid-main" style="margin-top:0.65rem;">
           <div>
             <div class="map-box"><svg id="p1Map" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet"></svg></div>
             <div class="legend" id="p1Legend"></div>
@@ -113,53 +222,58 @@
           </div>
         </div>
       </div>
+
       <div class="panel">
         <h2>
-          <span>All 36 States &amp; UTs</span>
-          <input type="search" id="p1Search" placeholder="Filter state or UT..." />
+          <span>All 36 States &amp; Union Territories</span>
+          <input type="search" id="p1Search" placeholder="Search state or UT..." />
         </h2>
         <div class="table-wrap">
           <table id="p1Table">
             <thead>
               <tr>
                 <th class="sortable" data-k="state_ut">State / UT</th>
-                <th>Status</th>
-                <th class="sortable" data-k="existing_seats">2024 Seats</th>
+                <th>Analysis Status</th>
+                <th class="sortable" data-k="existing_seats">2024</th>
                 <th class="sortable" data-k="expanded_seats">Expanded</th>
                 <th>NDA</th>
                 <th>INDIA</th>
                 <th>OTHER</th>
-                <th>Validation</th>
+                <th>Maps</th>
               </tr>
             </thead>
             <tbody></tbody>
           </table>
         </div>
-        <div class="caption">Click any row to open its State Drill-Down. The 5 non-assembly UTs (6 → 11 seats) show seats scaled from their 2024 vote share in expanded mode and are explicitly marked <b>ILLUSTRATIVE, NOT A FORECAST</b>.</div>
+        <div class="caption">All 31 States/UTs with assemblies are simulated with equal depth. The 5 Union Territories without assemblies (6 → 11 seats) show vote-share estimates labeled <b>ILLUSTRATIVE, NOT A FORECAST</b>.</div>
+      </div>
+
+      <div class="insights-section">
+        <div class="insights-heading">Key Insights — National View</div>
+        <div class="insights-grid" id="p1Insights"></div>
       </div>
     </section>
 
     <!-- PAGE 2: STATE DRILL-DOWN -->
     <section id="p2" class="page">
+      <p class="page-intro">Pick any State or Union Territory to compare today's 2024 map side-by-side with a simulated new map under the 50% seat expansion rule.</p>
       <div class="panel">
         <div class="toolbar">
-          <label for="p2State"><b>State / UT:</b></label>
+          <label for="p2State"><b>Choose State / UT:</b></label>
           <select id="p2State"></select>
-          <button class="btn goa" id="p2Goa">Goa (2→3)</button>
           <span id="p2Status"></span>
         </div>
-        <div class="kpi-grid" id="p2Kpis" style="margin-bottom:0.2rem;"></div>
+        <div class="chips" id="p2Featured"></div>
+        <div class="kpi-grid" id="p2Kpis" style="margin:0.75rem 0 0;"></div>
       </div>
 
       <div class="grid-2">
         <div class="panel">
-          <h2>
-            <span id="p2LeftTitle">Current Map (2024)</span>
-          </h2>
+          <h2><span id="p2LeftTitle">Current 2024 Map</span></h2>
           <div class="toolbar" id="p2LeftTabs">
-            <button class="btn active" data-l="pc">Current PCs &amp; Winners</button>
-            <button class="btn" data-l="ac">AC-Segment Winner &amp; Margin</button>
-            <button class="btn" data-l="conf">Mapping Confidence (A/B/C/D)</button>
+            <button class="btn active" data-l="pc">2024 Winners</button>
+            <button class="btn" data-l="ac">Sub-Unit Margins</button>
+            <button class="btn" data-l="conf">Confidence (A–D)</button>
           </div>
           <div class="map-box"><svg id="p2LeftMap" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet"></svg></div>
           <div class="legend" id="p2LeftLegend"></div>
@@ -167,7 +281,7 @@
         </div>
 
         <div class="panel">
-          <h2><span id="p2RightTitle">Simulated Expanded Map</span></h2>
+          <h2><span id="p2RightTitle">Simulated New Map</span></h2>
           <div class="toolbar" id="p2SampleBtns"></div>
           <div class="map-box"><svg id="p2RightMap" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet"></svg></div>
           <div class="legend" id="p2RightLegend"></div>
@@ -177,43 +291,49 @@
 
       <div class="grid-2">
         <div class="panel">
-          <h2>Current vs Simulated Party Tally</h2>
+          <h2>Party-Wise Tally (Current vs Simulated)</h2>
           <div class="table-wrap"><table id="p2TallyTable"></table></div>
-          <div class="caption">Party-wise counts do not pool alliance partners on merged seats. Provisional SC/ST counts use Census 2011 shares.</div>
+          <div class="caption">Party counts do not pool alliance partners on merged seats. Provisional SC/ST seats follow Census 2011 shares.</div>
         </div>
         <div class="panel">
-          <h2>Simulated Seats: Population, Margin &amp; Fragility</h2>
+          <h2>New Seats: Population &amp; Margin</h2>
           <div class="table-wrap"><table id="p2SeatTable"></table></div>
-          <div class="caption">Rows shaded red are fragile seats with EVM margin under 5%. Postal votes are excluded from sub-units and kept at PC level.</div>
+          <div class="caption">Red rows are fragile seats (margin under 5% of EVM votes). Postal votes are kept separate at constituency level.</div>
         </div>
+      </div>
+
+      <div class="insights-section">
+        <div class="insights-heading" id="p2InsightsHeading">Key Insights — State Drill-Down</div>
+        <div class="insights-grid" id="p2Insights"></div>
       </div>
     </section>
 
     <!-- PAGE 3: PARTY SCENARIO EXPLORER -->
     <section id="p3" class="page">
+      <p class="page-intro">Test how different boundary rules affect a single party or alliance inside any State/UT using our precomputed map batch — zero simulation runs on your phone or laptop.</p>
       <div class="panel">
         <div class="toolbar">
           <label for="p3State"><b>State:</b></label>
           <select id="p3State"></select>
-          <label for="p3Mode"><b>Focus:</b></label>
+          <label for="p3Mode"><b>Group by:</b></label>
           <select id="p3Mode">
             <option value="alliance">Alliance</option>
             <option value="party">Party</option>
           </select>
-          <label for="p3Target"><b>Select:</b></label>
+          <label for="p3Target"><b>Highlight:</b></label>
           <select id="p3Target"></select>
         </div>
         <div class="grid-2">
           <div class="slider-row">
-            <span><b>Max Population Tolerance (±%):</b></span><b id="p3TolVal">—</b>
+            <span><b>Max Population Gap (±% from average):</b></span><b id="p3TolVal">—</b>
             <input type="range" id="p3Tol" min="10" max="40" step="1" value="15" />
           </div>
           <div class="slider-row">
-            <span><b>Min Compactness (Polsby-Popper):</b></span><b id="p3PpVal">—</b>
+            <span><b>Minimum Shape Compactness (0 to 1):</b></span><b id="p3PpVal">—</b>
             <input type="range" id="p3Pp" min="0.05" max="0.40" step="0.01" value="0.10" />
           </div>
         </div>
-        <div class="caption" id="p3FilterCaption">Sliders filter real precomputed ReCom ensemble plans in your browser — no simulation runs on your device.</div>
+        <div class="caption" id="p3FilterCaption">Adjust sliders to filter precomputed valid maps immediately.</div>
       </div>
 
       <div class="kpi-grid" id="p3Kpis"></div>
@@ -221,92 +341,113 @@
 
       <div class="grid-2">
         <div class="panel">
-          <h2>Ensemble Distribution vs Best Found</h2>
-          <svg id="p3Hist" viewBox="0 0 560 230" style="width:100%;height:auto;background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;"></svg>
+          <h2>How Unusual Is the Best-Found Map?</h2>
+          <svg id="p3Hist" viewBox="0 0 560 235" style="width:100%;height:auto;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;"></svg>
           <div class="caption" id="p3HistCaption"></div>
         </div>
         <div class="panel">
-          <h2>Closest Matching Sample Map (Precomputed Geometry)</h2>
-          <div class="map-box" style="height:260px;"><svg id="p3Map" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet"></svg></div>
+          <h2>Closest Sample Map Geometry</h2>
+          <div class="map-box" style="height:265px;"><svg id="p3Map" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet"></svg></div>
           <div class="caption" id="p3MapCaption"></div>
         </div>
       </div>
 
       <div class="grid-2">
         <div class="panel">
-          <h2>Other Parties / Alliances on the Same Best-Found Map</h2>
+          <h2>Competitors on the Same Best-Found Map</h2>
           <div class="table-wrap"><table id="p3OthersTable"></table></div>
-          <div class="caption">Shows seats won by all competitors on the exact same precomputed map where the selected group achieved its highest count under your filter.</div>
+          <div class="caption">Seats won by every other party or alliance on the exact same precomputed map.</div>
         </div>
         <div class="panel">
-          <h2>Seat-by-Seat Margins (Sample Map) &amp; Fragile Seats (&lt;5%)</h2>
+          <h2>Seat Margins &amp; Fragile Seats (under 5%)</h2>
           <div class="table-wrap"><table id="p3MarginTable"></table></div>
-          <div class="caption">Fragile seats (margin under 5% of EVM votes) are shaded red. Margins exclude separate PC-level postal ballots.</div>
+          <div class="caption">Seats shaded red were won by less than 5% of EVM votes. Postal votes are kept separate at constituency level.</div>
         </div>
+      </div>
+
+      <div class="insights-section">
+        <div class="insights-heading">Key Insights — This Scenario</div>
+        <div class="insights-grid" id="p3Insights"></div>
       </div>
     </section>
 
-    <!-- PAGE 4: METHOD AND DATA QUALITY -->
+    <!-- PAGE 4: METHOD & TERMS -->
     <section id="p4" class="page">
       <div class="panel callout danger" style="margin-top:0;">
         <h2 style="color:#7f1d1d;">Mandatory Limits &amp; Disclaimers</h2>
         <ul class="limits-list" id="p4Limits"></ul>
       </div>
 
-      <div class="grid-2">
-        <div class="panel">
-          <h2>2024 Validation Gate (All 543 PCs)</h2>
-          <div id="p4ValBars"></div>
-          <div class="caption">Every contested assembly-segment PC is checked so sum(AC EVM votes) + postal votes equals official ECI Report #33 for every candidate including NOTA (zero tolerance).</div>
-        </div>
-        <div class="panel">
-          <h2>Mapping Coverage (Categories A / B / C / D)</h2>
-          <div id="p4CovBars"></div>
-          <div class="caption">Because State CEO Form 20 booth PDFs returned HTTP 403 (geo-blocked) from cloud IPs, 100% of contested legislative votes are honestly attached to validated parent assembly segments (Category D). Missing data is never hidden or interpolated.</div>
-        </div>
-      </div>
-
       <div class="panel">
-        <h2>Official &amp; Reference Sources</h2>
-        <div class="table-wrap"><table id="p4Sources"></table></div>
-        <div class="caption">Full SHA-256 checksums and download dates for all 21 raw files live in <code>data/raw/manifest.csv</code> in the repository.</div>
+        <h2>Plain-English Guide to Statistical Methods &amp; Terms</h2>
+        <p style="margin:0 0 0.7rem;font-size:0.86rem;color:var(--muted);">Every technical term used in this dashboard is explained simply below — with formulas and concrete examples.</p>
+        <div class="glossary-grid" id="p4Glossary"></div>
+        <div class="caption">Full technical methodology and edge-case notes are also documented in <code>docs/method.md</code> and <code>docs/all_states_analysis.md</code>.</div>
       </div>
 
       <div class="grid-2">
         <div class="panel">
-          <h2>Third-Party Repository License Audit</h2>
-          <div class="table-wrap"><table id="p4Repos"></table></div>
-          <div class="caption">All referenced unofficial repositories were audited before deciding whether to inspect, cite, or discard.</div>
+          <h2>2024 Validation Check (All 543 Seats)</h2>
+          <div id="p4ValBars"></div>
+          <div class="caption">Only constituencies whose assembly-segment totals plus postal votes match official ECI Report #33 with zero error enter the simulator.</div>
         </div>
         <div class="panel">
-          <h2>Key Assumptions &amp; Turnarounds</h2>
-          <ul style="font-size:0.8rem;padding-left:1.15rem;margin:0.2rem 0;">
-            <li><b>50% seat formula:</b> <code>ROUND_HALF_UP(existing × 1.5)</code> → 792 States + 32 UTs = 824.</li>
-            <li><b>SC/ST reservations:</b> Proportional to Census 2011 share per State/UT (provisional assumption: SC 137, ST 80, GEN 607).</li>
-            <li><b>Surat PC-24 (Gujarat):</b> Elected unopposed (BJP); recorded as missing / <code>NaN</code> votes, never zero.</li>
-            <li><b>Gujarat LGD municipal gaps:</b> Ahmedabad (45–56) &amp; Surat (160–167) holes extracted from Survey of India districts as 7 flagged composite clusters (0 votes dropped).</li>
-            <li><b>Census 2011:</b> Revised exact India total 1,210,854,977 (Goa exact village + town PCA = 1,458,545).</li>
-            <li><b>Non-assembly UTs (5 UTs, 6→11 seats):</b> Scaled shares on Page 1 are explicitly labelled <b>ILLUSTRATIVE, NOT A FORECAST</b>.</li>
-            <li><b>Outlier flagging:</b> Flags ensemble highs with z-score ≥ 2.0 or above Q3 + 1.5×IQR as possible gerrymandering — statistical alert only, not proof of intent.</li>
-          </ul>
-          <div class="caption">See <code>docs/method.md</code> and <code>docs/limitations.md</code> for complete technical notes.</div>
+          <h2>Mapping Confidence (A / B / C / D)</h2>
+          <div id="p4CovBars"></div>
+          <div class="caption">Official booth-level Form 20 PDFs returned HTTP 403 (geo-blocked) from cloud servers, so validated votes currently attach to parent assembly segments (Category D). Missing data is never hidden or filled in.</div>
         </div>
+      </div>
+
+      <details class="panel">
+        <summary>Official Data Sources &amp; Links (12 datasets)</summary>
+        <div class="detail-body">
+          <div class="table-wrap"><table id="p4Sources"></table></div>
+          <div class="caption">Complete SHA-256 checksums and download dates for all 21 raw files are recorded in <code>data/raw/manifest.csv</code>.</div>
+        </div>
+      </details>
+
+      <details class="panel">
+        <summary>Third-Party Repository License Audit &amp; Key Assumptions</summary>
+        <div class="detail-body grid-2">
+          <div>
+            <div class="table-wrap"><table id="p4Repos"></table></div>
+            <div class="caption">Every unofficial reference repository was checked for license terms before deciding whether to cite or skip it.</div>
+          </div>
+          <div>
+            <ul style="font-size:0.84rem;padding-left:1.2rem;margin:0;">
+              <li><b>Uniform analysis across India:</b> All 31 legislative States/UTs run deep ReCom ensembles, and all 36 entities have identical insight cards and structured markdown write-ups in <code>docs/all_states_analysis.md</code>.</li>
+              <li><b>SC/ST reservations:</b> Proportional to Census 2011 share per State/UT (provisional assumption: SC 137, ST 80, General 607).</li>
+              <li><b>Uncontested seat:</b> Surat (Gujarat PC-24) is stored as missing / <code>NaN</code> votes, never zero.</li>
+              <li><b>Gujarat urban gaps:</b> Missing LGD polygons for Ahmedabad (45–56) and Surat (160–167) are filled from Survey of India district holes with 0 votes dropped.</li>
+              <li><b>Census 2011 base:</b> Exact revised India total 1,210,854,977 (Goa exact village + town PCA = 1,458,545).</li>
+            </ul>
+          </div>
+        </div>
+      </details>
+
+      <div class="insights-section">
+        <div class="insights-heading">Key Insights — Method &amp; Data Quality</div>
+        <div class="insights-grid" id="p4Insights"></div>
       </div>
     </section>
   </main>
 
   <footer>
     PROVISIONAL SIMULATION — NOT OFFICIAL DELIMITATION COMMISSION BOUNDARIES.
-    Hosted free on GitHub Pages reading precomputed files from <code>data/processed/dashboard/</code>.
+    Free static dashboard on GitHub Pages reading precomputed files from <code>data/processed/dashboard/</code>.
   </footer>
   <div id="tooltip"></div>
 
   <script>
     const CACHE = {};
+    const FEATURED = [
+      ["uttar-pradesh", "UP"], ["maharashtra", "MH"], ["west-bengal", "WB"],
+      ["tamil-nadu", "TN"], ["bihar", "BR"], ["gujarat", "GJ"], ["goa", "Goa"]
+    ];
     let NAT = null, INDIA_GEO = null;
     let p1Mode = "current", p1Group = "alliance", p1Sort = { k: "expanded_seats", dir: -1 };
-    let p2Slug = "goa", p2LeftLayer = "pc", p2SampleKey = null;
-    let p3Slug = "goa", p3Mode = "alliance", p3Target = "NDA";
+    let p2Slug = "uttar-pradesh", p2LeftLayer = "pc", p2SampleKey = null;
+    let p3Slug = "uttar-pradesh", p3Mode = "alliance", p3Target = "NDA";
 
     const tip = document.getElementById("tooltip");
     const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
@@ -324,20 +465,34 @@
       try { return await fetchJSON(`./data/processed/dashboard/${rel}`); }
       catch { return await fetchJSON(`../data/processed/dashboard/${rel}`); }
     }
-
     function pColor(p) { return (NAT.party_colors && (NAT.party_colors[p] || NAT.party_colors.DEFAULT)) || "#607d8b"; }
     function aColor(a) {
       if (a === "UNCONTESTED") return "#9e9e9e";
-      return (NAT.alliance_colors && NAT.alliance_colors[a]) || "#00897b";
+      return (NAT.alliance_colors && NAT.alliance_colors[a]) || "#0d9488";
     }
     function showTip(ev, html) {
       tip.innerHTML = html; tip.style.display = "block";
       let x = ev.clientX + 12, y = ev.clientY + 12;
-      if (x + 255 > window.innerWidth) x = Math.max(8, ev.clientX - 260);
-      if (y + 120 > window.innerHeight) y = Math.max(8, ev.clientY - 125);
+      if (x + 265 > window.innerWidth) x = Math.max(8, ev.clientX - 268);
+      if (y + 130 > window.innerHeight) y = Math.max(8, ev.clientY - 135);
       tip.style.left = x + "px"; tip.style.top = y + "px";
     }
     function hideTip() { tip.style.display = "none"; }
+
+    function renderInsightCards(elId, cards) {
+      const el = document.getElementById(elId);
+      el.innerHTML = (cards || []).map(c => {
+        const tone = c.tone || "info";
+        const badgeCls = tone === "ok" ? "" : (tone === "info" ? "info" : (tone === "warn" ? "warn" : (tone === "danger" ? "danger" : "gray")));
+        return `<div class="insight-card ${esc(tone)}">
+          <div class="insight-top">
+            <div class="insight-title">${esc(c.title)}</div>
+            <span class="badge ${badgeCls}">${esc(c.badge)}</span>
+          </div>
+          <p>${esc(c.text)}</p>
+        </div>`;
+      }).join("");
+    }
 
     function boundsOf(feats) {
       let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
@@ -390,25 +545,35 @@
     function renderBarList(el, items, maxVal) {
       el.innerHTML = items.map(it => {
         const lo = ((it.lo ?? 0) / maxVal) * 100;
-        const hi = Math.max(lo + 1.2, ((it.hi ?? it.val) / maxVal) * 100);
+        const hi = Math.max(lo + 1.4, ((it.hi ?? it.val) / maxVal) * 100);
         const tk = (it.val / maxVal) * 100;
         return `<div class="bar-row">
           <div style="font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;" title="${esc(it.label)}">${esc(it.label)}</div>
           <div class="bar-track">
-            <div class="bar-fill" style="left:${lo}%;width:${Math.max(1.2, hi - lo)}%;background:${it.color};opacity:${it.range ? 0.35 : 0.9};"></div>
-            ${it.range ? `<div class="bar-fill" style="left:${(it.p05 / maxVal) * 100}%;width:${Math.max(1.2, ((it.p95 - it.p05) / maxVal) * 100)}%;background:${it.color};opacity:0.9;"></div><div class="bar-tick" style="left:${Math.min(98.5, tk)}%;"></div>` : ""}
+            <div class="bar-fill" style="left:${lo}%;width:${Math.max(1.4, hi - lo)}%;background:${it.color};opacity:${it.range ? 0.32 : 0.9};"></div>
+            ${it.range ? `<div class="bar-fill" style="left:${(it.p05 / maxVal) * 100}%;width:${Math.max(1.4, ((it.p95 - it.p05) / maxVal) * 100)}%;background:${it.color};opacity:0.92;"></div><div class="bar-tick" style="left:${Math.min(98.5, tk)}%;"></div>` : ""}
           </div>
-          <div style="font-variant-numeric:tabular-nums;font-size:0.72rem;">${esc(it.text)}</div>
+          <div style="font-variant-numeric:tabular-nums;font-size:0.74rem;">${esc(it.text)}</div>
         </div>`;
       }).join("");
     }
+    function togglePair(on, off) {
+      document.getElementById(on).classList.add("active");
+      document.getElementById(off).classList.remove("active");
+    }
+    function renderChips(elId, activeSlug, onClick) {
+      const el = document.getElementById(elId);
+      el.innerHTML = `<span class="chips-lbl">Quick pick:</span>` +
+        FEATURED.map(([slug, lbl]) => `<button class="btn chip ${slug === activeSlug ? "active" : ""}" data-s="${slug}">${lbl}</button>`).join("");
+      el.querySelectorAll("button").forEach(b => b.onclick = () => onClick(b.dataset.s));
+    }
 
-    // Navigation
     function showPage(id) {
       document.querySelectorAll(".page").forEach(p => p.classList.toggle("active", p.id === id));
       document.querySelectorAll("nav.tabs button").forEach(b => b.classList.toggle("active", b.dataset.page === id));
       if (id === "p2") loadPage2(p2Slug);
       if (id === "p3") loadPage3(p3Slug);
+      window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     // ================= PAGE 1: NATIONAL VIEW =================
@@ -419,17 +584,18 @@
       const isExp = p1Mode === "expanded";
       document.getElementById("p1Kpis").innerHTML = `
         <div class="kpi"><div class="lbl">Seats Shown</div><div class="val">${isExp ? "824" : "543"}</div><div class="sub">${isExp ? "792 States + 32 UTs (+281)" : "524 States + 19 UTs (2024)"}</div></div>
-        <div class="kpi"><div class="lbl">Simulated (31)</div><div class="val">813 seats</div><div class="sub">ReCom ensemble (Category D)</div></div>
-        <div class="kpi"><div class="lbl">Non-Asm UTs (5)</div><div class="val">${isExp ? "11 seats*" : "6 seats"}</div><div class="sub">${isExp ? "ILLUSTRATIVE, NOT A FORECAST" : "2024 PC winners"}</div></div>
-        <div class="kpi"><div class="lbl">Validation Gate</div><div class="val">${val.PASS} / 543</div><div class="sub">${val.FAIL} FAIL · ${val.UNCONTESTED_NO_VOTE_DATA} Uncontested</div></div>
-        <div class="kpi"><div class="lbl">SC / ST (Prov.)</div><div class="val">${nat.sc_st_provisional_824.sc_seats_provisional} / ${nat.sc_st_provisional_824.st_seats_provisional}</div><div class="sub">GEN: ${nat.sc_st_provisional_824.gen_seats_provisional} (Census 2011)</div></div>
-        <div class="kpi"><div class="lbl">Postal Separate</div><div class="val">${fmt(nat.postal_votes_total_separate)}</div><div class="sub">Not placed by booth</div></div>
+        <div class="kpi"><div class="lbl">Simulated (31)</div><div class="val">813 seats</div><div class="sub">Uniform ReCom ensembles</div></div>
+        <div class="kpi"><div class="lbl">Non-Assembly UTs (5)</div><div class="val">${isExp ? "11 seats*" : "6 seats"}</div><div class="sub">${isExp ? "ILLUSTRATIVE, NOT A FORECAST" : "2024 actual winners"}</div></div>
+        <div class="kpi"><div class="lbl">Validation Check</div><div class="val">${val.PASS} / 543</div><div class="sub">${val.FAIL} failed · 1 uncontested</div></div>
+        <div class="kpi"><div class="lbl">SC / ST (Assumed)</div><div class="val">${nat.sc_st_provisional_824.sc_seats_provisional} / ${nat.sc_st_provisional_824.st_seats_provisional}</div><div class="sub">${nat.sc_st_provisional_824.gen_seats_provisional} General seats</div></div>
+        <div class="kpi"><div class="lbl">Postal Votes</div><div class="val">${fmt(nat.postal_votes_total_separate)}</div><div class="sub">Kept separate at PC level</div></div>
       `;
+
+      renderChips("p1Featured", null, slug => { p2Slug = slug; showPage("p2"); });
 
       const stMap = Object.fromEntries(NAT.states.map(s => [s.slug, s]));
       drawGeo(
-        document.getElementById("p1Map"),
-        INDIA_GEO.features,
+        document.getElementById("p1Map"), INDIA_GEO.features,
         props => {
           const s = stMap[props.slug];
           if (!s) return "#cbd5e1";
@@ -444,51 +610,57 @@
         props => {
           const s = stMap[props.slug];
           if (!s) return esc(props.state_ut);
-          if (!isExp) return `<b>${esc(s.state_ut)}</b> (2024: ${s.existing_seats})<br/>NDA: ${s.actual_2024_NDA} · INDIA: ${s.actual_2024_INDIA} · OTHER: ${s.actual_2024_OTHER}<br/><i>Click to drill down</i>`;
-          if (!s.has_assembly) return `<b>${esc(s.state_ut)}</b> (${s.existing_seats}→${s.expanded_seats})<br/>Scaled share: NDA ${s.illustrative_scaled_alliance.NDA||0}, INDIA ${s.illustrative_scaled_alliance.INDIA||0}, OTHER ${s.illustrative_scaled_alliance.OTHER||0}<br/><b>ILLUSTRATIVE, NOT A FORECAST</b>`;
-          return `<b>${esc(s.state_ut)}</b> (${s.existing_seats}→${s.expanded_seats})<br/>NDA med ${s.sim_NDA_median} · INDIA med ${s.sim_INDIA_median} · OTHER med ${s.sim_OTHER_median}<br/><i>Click to drill down</i>`;
+          if (!isExp) return `<b>${esc(s.state_ut)}</b> (2024: ${s.existing_seats})<br/>NDA: ${s.actual_2024_NDA} · INDIA: ${s.actual_2024_INDIA} · OTHER: ${s.actual_2024_OTHER}<br/><i>Click to inspect</i>`;
+          if (!s.has_assembly) return `<b>${esc(s.state_ut)}</b> (${s.existing_seats}→${s.expanded_seats})<br/>Scaled: NDA ${s.illustrative_scaled_alliance.NDA||0}, INDIA ${s.illustrative_scaled_alliance.INDIA||0}, OTHER ${s.illustrative_scaled_alliance.OTHER||0}<br/><b>ILLUSTRATIVE, NOT A FORECAST</b>`;
+          return `<b>${esc(s.state_ut)}</b> (${s.existing_seats}→${s.expanded_seats})<br/>Median: NDA ${s.sim_NDA_median} · INDIA ${s.sim_INDIA_median} · OTHER ${s.sim_OTHER_median}<br/><i>${s.n_plans} valid maps · Click to inspect</i>`;
         },
-        props => { p2Slug = props.slug; document.getElementById("p2State").value = p2Slug; showPage("p2"); },
+        props => { p2Slug = props.slug; showPage("p2"); },
         "0.75"
       );
-      document.getElementById("p1Legend").innerHTML = `<span><i class="swatch" style="background:${aColor("NDA")}"></i>NDA leads</span><span><i class="swatch" style="background:${aColor("INDIA")}"></i>INDIA leads</span><span><i class="swatch" style="background:${aColor("OTHER")}"></i>OTHER leads</span>${isExp ? `<span><i class="swatch" style="background:#94a3b8"></i>5 non-asm UTs (scaled, illustrative)</span>` : ""}`;
+      document.getElementById("p1Legend").innerHTML =
+        `<span><i class="swatch" style="background:${aColor("NDA")}"></i>NDA leads</span>` +
+        `<span><i class="swatch" style="background:${aColor("INDIA")}"></i>INDIA leads</span>` +
+        `<span><i class="swatch" style="background:${aColor("OTHER")}"></i>OTHER leads</span>` +
+        (isExp ? `<span><i class="swatch" style="background:#94a3b8"></i>5 non-assembly UTs (illustrative)</span>` : "");
       document.getElementById("p1MapCaption").textContent = isExp
-        ? "Each State/UT is colored by the leading alliance median under the 50% seat rule (813 simulated + 11 illustrative non-assembly UT seats). Grey UTs lack assembly segments."
-        : "Actual 2024 Lok Sabha constituency winners (543 seats) colored by leading alliance using official ECI Report #33 (Surat PC-24 uncontested BJP).";
+        ? "Each State or UT is colored by the alliance leading on the typical (median) redrawn map under the 50% rule. Grey UTs have no assembly segments to simulate."
+        : "Each State or UT is colored by the alliance winning the most actual 2024 Lok Sabha seats (543 total, ECI Report #33).";
 
       if (!isExp && p1Group === "alliance") {
         const aw = nat.alliance_wise;
         const items = ["NDA", "INDIA", "OTHER"].map(a => ({ label: a, val: aw[a].actual_2024_seats_543, hi: aw[a].actual_2024_seats_543, color: aColor(a), text: `${aw[a].actual_2024_seats_543} seats` }));
         document.getElementById("p1BarTitle").textContent = "2024 Actual Seats by Alliance (543 Total)";
         renderBarList(document.getElementById("p1Bars"), items, 340);
-        document.getElementById("p1BarCaption").textContent = "Actual 2024 Lok Sabha winners grouped using editable config/alliances.yaml (majority mark: 272).";
+        document.getElementById("p1BarCaption").textContent = "Actual 2024 winners grouped by alliance (editable config/alliances.yaml). Majority mark is 272 seats.";
       } else if (!isExp && p1Group === "party") {
-        const items = Object.entries(nat.party_wise).filter(([p]) => p !== "UNCONTESTED").sort((a, b) => b[1].actual_2024_seats_543 - a[1].actual_2024_seats_543).slice(0, 12).map(([p, i]) => ({ label: p, val: i.actual_2024_seats_543, hi: i.actual_2024_seats_543, color: pColor(p), text: `${i.actual_2024_seats_543} (2019: ${i.actual_2019_seats_pc_only})` }));
-        document.getElementById("p1BarTitle").textContent = "2024 Actual Top 12 Parties (543 Total)";
+        const items = Object.entries(nat.party_wise).filter(([p]) => p !== "UNCONTESTED").sort((a, b) => b[1].actual_2024_seats_543 - a[1].actual_2024_seats_543).slice(0, 10).map(([p, i]) => ({ label: p, val: i.actual_2024_seats_543, hi: i.actual_2024_seats_543, color: pColor(p), text: `${i.actual_2024_seats_543} (2019: ${i.actual_2019_seats_pc_only})` }));
+        document.getElementById("p1BarTitle").textContent = "2024 Actual Top 10 Parties";
         renderBarList(document.getElementById("p1Bars"), items, 260);
-        document.getElementById("p1BarCaption").textContent = "Individual party seat totals reported separately from alliances, with 2019 PC-only comparison.";
+        document.getElementById("p1BarCaption").textContent = "Individual party seats shown separately from alliances, alongside 2019 PC-level totals.";
       } else if (isExp && p1Group === "alliance") {
         const aw = nat.alliance_wise;
         const items = ["NDA", "INDIA", "OTHER", "UNCONTESTED"].filter(a => aw[a]).map(a => {
-          const i = aw[a];
-          const sc = ill.alliances[a] || 0;
+          const i = aw[a], sc = ill.alliances[a] || 0;
           return { label: a, val: i.mc_median_813_simulated, lo: i.sum_state_min_813_simulated, hi: i.sum_state_best_found_813_simulated, p05: i.mc_p05_813_simulated, p95: i.mc_p95_813_simulated, range: true, color: aColor(a), text: `med ${i.mc_median_813_simulated}${sc ? ` (+${sc}*)` : ""} | best ${i.sum_state_best_found_813_simulated}` };
         });
         document.getElementById("p1BarTitle").textContent = "Expanded 824 Seats by Alliance (813 Sim. + 11 Illustr.*)";
         renderBarList(document.getElementById("p1Bars"), items, 480);
-        document.getElementById("p1BarCaption").textContent = "Dark bar = p05–p95 across 2,000 Monte Carlo draws; pale bar = sum of state min to best found (not maximum possible). *5 non-assembly UTs scaled from 2024 vote share (ILLUSTRATIVE, NOT A FORECAST).";
+        document.getElementById("p1BarCaption").textContent = "Dark bar = typical middle 90% range across 2,000 national combinations; pale bar = lowest to highest best-found sum (not maximum possible). *5 non-assembly UTs scaled from 2024 vote share.";
       } else {
-        const items = Object.entries(nat.party_wise).filter(([p]) => p !== "UNCONTESTED").slice(0, 12).map(([p, i]) => {
+        const items = Object.entries(nat.party_wise).filter(([p]) => p !== "UNCONTESTED").slice(0, 10).map(([p, i]) => {
           const sc = ill.parties[p] || 0;
           return { label: p, val: i.mc_median_813_simulated, lo: i.sum_state_min_813_simulated, hi: i.sum_state_best_found_813_simulated, p05: i.mc_p05_813_simulated, p95: i.mc_p95_813_simulated, range: true, color: pColor(p), text: `med ${i.mc_median_813_simulated}${sc ? ` (+${sc}*)` : ""} | best ${i.sum_state_best_found_813_simulated}` };
         });
-        document.getElementById("p1BarTitle").textContent = "Expanded Top 12 Parties (Separate from Alliances)";
+        document.getElementById("p1BarTitle").textContent = "Expanded Top 10 Parties (Separate from Alliances)";
         renderBarList(document.getElementById("p1Bars"), items, 430);
-        document.getElementById("p1BarCaption").textContent = "Party-wise counts do not pool seat-sharing partners on merged ACs. Best found is not maximum possible.";
+        document.getElementById("p1BarCaption").textContent = "Party totals count only each party's own votes without pooling alliance partners on merged seats. Best found is not maximum possible.";
       }
-      document.getElementById("p1Note").innerHTML = `<b>2019 vs 2024 (PC-level only):</b> 2019 mapped with 2024 config: NDA ${nat.comparison_2019_vs_2024_pc_level_only.alliance_2019_mapped_with_2024_config.NDA}, INDIA ${nat.comparison_2019_vs_2024_pc_level_only.alliance_2019_mapped_with_2024_config.INDIA}, OTHER ${nat.comparison_2019_vs_2024_pc_level_only.alliance_2019_mapped_with_2024_config.OTHER}. Never joined on booth number. Surat PC-24 uncontested (no vote data, never 0).`;
+
+      const c19 = nat.comparison_2019_vs_2024_pc_level_only.alliance_2019_mapped_with_2024_config;
+      document.getElementById("p1Note").innerHTML = `<b>2019 comparison (constituency level only):</b> NDA ${c19.NDA}, INDIA ${c19.INDIA}, OTHER ${c19.OTHER} when mapped to 2024 alliances. Never joined to 2024 on booth number. Surat (Gujarat PC-24) was uncontested — missing vote data, never zero.`;
 
       renderP1Table();
+      renderInsightCards("p1Insights", NAT.national_insights[isExp ? "expanded_824" : "current_2024"]);
     }
 
     function renderP1Table() {
@@ -512,11 +684,11 @@
           <td>${s.existing_seats}</td>
           <td><b>${s.expanded_seats}</b></td>
           <td>${nda}</td><td>${ind}</td><td>${oth}</td>
-          <td>${s.val_pass} PASS${s.val_uncontested ? ` · ${s.val_uncontested} unc.` : ""}${s.val_no_assembly ? ` · ${s.val_no_assembly} no-asm` : ""}</td>
+          <td>${s.has_assembly ? s.n_plans : "—"}</td>
         </tr>`;
       }).join("");
       document.querySelectorAll("#p1Table tbody tr").forEach(tr => tr.onclick = () => {
-        p2Slug = tr.dataset.slug; document.getElementById("p2State").value = p2Slug; showPage("p2");
+        p2Slug = tr.dataset.slug; showPage("p2");
       });
     }
 
@@ -526,98 +698,99 @@
       const st = NAT.states.find(s => s.slug === slug);
       if (!st) return;
       document.getElementById("p2State").value = slug;
+      renderChips("p2Featured", slug, s => loadPage2(s));
       document.getElementById("p2Status").innerHTML = st.has_assembly
-        ? `<span class="badge">${st.val_pass} PASS · ±${Math.round(st.effective_epsilon * 100)}% pop</span>`
-        : `<span class="badge warn">NO SUB-PC VOTES · ILLUSTRATIVE ONLY</span>`;
+        ? `<span class="badge">${st.val_pass} passed · ±${Math.round(st.effective_epsilon * 100)}% pop balance</span>`
+        : `<span class="badge warn">Non-assembly UT · Illustrative only</span>`;
       document.getElementById("p2Kpis").innerHTML = `
         <div class="kpi"><div class="lbl">Seats</div><div class="val">${st.existing_seats} → ${st.expanded_seats}</div><div class="sub">+${st.delta_seats} seats</div></div>
-        <div class="kpi"><div class="lbl">Pop per Seat (2011)</div><div class="val">${fmt(Math.round(st.pop_2011 / st.expanded_seats))}</div><div class="sub">Total: ${fmt(st.pop_2011)}</div></div>
-        <div class="kpi"><div class="lbl">SC / ST (Prov.)</div><div class="val">${st.sc_seats_provisional} / ${st.st_seats_provisional}</div><div class="sub">GEN: ${st.gen_seats_provisional}</div></div>
-        <div class="kpi"><div class="lbl">Ensemble Plans</div><div class="val">${st.n_plans || "0"}</div><div class="sub">${st.mean_polsby_popper ? "Mean PP " + st.mean_polsby_popper : "Not simulated"}</div></div>
-        <div class="kpi"><div class="lbl">Postal Separate</div><div class="val">${fmt(st.postal_votes_separate)}</div><div class="sub">Not placed by booth</div></div>
+        <div class="kpi"><div class="lbl">People per Seat (2011)</div><div class="val">${fmt(Math.round(st.pop_2011 / st.expanded_seats))}</div><div class="sub">Total: ${fmt(st.pop_2011)}</div></div>
+        <div class="kpi"><div class="lbl">SC / ST (Assumed)</div><div class="val">${st.sc_seats_provisional} / ${st.st_seats_provisional}</div><div class="sub">${st.gen_seats_provisional} General</div></div>
+        <div class="kpi"><div class="lbl">Valid Maps</div><div class="val">${st.n_plans || "0"}</div><div class="sub">${st.mean_polsby_popper ? "Compactness " + st.mean_polsby_popper.toFixed(2) + "/1" : "Not simulated"}</div></div>
+        <div class="kpi"><div class="lbl">Postal Votes</div><div class="val">${fmt(st.postal_votes_separate)}</div><div class="sub">Not placed by booth</div></div>
       `;
 
-      // Left map
       const pcGeo = await fetchDash(`current_pcs/${slug}.geojson`);
-      let acGeo = null;
-      if (st.has_assembly) acGeo = await fetchDash(`ac_units/${slug}.geojson`);
-
+      const acGeo = st.has_assembly ? await fetchDash(`ac_units/${slug}.geojson`) : null;
       const catColor = c => c && c.startsWith("A") ? "#15803d" : c && c.startsWith("B") ? "#0284c7" : c && c.startsWith("C") ? "#d97706" : (c && c.includes("COMPOSITE") ? "#7c3aed" : "#64748b");
+
       if (p2LeftLayer === "pc") {
-        document.getElementById("p2LeftTitle").textContent = `Current 2024 PCs (${st.existing_seats} Seats)`;
+        document.getElementById("p2LeftTitle").textContent = `Current 2024 Map (${st.existing_seats} Seats)`;
         drawGeo(document.getElementById("p2LeftMap"), pcGeo.features, p => p.uncontested ? "#9e9e9e" : pColor(p.winner_party),
           p => `<b>PC-${p.pc_no} ${esc(p.pc_name)}</b><br/>Winner: ${esc(p.winner_party)} (${esc(p.winner_alliance)})<br/>` +
-               (p.uncontested ? "UNCONTESTED — no vote data (never 0)" : `Margin: +${fmt(p.margin_votes)} (${p.margin_pct}%) vs ${esc(p.runner_up_party)}<br/>Postal separate: ${fmt(p.postal_votes)}`) +
-               `<br/>Validation: ${esc(p.val_status)}`
+               (p.uncontested ? "Uncontested — no vote data (never 0)" : `Margin: +${fmt(p.margin_votes)} (${p.margin_pct}%) vs ${esc(p.runner_up_party)}<br/>Postal separate: ${fmt(p.postal_votes)}`) +
+               `<br/>Check: ${esc(p.val_status)}`
         );
         document.getElementById("p2LeftLegend").innerHTML = `<span>Colored by winning party (2024 ECI Report #33). Grey = uncontested (Surat).</span>`;
-        document.getElementById("p2LeftCaption").textContent = "Official 2024 Parliamentary Constituency boundaries and winners. Postal votes are shown at PC level and excluded from sub-unit maps.";
+        document.getElementById("p2LeftCaption").textContent = "Official 2024 Lok Sabha boundaries and winning parties. Postal votes are shown at constituency level and excluded from redraws.";
       } else if (p2LeftLayer === "ac") {
-        document.getElementById("p2LeftTitle").textContent = "Sub-Unit Winner & Margin (AC Segments)";
+        document.getElementById("p2LeftTitle").textContent = "Sub-Unit Winner & Margin (Assembly Segments)";
         if (acGeo) {
           drawGeo(document.getElementById("p2LeftMap"), acGeo.features, p => p.uncontested ? "#9e9e9e" : pColor(p.winner_party),
             p => `<b>AC-${p.ac_no} ${esc(p.ac_name)}</b><br/>Pop 2011: ${fmt(p.pop_2011)}<br/>` +
-                 (p.uncontested ? "UNCONTESTED — no vote data" : `EVM Leader: ${esc(p.winner_party)} (${esc(p.winner_alliance)})<br/>Margin: +${fmt(p.margin_votes)} (${p.margin_pct}%)`) +
-                 `<br/>Mapping: ${esc(p.mapping_category)}`
+                 (p.uncontested ? "Uncontested — no vote data" : `Leader: ${esc(p.winner_party)} (${esc(p.winner_alliance)})<br/>Margin: +${fmt(p.margin_votes)} (${p.margin_pct}%)`) +
+                 `<br/>Confidence: ${esc(p.mapping_category)}`
           );
-          document.getElementById("p2LeftLegend").innerHTML = `<span>Fallback granularity: ECI Report #34 AC segments (booth Form 20 PDFs geo-blocked).</span>`;
-          document.getElementById("p2LeftCaption").textContent = "Sub-unit 2024 EVM plurality winner and margin per assembly segment. Booth/village-level Form 20 data was unavailable from cloud IPs (HTTP 403).";
+          document.getElementById("p2LeftLegend").innerHTML = `<span>Assembly segment fallback (official booth Form 20 PDFs were geo-blocked).</span>`;
+          document.getElementById("p2LeftCaption").textContent = "2024 EVM vote leader and margin for each building block (assembly segment). Booth/village files were unavailable from cloud servers (HTTP 403).";
         } else {
           drawGeo(document.getElementById("p2LeftMap"), [], () => "#cbd5e1", () => "");
-          document.getElementById("p2LeftCaption").textContent = "No assembly segments exist for this Union Territory, and Form 20 booth PDFs are unavailable.";
+          document.getElementById("p2LeftCaption").textContent = "This Union Territory has no assembly segments, and booth Form 20 PDFs are unavailable.";
         }
       } else {
         document.getElementById("p2LeftTitle").textContent = "Mapping Confidence Layer (A / B / C / D)";
         const feats = acGeo ? acGeo.features : pcGeo.features;
         drawGeo(document.getElementById("p2LeftMap"), feats, p => catColor(p.mapping_category || "D_UNMAPPED"),
-          p => `<b>${esc(p.ac_name || p.pc_name)}</b><br/>Category: <b>${esc(p.mapping_category || "D_UNMAPPED")}</b><br/>` +
-               (p.mapping_category && p.mapping_category.includes("COMPOSITE") ? "Gujarat LGD urban gap filled from SOI district hole (0 votes dropped)" : "A:0% · B:0% · C:0% · D:100% (AC-segment fallback)")
+          p => `<b>${esc(p.ac_name || p.pc_name)}</b><br/>Tag: <b>${esc(p.mapping_category || "D_UNMAPPED")}</b><br/>` +
+               (p.mapping_category && p.mapping_category.includes("COMPOSITE") ? "Missing LGD city polygon filled from Survey of India district hole (0 votes dropped)" : "Category D: validated parent assembly segment fallback")
         );
-        document.getElementById("p2LeftLegend").innerHTML = `<span><i class="swatch" style="background:#15803d"></i>A Official (0%)</span><span><i class="swatch" style="background:#0284c7"></i>B Village/Ward (0%)</span><span><i class="swatch" style="background:#d97706"></i>C Approx Voronoi (0%)</span><span><i class="swatch" style="background:#64748b"></i>D Unmapped/AC fallback (100%)</span><span><i class="swatch" style="background:#7c3aed"></i>D Composite City (LGD gap)</span>`;
-        document.getElementById("p2LeftCaption").textContent = "Confidence tag for every unit. Because booth Form 20 PDFs are geo-blocked, all validated votes currently sit at Category D (parent assembly segment).";
+        document.getElementById("p2LeftLegend").innerHTML = `<span><i class="swatch" style="background:#15803d"></i>A Official (0%)</span><span><i class="swatch" style="background:#0284c7"></i>B Village/Ward (0%)</span><span><i class="swatch" style="background:#d97706"></i>C Approx (0%)</span><span><i class="swatch" style="background:#64748b"></i>D AC Segment (100%)</span><span><i class="swatch" style="background:#7c3aed"></i>D Composite City</span>`;
+        document.getElementById("p2LeftCaption").textContent = "Shows spatial confidence for every unit. A/B/C require booth-level files; all validated votes here transparently sit at Category D.";
       }
 
-      // Right map (simulated)
       const sBtns = document.getElementById("p2SampleBtns");
       if (!st.has_assembly) {
         sBtns.innerHTML = `<span class="badge warn">ILLUSTRATIVE, NOT A FORECAST</span>`;
         drawGeo(document.getElementById("p2RightMap"), pcGeo.features, () => "#94a3b8",
-          p => `<b>${esc(p.pc_name)}</b><br/>No sub-PC vote data — expanded map cannot be simulated.`);
-        document.getElementById("p2RightCaption").textContent = "Non-assembly UT: no sub-PC vote units exist to redraw boundaries. See table below for scaled 2024 vote-share seats (ILLUSTRATIVE, NOT A FORECAST).";
+          p => `<b>${esc(p.pc_name)}</b><br/>Cannot redraw without sub-constituency vote data.`);
+        document.getElementById("p2RightCaption").textContent = "No sub-PC vote data exists to simulate split boundaries. See the table below for vote-share scaled seats (ILLUSTRATIVE, NOT A FORECAST).";
         const illP = st.illustrative_scaled_party || {};
         document.getElementById("p2TallyTable").innerHTML = `<thead><tr><th>Party</th><th>2024 Actual</th><th>Scaled (${st.expanded_seats})*</th></tr></thead><tbody>` +
           Object.keys({ ...st.actual_2024_party, ...illP }).map(p => `<tr><td><b>${esc(p)}</b></td><td>${st.actual_2024_party[p] || 0}</td><td>${illP[p] || 0}*</td></tr>`).join("") + `</tbody>`;
-        document.getElementById("p2SeatTable").innerHTML = `<tbody><tr><td>No simulated seat table available (no AC segments / Form 20 missing).</td></tr></tbody>`;
-        return;
+        document.getElementById("p2SeatTable").innerHTML = `<tbody><tr><td>No simulated seat table available (missing sub-PC vote data).</td></tr></tbody>`;
+      } else {
+        const scen = await fetchDash(`scenarios/${slug}.json`);
+        const stGeo = await fetchJSON(`./data/states/${slug}.geojson`);
+        const skeys = Object.keys(scen.samples);
+        if (!p2SampleKey || !skeys.includes(p2SampleKey)) p2SampleKey = skeys[0];
+        sBtns.innerHTML = skeys.map((k, i) => `<button class="btn ${k === p2SampleKey ? "active" : ""}" data-sk="${esc(k)}">${i === 0 ? "1. Typical Median" : "Best Found " + k.split("_").pop().toUpperCase()}</button>`).join("");
+        sBtns.querySelectorAll("button").forEach(b => b.onclick = () => { p2SampleKey = b.dataset.sk; loadPage2(slug); });
+
+        const sm = scen.samples[p2SampleKey];
+        const feats = stGeo.features.filter(f => f.properties.sample === p2SampleKey);
+        document.getElementById("p2RightTitle").textContent = `Simulated Map (${st.expanded_seats} Seats, ±${sm.pop_dev_max_pct}%)`;
+        drawGeo(document.getElementById("p2RightMap"), feats, p => p.winner_party === "UNCONTESTED" ? "#9e9e9e" : pColor(p.winner_party),
+          p => {
+            const si = sm.seats[String(p.sim_seat)] || {};
+            return `<b>New Seat #${p.sim_seat}</b><br/>Winner: ${esc(p.winner_party)} (${esc(p.winner_alliance)})<br/>Pop 2011: ${fmt(p.pop_2011)} (${p.pop_dev_pct >= 0 ? "+" : ""}${p.pop_dev_pct}%)<br/>` +
+                   (p.winner_party === "UNCONTESTED" ? "Uncontested (no vote data)" : `Margin: +${fmt(p.margin_votes_evm)} (${si.margin_pct ?? "—"}%)` + (si.fragile ? " <b>⚠ Close (&lt;5%)</b>" : ""));
+          }
+        );
+        document.getElementById("p2RightLegend").innerHTML = `<span>Plan #${sm.plan_id} · Shape compactness ${sm.mean_polsby_popper}/1 · Fragile seats (&lt;5%): ${sm.fragile_seats_count}</span>`;
+        document.getElementById("p2RightCaption").textContent = "Provisional simulated seats colored by 2024 EVM plurality winner. 'Best found' maps are highs seen in our sample, not maximum possible.";
+
+        const allP = Array.from(new Set([...Object.keys(st.actual_2024_party || {}), ...Object.keys(sm.party_seats || {})])).filter(p => (st.actual_2024_party[p] || 0) > 0 || (sm.party_seats[p] || 0) > 0);
+        document.getElementById("p2TallyTable").innerHTML = `<thead><tr><th>Party</th><th>2024 Actual</th><th>This Map</th><th>Typical Median</th></tr></thead><tbody>` +
+          allP.sort((a, b) => (sm.party_seats[b] || 0) - (sm.party_seats[a] || 0)).map(p => `<tr><td><b>${esc(p)}</b></td><td>${st.actual_2024_party[p] || 0}</td><td><b>${sm.party_seats[p] || 0}</b></td><td>${st.party_summary[p] ? st.party_summary[p].median_seats : 0}</td></tr>`).join("") + `</tbody>`;
+
+        document.getElementById("p2SeatTable").innerHTML = `<thead><tr><th>Seat</th><th>Winner</th><th>Pop 2011</th><th>Pop Gap</th><th>EVM Margin</th></tr></thead><tbody>` +
+          Object.entries(sm.seats).sort((a, b) => Number(a[0]) - Number(b[0])).map(([no, si]) =>
+            `<tr class="${si.fragile ? "fragile-row" : ""}"><td>#${no}</td><td><b>${esc(si.winner_party)}</b> (${esc(si.winner_alliance)})</td><td>${fmt(si.pop_2011)}</td><td>${si.pop_dev_pct >= 0 ? "+" : ""}${si.pop_dev_pct}%</td><td>${si.winner_party === "UNCONTESTED" ? "No data" : `+${fmt(si.margin_votes_evm)} (${si.margin_pct}%)${si.fragile ? " ⚠" : ""}`}</td></tr>`
+          ).join("") + `</tbody>`;
       }
 
-      const scen = await fetchDash(`scenarios/${slug}.json`);
-      const stGeo = await fetchJSON(`./data/states/${slug}.geojson`);
-      const skeys = Object.keys(scen.samples);
-      if (!p2SampleKey || !skeys.includes(p2SampleKey)) p2SampleKey = skeys[0];
-      sBtns.innerHTML = skeys.map((k, i) => `<button class="btn ${k === p2SampleKey ? "active" : ""}" data-sk="${esc(k)}">${i === 0 ? "1. Compact Median" : "Best Found " + k.split("_").pop().toUpperCase()}</button>`).join("");
-      sBtns.querySelectorAll("button").forEach(b => b.onclick = () => { p2SampleKey = b.dataset.sk; loadPage2(slug); });
-
-      const sm = scen.samples[p2SampleKey];
-      const feats = stGeo.features.filter(f => f.properties.sample === p2SampleKey);
-      document.getElementById("p2RightTitle").textContent = `Simulated New Map (${st.expanded_seats} Seats, ±${sm.pop_dev_max_pct}%)`;
-      drawGeo(document.getElementById("p2RightMap"), feats, p => p.winner_party === "UNCONTESTED" ? "#9e9e9e" : pColor(p.winner_party),
-        p => {
-          const si = sm.seats[String(p.sim_seat)] || {};
-          return `<b>Simulated Seat #${p.sim_seat}</b><br/>Winner: ${esc(p.winner_party)} (${esc(p.winner_alliance)})<br/>Pop 2011: ${fmt(p.pop_2011)} (${p.pop_dev_pct >= 0 ? "+" : ""}${p.pop_dev_pct}%)<br/>` +
-                 (p.winner_party === "UNCONTESTED" ? "Uncontested (no vote data)" : `EVM margin: +${fmt(p.margin_votes_evm)} (${si.margin_pct ?? "—"}%)` + (si.fragile ? " <b>⚠ FRAGILE</b>" : ""));
-        }
-      );
-      document.getElementById("p2RightLegend").innerHTML = `<span>Plan #${sm.plan_id} · Mean PP ${sm.mean_polsby_popper} · District splits: ${sm.district_splits} · Fragile seats (&lt;5%): ${sm.fragile_seats_count}</span>`;
-      document.getElementById("p2RightCaption").textContent = "Provisional ReCom simulated districts colored by 2024 EVM plurality party winner. Extreme sample maps are best found in this ensemble, not maximum possible.";
-
-      const allP = Array.from(new Set([...Object.keys(st.actual_2024_party || {}), ...Object.keys(sm.party_seats || {})])).filter(p => (st.actual_2024_party[p] || 0) > 0 || (sm.party_seats[p] || 0) > 0);
-      document.getElementById("p2TallyTable").innerHTML = `<thead><tr><th>Party</th><th>2024 Actual</th><th>This Map</th><th>Ens. Median</th></tr></thead><tbody>` +
-        allP.sort((a, b) => (sm.party_seats[b] || 0) - (sm.party_seats[a] || 0)).map(p => `<tr><td><b>${esc(p)}</b></td><td>${st.actual_2024_party[p] || 0}</td><td><b>${sm.party_seats[p] || 0}</b></td><td>${st.party_summary[p] ? st.party_summary[p].median_seats : 0}</td></tr>`).join("") + `</tbody>`;
-
-      const seatRows = Object.entries(sm.seats).sort((a, b) => Number(a[0]) - Number(b[0]));
-      document.getElementById("p2SeatTable").innerHTML = `<thead><tr><th>Seat</th><th>Winner</th><th>Pop 2011</th><th>Dev</th><th>EVM Margin</th></tr></thead><tbody>` +
-        seatRows.map(([no, si]) => `<tr class="${si.fragile ? "fragile-row" : ""}"><td>#${no}</td><td><b>${esc(si.winner_party)}</b> (${esc(si.winner_alliance)})</td><td>${fmt(si.pop_2011)}</td><td>${si.pop_dev_pct >= 0 ? "+" : ""}${si.pop_dev_pct}%</td><td>${si.winner_party === "UNCONTESTED" ? "No data" : `+${fmt(si.margin_votes_evm)} (${si.margin_pct}%)${si.fragile ? " ⚠" : ""}`}</td></tr>`).join("") + `</tbody>`;
+      document.getElementById("p2InsightsHeading").textContent = `Key Insights — ${st.state_ut}`;
+      renderInsightCards("p2Insights", NAT.state_insights[slug]);
     }
 
     // ================= PAGE 3: PARTY SCENARIO EXPLORER =================
@@ -630,7 +803,6 @@
       if (!targets.includes(p3Target)) p3Target = targets[0];
       tSel.innerHTML = targets.map(t => `<option value="${esc(t)}" ${t === p3Target ? "selected" : ""}>${esc(t)}</option>`).join("");
 
-      // Adjust slider bounds to real precomputed range
       const tolEl = document.getElementById("p3Tol");
       tolEl.min = Math.max(1, Math.floor(scen.min_pop_dev_pct));
       tolEl.max = Math.ceil(scen.max_pop_dev_pct + 1);
@@ -653,8 +825,8 @@
       const idx = p3Mode === "alliance" ? 4 : 5;
       const usePlans = filtered.length ? filtered : scen.plans;
       document.getElementById("p3FilterCaption").innerHTML = filtered.length
-        ? `Showing <b>${filtered.length}</b> of ${scen.n_plans} precomputed plans matching ±${tol}% pop &amp; PP ≥ ${minPp.toFixed(2)}.`
-        : `<b style="color:#b91c1c;">0 plans match that strict slider combo — showing all ${scen.n_plans} plans (never hiding data).</b>`;
+        ? `Showing <b>${filtered.length}</b> of ${scen.n_plans} precomputed valid maps matching ±${tol}% population gap and compactness ≥ ${minPp.toFixed(2)}.`
+        : `<b style="color:#b91c1c;">No maps match those strict sliders — showing all ${scen.n_plans} maps so nothing is hidden.</b>`;
 
       const vals = usePlans.map(p => p[idx][p3Target] || 0);
       const bestPlan = usePlans.reduce((best, p) => {
@@ -666,30 +838,28 @@
       const deltaProp = bestSeats - vs.prop_seats_expanded;
       const out = (p3Mode === "alliance" ? scen.outliers.alliances[p3Target] : scen.outliers.parties[p3Target]) || { mean: 0, std: 0, median: 0, q1: 0, q3: 0, iqr: 0, p05: 0, p95: 0, z_score_best: 0, is_outlier: false };
 
-      // Closest precomputed sample geometry (prefer matching best-found sample or highest seat sample)
       const sEntries = Object.entries(scen.samples);
-      const chosenEntry = sEntries.reduce((best, cur) => {
+      const [chosenKey, chosenSample] = sEntries.reduce((best, cur) => {
         const getS = e => (p3Mode === "alliance" ? e[1].alliance_seats[p3Target] : e[1].party_seats[p3Target]) || 0;
-        return (getS(cur) > getS(best)) ? cur : best;
+        return getS(cur) > getS(best) ? cur : best;
       }, sEntries[0]);
-      const [chosenKey, chosenSample] = chosenEntry;
 
       document.getElementById("p3Kpis").innerHTML = `
-        <div class="kpi"><div class="lbl">Best Found (${esc(p3Target)})</div><div class="val">${bestSeats} / ${scen.expanded_seats}</div><div class="sub">Plan #${bestPlan[0]} (not max possible)</div></div>
-        <div class="kpi"><div class="lbl">2024 Prop. Share</div><div class="val">${vs.prop_seats_expanded} seats</div><div class="sub">${vs.vote_share_pct}% EVM vote share</div></div>
-        <div class="kpi"><div class="lbl">vs Prop. Share</div><div class="val">${deltaProp >= 0 ? "+" : ""}${deltaProp.toFixed(1)}</div><div class="sub">Seats above/below proportional</div></div>
-        <div class="kpi"><div class="lbl">Fragile (&lt;5%)*</div><div class="val">${chosenSample.fragile_seats_count}</div><div class="sub">On closest sample map</div></div>
-        <div class="kpi"><div class="lbl">Ensemble Median</div><div class="val">${out.median}</div><div class="sub">p05–p95: ${out.p05}–${out.p95}</div></div>
+        <div class="kpi"><div class="lbl">Best Found (${esc(p3Target)})</div><div class="val">${bestSeats} / ${scen.expanded_seats}</div><div class="sub">Map #${bestPlan[0]} (not max possible)</div></div>
+        <div class="kpi"><div class="lbl">Fair Vote Share</div><div class="val">${vs.prop_seats_expanded} seats</div><div class="sub">${vs.vote_share_pct}% of 2024 EVM votes</div></div>
+        <div class="kpi"><div class="lbl">Seat Bonus / Gap</div><div class="val">${deltaProp >= 0 ? "+" : ""}${deltaProp.toFixed(1)}</div><div class="sub">Compared to vote share</div></div>
+        <div class="kpi"><div class="lbl">Fragile (&lt;5%)*</div><div class="val">${chosenSample.fragile_seats_count}</div><div class="sub">Close seats on sample map</div></div>
+        <div class="kpi"><div class="lbl">Typical Median</div><div class="val">${out.median}</div><div class="sub">Middle 90%: ${out.p05}–${out.p95}</div></div>
       `;
 
-      // Outlier / possible gerrymandering warning
       const meanF = vals.reduce((a, b) => a + b, 0) / vals.length;
       const stdF = Math.sqrt(vals.reduce((a, b) => a + (b - meanF) ** 2, 0) / vals.length);
       const zF = stdF > 1e-9 ? (bestSeats - meanF) / stdF : 0;
-      const flag = out.is_outlier || zF >= 2.0;
-      document.getElementById("p3OutlierBox").innerHTML = flag
-        ? `<div class="callout danger"><b>⚠ POSSIBLE GERRYMANDERING — STATISTICAL OUTLIER:</b> Best found for <b>${esc(p3Target)}</b> (${bestSeats} seats) sits <b>z = ${Math.max(out.z_score_best, zF).toFixed(2)}σ</b> above the ensemble mean (IQR ${out.q1}–${out.q3}). Statistical outlier flag only, not proof of intent.</div>`
-        : `<div class="callout"><b>Ensemble check:</b> Best found for <b>${esc(p3Target)}</b> (${bestSeats} seats) is within normal ensemble variation (z = ${zF.toFixed(2)}σ vs mean ${meanF.toFixed(2)}; IQR ${out.q1}–${out.q3}).</div>`;
+      const isFlag = out.is_outlier || zF >= 2.0;
+      const zShow = Math.max(out.z_score_best, zF);
+      document.getElementById("p3OutlierBox").innerHTML = isFlag
+        ? `<div class="callout danger"><b>⚠ POSSIBLE GERRYMANDERING — UNUSUAL OUTLIER:</b> This best-found map (${bestSeats} seats for ${esc(p3Target)}) sits <b>${zShow.toFixed(1)} standard deviations above the average</b> (${meanF.toFixed(1)} seats; middle half: ${out.q1}–${out.q3}). That is a statistical alert, not proof of intent.</div>`
+        : `<div class="callout"><b>Normal variation:</b> ${esc(p3Target)}'s best-found map (${bestSeats} seats) sits within the normal range of valid maps (${zF.toFixed(1)} standard deviations from the average of ${meanF.toFixed(1)}; middle half: ${out.q1}–${out.q3}).</div>`;
 
       // Histogram SVG
       const svgH = document.getElementById("p3Hist");
@@ -699,8 +869,8 @@
       const bins = [];
       for (let v = minV; v <= maxV; v++) bins.push([v, counts[v] || 0]);
       const maxC = Math.max(1, ...bins.map(b => b[1]));
-      const W = 560, H = 230, padL = 38, padR = 16, padT = 18, padB = 34;
-      const bw = Math.max(4, (W - padL - padR) / Math.max(1, bins.length) - 2);
+      const W = 560, H = 235, padL = 42, padR = 16, padT = 18, padB = 36;
+      const bw = Math.max(6, (W - padL - padR) / Math.max(1, bins.length) - 3);
       const col = p3Mode === "alliance" ? aColor(p3Target) : pColor(p3Target);
       let barsSvg = "";
       bins.forEach(([v, c], i) => {
@@ -708,17 +878,16 @@
         const h = (c / maxC) * (H - padT - padB);
         const y = H - padB - h;
         const isBest = v === bestSeats;
-        barsSvg += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" fill="${isBest ? "#b91c1c" : col}" opacity="${isBest ? 1 : 0.72}"/>`;
-        if (bins.length <= 22 || i % Math.ceil(bins.length / 15) === 0 || isBest) {
-          barsSvg += `<text x="${(x + bw / 2).toFixed(1)}" y="${H - 16}" text-anchor="middle" font-size="10" fill="#334155">${v}</text>`;
+        barsSvg += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="2" fill="${isBest ? "#b91c1c" : col}" opacity="${isBest ? 1 : 0.72}"/>`;
+        if (bins.length <= 20 || i % Math.ceil(bins.length / 12) === 0 || isBest) {
+          barsSvg += `<text x="${(x + bw / 2).toFixed(1)}" y="${H - 18}" text-anchor="middle" font-size="11" fill="#334155">${v}</text>`;
         }
       });
       svgH.innerHTML = `<line x1="${padL}" y1="${H - padB}" x2="${W - padR}" y2="${H - padB}" stroke="#334155"/>` + barsSvg +
-        `<text x="${W / 2}" y="${H - 3}" text-anchor="middle" font-size="10" fill="#475569">Seats won by ${esc(p3Target)} (red bar = best found in filter: ${bestSeats})</text>` +
-        `<text x="12" y="${H / 2}" transform="rotate(-90 12 ${H / 2})" text-anchor="middle" font-size="10" fill="#475569">Plans</text>`;
-      document.getElementById("p3HistCaption").textContent = `Distribution of ${esc(p3Target)} seats across ${usePlans.length} precomputed maps. The red bar highlights where the best-found map sits relative to typical random contiguous maps.`;
+        `<text x="${W / 2}" y="${H - 3}" text-anchor="middle" font-size="11" fill="#475569">Seats won by ${esc(p3Target)} (red bar = best found: ${bestSeats})</text>` +
+        `<text x="14" y="${H / 2}" transform="rotate(-90 14 ${H / 2})" text-anchor="middle" font-size="11" fill="#475569">Number of maps</text>`;
+      document.getElementById("p3HistCaption").textContent = `Each bar counts how many of the ${usePlans.length} valid maps gave ${esc(p3Target)} that exact seat total. A red bar far off to the right signals an unusually lucky map.`;
 
-      // Map preview
       const stGeo = await fetchJSON(`./data/states/${scen.slug}.geojson`);
       const mFeats = stGeo.features.filter(f => f.properties.sample === chosenKey);
       drawGeo(document.getElementById("p3Map"), mFeats, p => {
@@ -726,59 +895,87 @@
         return w === "UNCONTESTED" ? "#9e9e9e" : (p3Mode === "alliance" ? aColor(w) : pColor(w));
       }, p => {
         const si = chosenSample.seats[String(p.sim_seat)] || {};
-        return `<b>Seat #${p.sim_seat}</b>: ${esc(p.winner_party)} (${esc(p.winner_alliance)})<br/>Margin: ${si.margin_pct ?? "—"}%${si.fragile ? " <b>⚠ FRAGILE (&lt;5%)</b>" : ""}`;
+        return `<b>Seat #${p.sim_seat}</b>: ${esc(p.winner_party)} (${esc(p.winner_alliance)})<br/>Margin: ${si.margin_pct ?? "—"}%${si.fragile ? " <b>⚠ Fragile (&lt;5%)</b>" : ""}`;
       });
-      document.getElementById("p3MapCaption").textContent = `Closest precomputed geometry (${chosenKey}, Plan #${chosenSample.plan_id}, ±${chosenSample.pop_dev_max_pct}% pop, mean PP ${chosenSample.mean_polsby_popper}). *Fragile count reflects this sample map.`;
+      document.getElementById("p3MapCaption").textContent = `Closest saved map geometry (Map #${chosenSample.plan_id}, ±${chosenSample.pop_dev_max_pct}% population gap, compactness ${chosenSample.mean_polsby_popper}/1). *Fragile count reflects this sample map.`;
 
-      // Others table (exact bestPlan!)
-      const oDict = bestPlan[idx];
-      document.getElementById("p3OthersTable").innerHTML = `<thead><tr><th>${p3Mode === "alliance" ? "Alliance" : "Party"}</th><th>Seats on Plan #${bestPlan[0]}</th></tr></thead><tbody>` +
-        Object.entries(oDict).sort((a, b) => b[1] - a[1]).map(([k, v]) => `<tr><td>${k === p3Target ? `<b>${esc(k)} (selected)</b>` : esc(k)}</td><td><b>${v}</b></td></tr>`).join("") + `</tbody>`;
+      document.getElementById("p3OthersTable").innerHTML = `<thead><tr><th>${p3Mode === "alliance" ? "Alliance" : "Party"}</th><th>Seats on Map #${bestPlan[0]}</th></tr></thead><tbody>` +
+        Object.entries(bestPlan[idx]).sort((a, b) => b[1] - a[1]).map(([k, v]) => `<tr><td>${k === p3Target ? `<b>${esc(k)} (selected)</b>` : esc(k)}</td><td><b>${v}</b></td></tr>`).join("") + `</tbody>`;
 
-      // Per-seat margin table from chosenSample
       document.getElementById("p3MarginTable").innerHTML = `<thead><tr><th>Seat</th><th>Winner</th><th>EVM Margin</th><th>Status</th></tr></thead><tbody>` +
         Object.entries(chosenSample.seats).sort((a, b) => (a[1].margin_pct ?? 999) - (b[1].margin_pct ?? 999)).map(([no, si]) =>
-          `<tr class="${si.fragile ? "fragile-row" : ""}"><td>#${no}</td><td><b>${esc(si.winner_party)}</b> (${esc(si.winner_alliance)})</td><td>${si.margin_pct == null ? "Uncontested" : `${si.margin_pct}% (+${fmt(si.margin_votes_evm)})`}</td><td>${si.fragile ? `<span class="badge danger">FRAGILE &lt;5%</span>` : (si.margin_pct == null ? `<span class="badge gray">NO DATA</span>` : `<span class="badge">SAFE</span>`)}</td></tr>`
+          `<tr class="${si.fragile ? "fragile-row" : ""}"><td>#${no}</td><td><b>${esc(si.winner_party)}</b> (${esc(si.winner_alliance)})</td><td>${si.margin_pct == null ? "Uncontested" : `${si.margin_pct}% (+${fmt(si.margin_votes_evm)})`}</td><td>${si.fragile ? `<span class="badge danger">FRAGILE</span>` : (si.margin_pct == null ? `<span class="badge gray">NO DATA</span>` : `<span class="badge">SAFE</span>`)}</td></tr>`
         ).join("") + `</tbody>`;
+
+      // Dynamic Page 3 Insight Cards (updates live with state, target & sliders!)
+      const spread = Math.max(...vals) - Math.min(...vals);
+      renderInsightCards("p3Insights", [
+        {
+          title: "Seat Bonus vs Vote Share",
+          badge: `${deltaProp >= 0 ? "+" : ""}${deltaProp.toFixed(1)} SEATS`,
+          tone: Math.abs(deltaProp) >= 5 ? "warn" : "info",
+          text: `${p3Target} won ${vs.vote_share_pct}% of 2024 EVM votes in ${scen.state_ut}, equal to ${vs.prop_seats_expanded} proportional seats. Its best-found map wins ${bestSeats} (${deltaProp >= 0 ? "+" : ""}${deltaProp.toFixed(1)} vs vote share) — a winner-take-all seat bonus/gap.`,
+        },
+        {
+          title: "How Sensitive Is This Result?",
+          badge: `${spread}-SEAT SPREAD`,
+          tone: spread >= 4 ? "warn" : "ok",
+          text: `Across the ${usePlans.length} maps matching your sliders (±${tol}%, compactness ≥ ${minPp.toFixed(2)}), ${p3Target} ranges from ${Math.min(...vals)} to ${Math.max(...vals)} seats. ${chosenSample.fragile_seats_count} seat(s) on the closest sample map are fragile (<5% margin).`,
+        },
+        {
+          title: "Outlier / Gerrymandering Check",
+          badge: isFlag ? "OUTLIER ALERT" : "WITHIN NORMAL",
+          tone: isFlag ? "danger" : "ok",
+          text: isFlag
+            ? `At ${zShow.toFixed(1)} standard deviations above the average (${meanF.toFixed(1)}), this map stands unusually far outside the normal batch. Treat it as a statistical warning flag — never as proof of intent.`
+            : `At ${zF.toFixed(1)} standard deviations from the average (${meanF.toFixed(1)}), the best-found map looks typical of ordinary contiguous map-drawing under your current rules.`,
+        },
+      ]);
     }
 
-    // ================= PAGE 4: METHOD & DATA QUALITY =================
+    // ================= PAGE 4: METHOD & TERMS =================
     function renderPage4() {
       const val = NAT.national.validation_summary_543_pcs;
       document.getElementById("p4Limits").innerHTML = NAT.explicit_limits.map(l => `<li>${esc(l)}</li>`).join("");
+      document.getElementById("p4Glossary").innerHTML = NAT.glossary.map(g =>
+        `<div class="gloss-card">
+          <h3>${esc(g.term)}</h3>
+          <div class="gloss-formula">${esc(g.formula)}</div>
+          <p>${esc(g.definition)}</p>
+          <p style="color:#475569;"><i>Example:</i> ${esc(g.example)}</p>
+        </div>`
+      ).join("");
       renderBarList(document.getElementById("p4ValBars"), [
-        { label: "PASS", val: val.PASS, hi: val.PASS, color: "#15803d", text: `${val.PASS} PCs` },
-        { label: "FAIL", val: val.FAIL, hi: val.FAIL, color: "#b91c1c", text: `${val.FAIL} PCs` },
-        { label: "NO-ASM UT", val: val.NO_ASSEMBLY_SEGMENTS, hi: val.NO_ASSEMBLY_SEGMENTS, color: "#b45309", text: `${val.NO_ASSEMBLY_SEGMENTS} PCs (5 UTs)` },
-        { label: "UNCONT.", val: val.UNCONTESTED_NO_VOTE_DATA, hi: val.UNCONTESTED_NO_VOTE_DATA, color: "#64748b", text: `${val.UNCONTESTED_NO_VOTE_DATA} PC (Surat)` },
+        { label: "Passed", val: val.PASS, hi: val.PASS, color: "#15803d", text: `${val.PASS} seats` },
+        { label: "Failed", val: val.FAIL, hi: val.FAIL, color: "#b91c1c", text: `${val.FAIL} seats` },
+        { label: "No-Asm UT", val: val.NO_ASSEMBLY_SEGMENTS, hi: val.NO_ASSEMBLY_SEGMENTS, color: "#b45309", text: `${val.NO_ASSEMBLY_SEGMENTS} seats (5 UTs)` },
+        { label: "Uncontested", val: val.UNCONTESTED_NO_VOTE_DATA, hi: val.UNCONTESTED_NO_VOTE_DATA, color: "#64748b", text: `${val.UNCONTESTED_NO_VOTE_DATA} seat (Surat)` },
       ], 543);
       renderBarList(document.getElementById("p4CovBars"), [
         { label: "A Official", val: 0, hi: 0, color: "#15803d", text: "0.0%" },
         { label: "B Vill/Ward", val: 0, hi: 0, color: "#0284c7", text: "0.0%" },
-        { label: "C Voronoi", val: 0, hi: 0, color: "#d97706", text: "0.0%" },
-        { label: "D AC-Seg.", val: 100, hi: 100, color: "#64748b", text: "100% (99.99% geo match)" },
+        { label: "C Approx", val: 0, hi: 0, color: "#d97706", text: "0.0%" },
+        { label: "D AC-Seg.", val: 100, hi: 100, color: "#64748b", text: "100% (99.99% matched)" },
       ], 100);
       document.getElementById("p4Sources").innerHTML = `<thead><tr><th>Source</th><th>Type</th><th>License</th><th>Notes</th></tr></thead><tbody>` +
         NAT.sources.map(s => `<tr><td><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></td><td>${esc(s.type)}</td><td>${esc(s.license)}</td><td>${esc(s.note)}</td></tr>`).join("") + `</tbody>`;
       document.getElementById("p4Repos").innerHTML = `<thead><tr><th>Repository</th><th>License</th><th>Usage</th></tr></thead><tbody>` +
         NAT.repo_license_audit.map(r => `<tr><td><code>${esc(r.repo)}</code></td><td>${esc(r.license)}</td><td>${esc(r.status)}</td></tr>`).join("") + `</tbody>`;
+      renderInsightCards("p4Insights", NAT.quality_insights);
     }
 
     async function init() {
       [NAT, INDIA_GEO] = await Promise.all([fetchDash("national.json"), fetchJSON("./data/india_states.geojson")]);
 
-      // Dropdowns
       document.getElementById("p2State").innerHTML = NAT.states.map(s => `<option value="${esc(s.slug)}">${esc(s.state_ut)} (${s.existing_seats}→${s.expanded_seats})</option>`).join("");
-      const legStates = NAT.states.filter(s => s.has_assembly);
-      document.getElementById("p3State").innerHTML = legStates.map(s => `<option value="${esc(s.slug)}">${esc(s.state_ut)} (${s.existing_seats}→${s.expanded_seats})</option>`).join("");
+      document.getElementById("p3State").innerHTML = NAT.states.filter(s => s.has_assembly).map(s => `<option value="${esc(s.slug)}">${esc(s.state_ut)} (${s.existing_seats}→${s.expanded_seats})</option>`).join("");
 
-      // Tab wiring
       document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => showPage(b.dataset.page));
+      document.getElementById("btnGuide").onclick = () => showPage("p4");
       document.getElementById("p1Current").onclick = () => { p1Mode = "current"; togglePair("p1Current", "p1Expanded"); renderPage1(); };
       document.getElementById("p1Expanded").onclick = () => { p1Mode = "expanded"; togglePair("p1Expanded", "p1Current"); renderPage1(); };
       document.getElementById("p1Alliance").onclick = () => { p1Group = "alliance"; togglePair("p1Alliance", "p1Party"); renderPage1(); };
       document.getElementById("p1Party").onclick = () => { p1Group = "party"; togglePair("p1Party", "p1Alliance"); renderPage1(); };
-      document.getElementById("p1GoaBtn").onclick = () => { p2Slug = "goa"; showPage("p2"); };
       document.getElementById("p1Search").oninput = renderP1Table;
       document.querySelectorAll("#p1Table th.sortable").forEach(th => th.onclick = () => {
         if (p1Sort.k === th.dataset.k) p1Sort.dir *= -1; else { p1Sort.k = th.dataset.k; p1Sort.dir = th.dataset.k === "state_ut" ? 1 : -1; }
@@ -786,7 +983,6 @@
       });
 
       document.getElementById("p2State").onchange = e => loadPage2(e.target.value);
-      document.getElementById("p2Goa").onclick = () => loadPage2("goa");
       document.querySelectorAll("#p2LeftTabs button").forEach(b => b.onclick = () => {
         p2LeftLayer = b.dataset.l;
         document.querySelectorAll("#p2LeftTabs button").forEach(x => x.classList.toggle("active", x === b));
@@ -802,10 +998,9 @@
       renderPage1();
       renderPage4();
     }
-    function togglePair(on, off) { document.getElementById(on).classList.add("active"); document.getElementById(off).classList.remove("active"); }
 
     init().catch(err => {
-      document.querySelector("main").innerHTML = `<div class="panel callout danger"><b>Failed to load dashboard data:</b> ${esc(err)}. Serve the repo over HTTP (or open GitHub Pages).</div>`;
+      document.querySelector("main").innerHTML = `<div class="panel callout danger"><b>Failed to load dashboard data:</b> ${esc(err)}. Serve the repository over HTTP or open GitHub Pages.</div>`;
     });
   </script>
 </body>

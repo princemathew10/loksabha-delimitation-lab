@@ -715,10 +715,10 @@ def simulate_one_state(args: tuple) -> dict:
             ),
         )
         chain = MarkovChain(
-            proposal=rec_prop,
+            proposal_fn=rec_prop,
             constraints=[pop_constraint],
-            accept=accept.always_accept,
-            initial_state=init_part,
+            acceptance_fn=accept.always_accept,
+            initial_partition=init_part,
             total_steps=steps,
             rng=random.Random(base_seed + 1),
         )
@@ -732,10 +732,10 @@ def simulate_one_state(args: tuple) -> dict:
                 plan_id += 1
 
     compactness_filter_relaxed = False
-    if len(records) < 15 and compactness_fallback:
+    if len(records) < 150 and compactness_fallback:
         compactness_filter_relaxed = True
         compactness_fallback.sort(key=lambda r: (r["min_polsby_popper"], r["mean_polsby_popper"]), reverse=True)
-        need = min(len(compactness_fallback), 100 - len(records))
+        need = min(len(compactness_fallback), 250 - len(records))
         for k, fb in enumerate(compactness_fallback[:need], start=max(r["plan_id"] for r in records) + 1):
             fb["plan_id"] = k
             records.append(fb)

@@ -18,7 +18,8 @@
 
 ## Live Interactive Dashboard (GitHub Pages)
 
-- **4-Page Mobile-Responsive Dashboard:** https://princemathew10.github.io/loksabha-delimitation-lab/ (National View, State Drill-Down, Party Scenario Explorer with tolerance/compactness sliders & outlier flagging, Method & Data Quality). Deployed automatically from `web/` + `data/processed/dashboard/` via [`.github/workflows/pages.yml`](.github/workflows/pages.yml).
+- **4-Page Mobile-Responsive Dashboard:** https://princemathew10.github.io/loksabha-delimitation-lab/ (National View, State Drill-Down, Party Scenario Explorer with tolerance/compactness sliders & outlier alerts, Method & Plain-English Statistical Terms Guide — each page ends with **3 dynamic Key Insight Cards**). Deployed automatically from `web/` + `data/processed/dashboard/` via [`.github/workflows/pages.yml`](.github/workflows/pages.yml).
+- **All 36 States & UTs Analysis Report:** [`docs/all_states_analysis.md`](docs/all_states_analysis.md) (structured region-by-region tables, top boundary-swing states, fragile seats, and 3 takeaways for every State and UT).
 
 ## Key Visuals
 
@@ -34,7 +35,7 @@
 3. **Homonym IND candidates in 3 Tamil Nadu PCs** (`Chennai Central`, `Tiruvannamalai`, `Pollachi`) → fixed occurrence-order matching in `src/parse/validate.py`, reaching `536 / 536 PASS (0 FAIL)`.
 4. **Gujarat LGD omits 20 urban ACs** (Ahmedabad `45–56`, Surat `160–167`) → extracted missing holes from `SOI_Districts` into 7 explicitly tagged `D_UNMAPPED_COMPOSITE_CITY` clusters (`0` votes dropped).
 5. **Surat PC-24 uncontested** (Report #2A) → stored as `NaN` / no vote data (never `0`).
-6. **Coarse AC-segment granularity in large states** (e.g., UP `3.36 ACs/seat`, Bihar `4.05`, TN `3.97`, MH `4.00`) stalled GerryChain's default `recursive_tree_part` → replaced with `O(k)` centered spanning-tree halving + hybrid balance tightener (**55.4s** total for all 31 States/UTs). **10** States/UTs hit exact **`±10%`**, **14** ran at `11–15%`, and **7** coarse-AC states logged `effective_epsilon` of `17–39%` (see `data/processed/state_simulation_summary.csv`).
+6. **Uniform deep ensembles across all 31 legislative States/UTs** → upgraded `init_balanced_partition` + deeper schedules (**66.6s**, **192–581 plans per state**; **10** at exact **`±10%`**, **14** at `11–15%`, **7** coarse-AC states at `17–39%` logged in `data/processed/state_simulation_summary.csv`). Goa originally had village+town crosswalk CSVs publicly available; see [`docs/limitations.md`](docs/limitations.md).
 
 Full details in [`docs/limitations.md`](docs/limitations.md).
 

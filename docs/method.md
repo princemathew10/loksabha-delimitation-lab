@@ -77,3 +77,18 @@ Each of the **31 legislative States/UTs** (`813` expanded seats) is simulated in
 - **Monte Carlo ensemble:** `2,000` fixed-seed draws sampling one valid plan uniformly from each of the 31 state ensembles to summarize the **813 simulated legislative seats** (median, mean, p05–p95, min–max).
 - **Non-assembly UTs (5 UTs, 6 → 11 seats):** Reported separately as `NO_SUB_PC_VOTE_UNITS` with 2024 ECI #33 PC winners for baseline context (never fabricated as ReCom seats).
 - **Terminology:** Extreme outcomes (per-state or summed across states) are always labeled **`"best found (not maximum possible)"`**, because MCMC sampling explores valid plans rather than proving a global combinatorial optimum.
+
+## 8. Plain-English Statistical Glossary
+
+| Term | Formula / Rule | Plain-English Meaning |
+|---|---|---|
+| **50% Round-Half-Up** | `round_half_up(existing × 1.5)` | Each State/UT grows 50%, rounding `.5` up (e.g., `21 → 32`, total `543 → 824`). |
+| **GerryChain ReCom (MCMC)** | Merge 2 seats → random spanning tree → balanced cut | Generates hundreds of contiguous, valid alternative maps without favoring any party. |
+| **Median & Middle 90% Range** | 50th percentile; `p05–p95` | Shows the typical outcome and where 9 out of 10 random maps land. |
+| **Best Found (not Max Possible)** | `max(ensemble)` | Highest seat count observed in our sample — never a proven mathematical ceiling. |
+| **Population Tolerance (±%)** | `|seat − ideal| ÷ ideal ≤ tol` | Allowed distance from exact average Census 2011 population per seat (target `±10%`). |
+| **Polsby-Popper Compactness** | `4π × Area ÷ Perimeter²` | Shape score from `0` (very stretched/jagged) to `1` (perfect circle). |
+| **Fragile Seat (<5% Margin)** | `(top1 − top2) ÷ EVM total < 5%` | Close seat that could flip with modest shifts in turnout, candidates, or postal votes. |
+| **Proportional Share** | `expanded_seats × 2024 EVM share` | Expected seats if seats matched vote share exactly; first-past-the-post adds a seat bonus. |
+| **Outlier / Possible Gerrymandering** | `z ≥ 2.0` OR `> Q3 + 1.5 × IQR` | Flags maps unusually far above the typical ensemble — statistical alert only, not proof of intent. |
+| **Validation Gate & A/B/C/D Tags** | `AC EVM + Postal == ECI #33 (diff = 0)` | Blocks unverified data. Tags show precision: A official, B village/ward, C Voronoi, D AC segment fallback. |

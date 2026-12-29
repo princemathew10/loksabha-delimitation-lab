@@ -9,8 +9,7 @@ crs_area_equal: "EPSG:7755"    # India NSG / Albers Equal Area Conic (meters)
 prefer_fewer_splits: true      # track district and subdistrict splits; select compact low-split median map
 max_workers: 4                 # parallel state simulations
 
-# Adaptive MCMC steps for fast nationwide reproducibility (< 90s total)
-# Override any specific state in state_overrides below.
+# Uniform, deeper MCMC schedules so all 31 legislative States/UTs share equal analytical depth
 step_schedule:
   small:                       # target_seats <= 15
     max_seats: 15
@@ -19,20 +18,20 @@ step_schedule:
     thin: 2
   medium:                      # 15 < target_seats <= 45
     max_seats: 45
-    steps: 400
-    burn_in: 100
-    thin: 2
+    steps: 700
+    burn_in: 120
+    thin: 1
   large:                       # target_seats > 45
     max_seats: 200
-    steps: 200
-    burn_in: 60
+    steps: 500
+    burn_in: 100
     thin: 1
 
 state_overrides:
   goa:
-    steps: 2000
-    burn_in: 400
+    steps: 1000
+    burn_in: 200
     thin: 2
-    min_polsby_popper: 0.12
+    min_polsby_popper: 0.10
 
 national_monte_carlo_draws: 2000
